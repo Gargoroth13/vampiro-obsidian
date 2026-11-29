@@ -151,3 +151,13 @@ Ver [[Estado Atual]] · [[Sessão — Lote 18, procurações e encontro com a Br
 - **SMS da Máscara:** Henrico mandou a Enzo texto explícito sobre vampiros/reanimação, afirmando Helena desinformada; somente Enzo recebeu, sem vazamento confirmado. Consequências podem surgir por acesso/transmissão com causa.
 - **Ottavia:** Aldo relatou contato **já feito** com agente feminina no Brasil pela manhã de 25/11; resposta possível fim da tarde, **sem convite/Abraço até ~13h59**. O jogador reafirmou oportunidade próxima como prioridade, sem exigir conclusão do Sepulcro; o Abraço deve ser escolha de Henrico.
 - **Dario:** Aldo não encontrou resultado concreto. **Vettore:** Lote17 seis volumes na base Araçariguama com janela possível de 1h na noite 25/11, não confirmada. **Evo:** Rafael ainda sem acesso.
+
+
+---
+
+## 25/11/2026 ~14h12 — nova via HUMANA para Beatriz e San Michele
+- **Armando Ferraz:** Enzo disse que Beatriz o procurara por supostos **pedidos de socorro atrás de porta de isolamento oficialmente vazia**, turno irregular, porta lacrada e guardas diferentes. Enzo disse ter inspecionado corredor e sido barrado. **Todas são alegações atribuídas a Enzo/Beatriz**, sem prova independente. Armando é o chefe de manutenção hidráulica de 23 anos **já conhecido de Henrico**, que o ajudou a escapar; não criar outro NPC.
+- **Médicos / Capitão Vieira:** Enzo alegou que Beatriz queria denunciar funcionário ferido, supostamente impedido de receber equipe médica por **Marcelo Vieira**, depois que o funcionário tentara interromper transferência de natureza desconhecida. Não identificar ferido, natureza de transferência, culpado e hora precisa sem nova evidência. O capitão é o mesmo Vieira que perseguiu Henrico.
+- **Henrico diz ter contato de Armando:** sussurrou isso a Helena e disse tê-lo obtido quando mandou trabalhadores ao hotel de Sorocaba. Logs antigos comprovam cartão do hotel para Armando, **não dígitos do telefone**. É declaração do jogador a respeitar; nenhuma chamada foi feita. Helena recomenda conversa reservada por temor de pressão, Enzo não sabe de contato. Armando tem vida/família própria e ressentimento potencial por caminhão; contato não garante cooperação.
+- **Enzo/Álvaro:** Enzo deu pista concreta por testemunho e recusou participar de intimidação do tio. Não foi esclarecido quem autorizou a fita 19-B/04, quem a possui agora, nem a ligação verdadeira com Beatriz. Seguir [[Ritmo Vivo — Guia de Execução do Mestre]], caminhos não documentais, política/horror/consequências sem mais uma cadeia de assinaturas.
+- **Posição atual:** Café Aroeira ~14h12, reunião não encerrada. Abrir cena a escolhas do jogador; Ottavia e Abraço voluntário ainda prioridade de horizonte próximo.
