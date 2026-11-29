@@ -59,3 +59,9 @@ Referências: [[Sessão — Camarilla, Aldo e a noite do Archivio (24-11-2026)]]
 - **Helena / Marta / Patrícia:** Marta tentará obter, via Patrícia, **nome do escritório remetente** de suposta notificação extrajudicial sobre documentos de Beatriz. Nenhuma cópia/nome/validade obtidos até 13h59. Henrique sugeriu Isabella como possível advogada, **nenhum contato feito**, sem trabalho aceito.
 - **Joia e carro:** Valentina recebeu sinal 30% e confirmou aro16, entrega sem data; anel de prata devolvido a **Henrico** em envelope, não a Isabella em cena. Rafael informou que Evo X continua sem acesso, acordo condicional Giulia/Lancer com Lorenzo **não cumprido**. Janela Vettore noite 25/11 continua somente possibilidade.
 - **Correção de condução OOC:** não fazer de acordos/promessas uma sequência infinita de checklists documentais; criar consequências e alternativas diretas. [[Ritmo Vivo — Guia de Execução do Mestre]].
+
+
+---
+
+## 25/11/2026 ~14h12 — intenções, sem novos compromissos
+Henrico disse que **se Enzo não trouxesse nada, o próximo a ser procurado seria tio Álvaro**; Enzo, contudo, trouxe pista testemunhal concreta sobre Armando/Beatriz. Henrico manifestou desejo de investigar Armando e sussurrou a Helena que **tem seu contato desde episódio do hotel de Sorocaba**. **Não prometeu formalmente ligar, não ligou, não agendou encontro, não ofereceu mais dinheiro/proteção.** Helena aconselhou fazê-lo em local reservado, sem executar chamada por ele. Enzo não prometeu encontrar Armando ou fornecer endereço e recusou envolver-se em intimidação de tio. Ottavia/vetor Vettore e demais compromissos continuam com estado anterior, sem resultado. [[Estado Atual]].

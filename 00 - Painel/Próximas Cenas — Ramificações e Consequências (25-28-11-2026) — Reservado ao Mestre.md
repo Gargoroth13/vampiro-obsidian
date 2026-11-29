@@ -25,3 +25,8 @@ Ottavia não precisa revelar Sepulcro nem ser custodiante CE-19 para se interess
 
 ## Guardas de continuidade
 Dia diurno 24/11 no Archivio: **Helena**; noturno 24–25/11: **Lorenzo**. Enzo como sobrinho afastado de Álvaro, reunião às 14h e outra 15h30. H. Voss de 2008 sem identidade provada, Álvaro apenas recebedor. Helena não sabe vampiros. Lorenzo alimentado e dorme de dia. Beatriz e Dario ainda desaparecidos. Toda futura revelação respeita a verdade fixada no planejamento reservado; nenhum NPC sabe mais por roteiro do que por comunicação real.
+
+---
+
+## Revisão após evento efetivo — 25/11/2026 ~14h12 (MESTRE, FUTUROS CONDICIONAIS)
+**A pista de Armando surgiu efetivamente, e Henrico afirmou possuir contato direto.** O próximo movimento **não** exige encontrar um número em arquivo, outra assinatura, chegar ao tio ou criar outro Armando. Se Henrico procurar [[Armando Ferraz]], respeitar horário, segurança da família, o histórico real do incêndio do caminhão e as escolhas do próprio Armando. A chamada pode ser atendida, recusada ou ter consequências plausíveis; **não predefinir resposta**, inventar dígitos ou falar por Henrico. Afirmativas de Enzo sobre porta vazia, turno irregular e médico barrado por Vieira são relatos, não verdade universal automaticamente confirmada. [[Enzo Bellini]] ficou à mesa 14h12, suspeita de familiaridade, não sabe que Henrico possui contato. [[Ottavia Giovanni — Reservado ao Mestre]] e Abraço voluntário próximo permanecem prioritários, sem mudança de status. [[Estado Atual]] · [[Ritmo Vivo — Guia de Execução do Mestre]].

@@ -62,3 +62,11 @@
 - **Enzo e Henrico:** desconfiança real após ligação ao tio Álvaro e envio por SMS de referências a vampiros/cadáveres revividos. Enzo aceitou reunião sob condição **Lorenzo ausente**, cumprida. Ele pode ter seus próprios medos, razões e antipatias, não se tornará aliado automático ao ver cópias.
 - **Enzo e Helena:** conhecidos nominalmente por registros científicos, primeira apresentação pessoal narrada no Café Aroeira ~13h57. Ela busca colega desaparecida; ele questiona a inferência de causalidade. Ainda não existe confiança.
 - **Família Giovanni e Ottavia:** Aldo procurou agente de Ottavia, ainda sem convite. O futuro Abraço requer escolha do jogador e pode repercutir na rede familiar/política, mas **nada ocorreu ainda**. Conflitos horizontais continuam próprios. [[Ritmo Vivo — Guia de Execução do Mestre]].
+
+
+---
+
+## 25/11/2026 ~14h12 — relações humanas e sigilo
+**Henrico e [[Armando Ferraz]]:** colaboraram durante fuga San Michele; Armando resgatou pela galeria hidráulica, conduziu caminhão, depois foi confrontado pela tentativa de Henrico de incendiá-lo, apagou fogo e protestou. Henrico se desculpou, eles apertaram mãos. Armando aceitou cartão do hotel de Sorocaba, não quis dinheiro inicialmente e queria consultar esposa; a segurança da família importa. Em 25/11 Henrico **afirmou à Helena possuir contato de Armando** desde a oferta de hotel; não houve conversa efetiva depois, dígitos não registrados, **não presumir gratidão, dívida ou disponibilidade**.
+**Henrico e Helena:** sinalizou para ocultar conhecimento anterior de Armando, ela captou e desconversou com Enzo; recebeu sussurro sobre contato e fez alerta autônomo sobre limites do trabalhador. **Helena é humana e não sabe vampiros**.
+**Enzo e a dupla:** Enzo se irritou com ameaça de usar tio Álvaro, mas forneceu depoimento concreto sobre Beatriz/Armando/Vieira. Suspeitou de familiaridade e cochicho, porém **não sabe que Henrico possui telefone de Armando**, não se tornou aliado. [[Estado Atual]].

@@ -154,3 +154,9 @@ Referências: [[Archivio Bellini]] · [[Helena Voss]] · [[Álvaro Bellini]] · 
 - **SMS a Enzo:** texto enviado pelo celular de Henrico a Enzo contendo referências explícitas a “vampiros” e “cadáveres voltaram a vida” e nome/área de Helena, que **não leu SMS**. Fonte de prova digital potencial se alguém acessar histórico real.
 - **Vestuário/equipamentos:** após academia/banho ~12h52, camisa preta, calça cinza-escura, jaqueta leve, sapatos de couro, relógio presente Roberto; narração descreveu **Colt 1911 em coldre sob a jaqueta** mais carteira, celular, chaves. Não inventar ações com arma.
 - **Veículos:** Giulia segue com Henrico, que conduziu Helena ao Café Aroeira; Evo X ainda inacessível em San Michele (Rafael SMS ~12h17). Aposta Giulia/Lancer não consumada.
+
+
+---
+
+## 25/11/2026 ~14h12 — contato afirmado de Armando
+**O jogador declarou por fala de Henrico a Helena:** “Eu tenho o contato de Armando, eu peguei quando mandei eles atrás do meu hotel.” Tratar a disponibilidade do **meio de contato de [[Armando Ferraz]]** como informação da personagem, sem inventar dígitos, canal exato, troca documental, conversa ou localização. O histórico já confirma **cartão do hotel de Sorocaba entregue a Armando**, mas **não registra número pessoal dele**; número documentado de Cláudio Nascimento **não deve ser confundido com o de Armando**. Helena ouviu o sussurro, Enzo não recebeu conteúdo, nenhuma chamada/mensagem realizada. [[Estado Atual]].
