@@ -29,3 +29,9 @@ A abertura da última porta na San Michele foi incompleta e instável. O isolame
 A abertura da última porta na San Michele foi incompleta e instável. O isolamento físico do local não encerrou as consequências da estrutura necromântica. Enzo ajudou a tornar possível a saída de Dario durante a emergência, mas essa verdade não deve ser apresentada como informação pública antes de evidências ou revelação em jogo.
 
 
+
+
+---
+
+## Informação indireta obtida em 25/11/2026 ~14h08 — SEM CONFIRMAÇÃO
+[[Enzo Bellini]] contou a Henrico e Helena que [[Beatriz Valença]] teria relatado **socorro ouvido atrás de porta de isolamento oficialmente vazia, num turno irregular**, e que o próprio Enzo teria visto a porta lacrada e guardas de equipe desconhecida. Também alegou que Beatriz descreveu **empregado ferido tentando impedir transferência não identificada** e médicos impedidos de entrar por suposta intervenção do **Capitão Marcelo Vieira**. Essas afirmações são **relatos a investigar**, não novas verdades já verificadas do complexo. [[Armando Ferraz]], chefe de manutenção hidráulica, é o trabalhador citado e também participou da fuga; Henrico afirmou possuir contato, porém **nenhuma ligação ocorreu**. [[Em Aberto]] · [[Matriz de Conhecimento]] · [[Estado Atual]].

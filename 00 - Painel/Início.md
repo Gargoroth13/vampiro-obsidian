@@ -79,3 +79,10 @@
 ## RETOMADA ATUAL — 25/11/2026 ~13h59 (revisão OOC de 27/11)
 O ponto vivo é **[[Café Aroeira]]**, Pinheiros: [[Henrico Giovanni]] (humano), [[Helena Duarte (biomédica)]] e [[Enzo Bellini]]. Enzo examinou **cópias** do Lote18 e perguntou **quem autorizou retirada 19-B/04**, após assinatura de Álvaro como recebedor. **Última ação de Henrico**: cumprimentar Enzo e sinalizar para Helena apresentar as cópias; **ainda não respondeu**. Helena não sabe sobre vampiros. [[Estado Atual]] · [[Sessão — O despertar de São Paulo (25-11-2026)]] · [[Matriz de Conhecimento]].
 **Revisão de direção obrigatória para o Mestre:** [[Ritmo Vivo — Guia de Execução do Mestre]] · [[Próximas Cenas — Ramificações e Consequências (25-28-11-2026) — Reservado ao Mestre]]. **Ottavia e opção próxima de Abraço preservadas**, sem impor transformação e sem revelar notas de Mestre ao personagem. Os pontos antigos de retomada da página são históricos.
+
+
+---
+
+## RETOMADA MAIS RECENTE — 25/11/2026 ~14h12 (SALVE)
+**Ponto vivo:** [[Café Aroeira]], Pinheiros, com [[Henrico Giovanni]] (HUMANO), [[Helena Duarte (biomédica)]] e [[Enzo Bellini]]. Enzo deu relatos sobre pedido de socorro atrás de sala de isolamento, empregado ferido e [[Marcelo Vieira]] supostamente impedindo médicos; pista humana: [[Armando Ferraz]], chefe manutenção hidráulica, já conhecido da fuga. **Henrico sussurrou a Helena que possui o contato de Armando desde episódio do hotel de Sorocaba**; Enzo não recebeu informação explícita. Helena recomendou cautela e desconversou quando Enzo notou cochicho. **Última fala de NPC Helena:** “Nenhum. Estávamos discutindo uma questão pessoal.” Enzo consultou relógio, compromisso 15h30. **Henrico ainda não ligou para Armando nem tomou próxima ação.** [[Estado Atual]] · [[Salve — 25-11-2026 14h12, encontro com Enzo e contato de Armando]] · [[Matriz de Conhecimento]].
+**Planejamento em vigor:** [[Ritmo Vivo — Guia de Execução do Mestre]]; [[Ottavia Giovanni — Reservado ao Mestre]] e oportunidade próxima de Abraço preservadas, sempre voluntárias; nenhum Abraço ocorreu. Os marcos anteriores nesta página são históricos.

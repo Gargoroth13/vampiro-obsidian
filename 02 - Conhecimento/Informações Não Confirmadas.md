@@ -29,3 +29,11 @@ Mover um item para [[Resolvidos]] apenas quando a crônica trouxer evidência su
 - “O sangue de Augusto ainda está aqui” pode ser literal, indicar vínculo sobrenatural ou ter outro sentido. Lorenzo não sabe se havia material biológico de Augusto na instalação.
 - “A última porta já estava aberta” pode indicar conclusão, falha de contenção ou condição preexistente; interpretação não confirmada.
 - Lorenzo não sabe se a San Michele continuou o projeto original, foi modificada por terceiros ou se terceiros aproveitaram as instalações antigas.
+
+---
+
+## Café Aroeira, 25/11/2026 ~14h00–14h12 — depoimento não verificado
+- [[Enzo Bellini]] afirma que [[Beatriz Valença]] o procurou para falar com **Armando**, funcionário de manutenção hidráulica, por suposto **pedido de socorro em sala de isolamento dita vazia durante turno irregular**. Enzo diz ter observado porta lacrada e **dois guardas desconhecidos** que barraram sua passagem. Henrico reconhece [[Armando Ferraz]] que conheceu na fuga (chefe manutenção há 23 anos), mas **Armando ainda não deu depoimento sobre a suposta porta**.
+- Enzo também atribuiu a Beatriz relato de **empregado ferido que tentou impedir uma transferência não identificada**, tendo atendimento médico supostamente barrado por [[Marcelo Vieira]] (Capitão Vieira da perseguição armada). **Nome do ferido, objeto/pessoa transferido, data exata e autorização da ação desconhecidos.** Alegação **não** é prova contra Marcelo.
+- **Contato de Armando:** Henrico declarou em sussurro a Helena que tem seu contato desde ocasião do hotel Sorocaba. Arquivos anteriores registram apenas cartão oferecido a Armando, **não dígitos, troca exata ou chamada realizada**; preservar afirmação do protagonista, não inventar telefone nem invalidá-lo por falta de registro. Enzo não recebeu o conteúdo do sussurro e nenhum personagem o transmitiu a Armando.
+[[Estado Atual]] · [[Em Aberto]] · [[Armando Ferraz]].
