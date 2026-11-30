@@ -1,4 +1,6 @@
 # Próximas Cenas — Ramificações e Consequências (25-28-11-2026) — Reservado ao Mestre
+> **ATUALIZAÇÃO DOMINANTE 30/11/2026:** esta nota mantém ramos antigos da investigação, mas a nova frente principal está em [[Oportunidades de Cena — Crime, Sangue e Mortos (25-28-11-2026) — Reservado ao Mestre]] e [[Nova Fase — O Sangue e a Rua]]. Ponto atual ficcional **25/11 ~14h13**, Enzo respondeu que não quer outro desaparecimento. Não forçar Henrico a retomar Sepulcro antes de Ottavia, mafiosos e necromancia. 
+
 > **MESTRE / PLANEJAMENTO CONTINGENTE.** NENHUM evento futuro descrito aqui aconteceu. Retomar em [[Estado Atual]]: 25/11/2026 ~13h59, [[Café Aroeira]], Henrico, Helena, Enzo. [[Ritmo Vivo — Guia de Execução do Mestre]] tem precedência sobre burocracia de roteiros antigos.
 
 ## Café Aroeira, 25/11 ~13h59

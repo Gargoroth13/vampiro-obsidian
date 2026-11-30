@@ -1,8 +1,6 @@
 > **MESTRE — SPOILERS INTEGRAIS.** Documento reservado. Não compartilhar, resumir ou antecipar ao jogador os acontecimentos futuros aqui registrados.
 
-IMPORTANTE:
-Acelerar o abraço do jogador por Augustus. Ele está ficando impaciente, precisa fazer essa parte da história logo. Adicionar a oportunidade de abraço a Henrico nos proximos 4 dias in game. Se prepare para fazer esse gancho e faça parecer natural. O abraço não é um ponto de finalização da narrativa, mas seria a o final da introdução, onde o mundo que o jogador quer jogar realmente se abre e oportunidades de crescimento e dilemas do jogador realmente se tornam mais relevantes, além de trazer mais do mundo das sombras para o enredo.
-Deixar mais dark, mais tentações, mais dilemas, mais inimigos/antagonistas, mais vampiros, introduzir as outras famílias de Vampiro a Máscara. Deixar o RPG mais dark, temáticas mais pesadas (Não envolver crianças).
+**AVISO DE PRECEDÊNCIA OOC 30/11/2026:** a instrução antiga de acelerar Abraço por Augustus foi SUBSTITUÍDA no curto prazo pela prioridade explícita de **[[Ottavia Giovanni — Reservado ao Mestre]]**. Augustus permanece parte do mistério e candidato histórico possível, mas **não é a rota prioritária nem bloqueio**; o jogador quer Giovanni mafiosos, necromancia vivida e mundo vampírico em cena. Audiência possível com Ottavia em 1–3 noites e oportunidade real de Abraço voluntário em 2–4 noites; ela é 5ª, cria potencial 6ª. [[Nova Fase — O Sangue e a Rua]]. Horror pessoal e tentações sem envolver crianças em temas pesados.
 # Pontos Narrativos Estruturais — A Última Porta
 
 **Classificação:** Reservado ao Mestre  
@@ -217,14 +215,15 @@ Os NPCs devem ter interesses claros ao oferecer ajuda. Um favor pode criar obrig
 
 O Mestre deve atualizar [[Dívidas e Favores]] e [[Promessas]] sempre que uma obrigação concreta surgir ou for cumprida.
 
-## 15. Augusto: localização, encontro e oferta de Abraço
+## 15. Augusto: localização e possibilidade histórica alternativa (NÃO arco prioritário de Abraço)
 
-**Categoria:** arco de longo prazo; oferta de Abraço é possibilidade estruturada, não cena imediata.  
+**Categoria:** arco de longo prazo; eventual oferta de Augusto é possibilidade alternativa histórica, **não o Abraço prioritário**. A oportunidade de curto prazo estabelecida e aprovada é com **Ottavia**, com agência e consentimento de Henrico.  
 **Base canônica reservada:** Augusto continua existindo, sua condição foi alterada pela diablerie de Cappadocius e pelo Sepulcro, e sua motivação central é recuperar Vittoria. “Tragam o herdeiro” aponta para uma função de assumir estrutura/vínculo; Henrico é candidato possível, não o único.
 
 O primeiro contato com Augusto deve ser preparado pela busca de Aldo e por evidências independentes. Augusto não precisa atacar Henrico. Pode negociar, argumentar, omitir, demonstrar afeto verdadeiro ou tentar convencê-lo de que seu projeto é necessário.
 
-### Oferta de Abraço
+### Oferta de Abraço — plano histórico subordinado à nova fase
+**Leia [[Nova Fase — O Sangue e a Rua]]: o caminho atual em primeiro plano é Ottavia, sem compromisso com Augustus.**
 O jogador mencionou a oferta de Abraço como exemplo de ponto narrativo. A campanha deve manter aberta a possibilidade de que um vampiro existente ofereça o Abraço a Henrico, mas **não fixar arbitrariamente o ofertante antes de seus interesses serem estabelecidos**.
 
 - **Augusto:** candidato com motivação potencialmente forte, caso passe a ver Henrico como sucessor e considere a mortalidade um obstáculo à continuidade do Sepulcro. Isso ainda não é uma oferta feita nem uma decisão irrevogável de Augusto.

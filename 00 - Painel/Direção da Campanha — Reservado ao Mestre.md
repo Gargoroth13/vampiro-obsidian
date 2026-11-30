@@ -1,3 +1,5 @@
+> **ATUALIZAÇÃO DOMINANTE OOC 30/11/2026:** [[Nova Fase — O Sangue e a Rua]] define a nova prioridade: Ottavia/Abraço voluntário próximo, crimes/negócios clandestinos Giovanni, necromancia palpável e ação por NPCs, com Sepulcro em plano secundário. Os segredos abaixo continuam válidos, porém planos antigos que fazem o Sepulcro monopolizar a história ou que adiam Abraço por outra figura foram superados como FOCO. Nenhuma cena futura aconteceu por esta nota.
+
 > **MESTRE — SPOILERS INTEGRAIS.** Este documento contém verdades e planejamento reservados ao Mestre. É Markdown comum e o Obsidian o exibirá normalmente; não há ocultação automática nesta nota.
 # COMPLEMENTO DO SALVE — CAMPANHA PLANEJADA: A ÚLTIMA PORTA
 **Classificação:** Reservado ao Mestre — spoilers integrais  

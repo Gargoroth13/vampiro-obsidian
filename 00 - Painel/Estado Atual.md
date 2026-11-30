@@ -1,6 +1,15 @@
 # Estado Atual — Crônica Giovanni
 
-## PONTO EXATO DE RETOMADA — 25/11/2026 ~14h12, Café Aroeira
+## PONTO EXATO DE RETOMADA — 25/11/2026 ~14h13 + NOVA FASE OOC (30/11/2026)
+O jogador confirmou que o jogo ficou entediante por se tornar **investigação cartorial/administrativa**, apesar de revisão anterior. Ele quer **Ottavia com acesso e possível Abraço em curto prazo**, o **submundo mafioso Giovanni em atos** (não gerentes bem-comportados), e **necromancia vivida com mortos, ritos e custos**. *Mafia II* é **referência de atmosfera**, não checklist: exemplos de cobrança, invasão ou restos mortais para rito são ideias não obrigatórias. [[Nova Fase — O Sangue e a Rua]] é orientação dominante e [[Oportunidades de Cena — Crime, Sangue e Mortos (25-28-11-2026) — Reservado ao Mestre]] traz frentes condicionais. Sepulcro permanece coerente, porém **não monopoliza** próximas cenas; a campanha vira história de herdeiro entre crime, política noturna e morte. Sem tornar Henrico capanga, sem inventar ações/consentimento, sem atribuir delitos a todos os parentes.
+
+**Estado ficcional mais recente (após salve 14h12):** Henrico perguntou a Enzo “Preocupado com o compromisso, Enzo?” Enzo respondeu que a reunião às 15h30 não pode ser facilmente remarcada, há mais de uma hora, não os está expulsando; receia o que eles farão com o que disse e não deseja outro desaparecimento. **Última fala de Enzo:** “Gostaria apenas de não acrescentar outro desaparecimento à lista.” **Hora ~14h13**, Enzo, Helena e Henrico continuam no Café Aroeira. Henrico ainda não respondeu e não ligou para Armando. **OOC posterior não moveu relógio nem entregou convite de Ottavia.**
+
+
+---
+
+
+## MARCO HISTÓRICO DO SALVE — 25/11/2026 ~14h12, Café Aroeira
 **Local:** [[Café Aroeira]], Pinheiros, São Paulo; mesa do fundo. **Presentes:** [[Henrico Giovanni]] (HUMANO), [[Helena Duarte (biomédica)]] (humana, desconhece vampiros) e [[Enzo Bellini]], com reunião dele às **15h30**. [[Lorenzo]] ausente, alimentado e dormindo durante o dia. **Reunião em andamento**.
 
 **Última fala/ação voluntária de Henrico:** sussurrou a Helena **“Eu tenho o contato de Armando, eu peguei quando mandei eles atrás do meu hotel.”** Helena recomendou procurar lugar reservado para eventual ligação e lembrou conflito antigo com Armando por tentativa de incendiar caminhão. Enzo perguntou por cochicho “Algum problema?”; **última fala NPC** de Helena: **“Nenhum. Estávamos discutindo uma questão pessoal.”** Enzo olhou o relógio, não insistiu. **Henrico NÃO ligou, NÃO enviou mensagem, NÃO saiu, NÃO revelou a Enzo o contato de Armando, NÃO decidiu próximo passo.**

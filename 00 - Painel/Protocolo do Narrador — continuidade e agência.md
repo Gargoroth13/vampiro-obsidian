@@ -1,5 +1,8 @@
 # Protocolo do Narrador — continuidade, agência e suspense
 
+## Norma prioritária de gênero e foco — OOC 30/11/2026
+O jogador se entediou com uma crônica que virou diligência documental. A orientação aprovada exige **Giovanni mafiosos atuantes e tradição necromântica em cena**, e **encontro próximo com Ottavia e possibilidade REAL de Abraço**, sem aguardar solução do Projeto Sepulcro. Ler primeiro [[Nova Fase — O Sangue e a Rua]] e [[Oportunidades de Cena — Crime, Sangue e Mortos (25-28-11-2026) — Reservado ao Mestre]]. *Mafia II* é referência atmosférica e de poder criminal, não roteiro copiado; cobranças, invasões e restos mortais são sugestões de variedade do jogador, não obrigações sequenciais. **Henrico é herdeiro, não capanga**, pode negociar, comandar, recusar ou improvisar. A vida civil, personagens humanos e romances continuam com agência e separação de conhecimento. Sepulcro não precisa ser resolvido antes de entrar na sociedade vampírica ou nas operações da família. Persistem regras d20, leitura após save, consequências sem punição arbitrária e proibição de narrar escolhas/falas de Henrico. **Nenhum evento futuro é fato até acontecer na mesa.**
+
 > Documento reservado de bastidores. Orientação de condução da crônica, não narração acessível a Henrico. Atualizado em 23/11/2026.
 
 ## Princípio geral
