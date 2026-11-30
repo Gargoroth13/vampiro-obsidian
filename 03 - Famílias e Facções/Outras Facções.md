@@ -40,3 +40,9 @@ Referências: [[Sessão — Camarilla, Aldo e a noite do Archivio (24-11-2026)]]
 
 ## Foco de narração atualizado — OOC 27/11/2026, estado ficcional 25/11 ~13h59
 Já apareceram em pessoa **[[Leandro Vasconcelos]] (Camarilla Ventrue)** e **[[Joana Ferrugem Reis]] (Brujah Anarquista)**; Lorenzo integra o universo Hecata. [[Ariane Prado — Reservado ao Mestre]] e [[Ottavia Giovanni — Reservado ao Mestre]] são planejadas, mas **não surgiram em cena**. A política deve tornar-se **experiência concreta de favores, territórios, conflitos de status, alimentação, sigilo da Máscara e interesses incompatíveis**, sem tratar facções como catálogos de ideologias ou pedir mais um dossiê a cada visita. Não presumir que todos sabem sobre a SMS de Henrico a Enzo ou eventual geração futura. [[Ritmo Vivo — Guia de Execução do Mestre]].
+
+
+---
+
+## O submundo encontra a noite — nova direção OOC 30/11/2026
+Os interesses criminosos/necromânticos Hecata dos Giovanni podem confrontar **Camarilla, Anarquistas e outras facções** em negócios, promessas, território e tabus da Máscara. [[Leandro Vasconcelos]] tem interesse Camarilla real; [[Joana Ferrugem Reis]] mantém valores, trabalho e alianças Anarquistas; [[Ariane Prado — Reservado ao Mestre]] ainda **não foi apresentada**. Evitar personagens que só expliquem lore ou ameaças sem consequência; nenhum conhece o sangue futuro de Henrico sem meio real. [[Nova Fase — O Sangue e a Rua]] · [[Submundo Giovanni — Operações e Poder — Reservado ao Mestre]].

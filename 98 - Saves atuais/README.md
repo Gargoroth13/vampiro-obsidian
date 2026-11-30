@@ -19,3 +19,9 @@ Os saves antigos são arquivos históricos e podem conter estados superados. Par
 
 ## Novo salve — 25/11/2026 ~14h12
 - [[Salve — 25-11-2026 14h12, encontro com Enzo e contato de Armando]] — depoimento sobre Beatriz, Armando e Vieira, sussurro atual e situação para retomar. [[Estado Atual]] é a referência viva, demais checkpoints históricos.
+
+
+---
+
+## Atualização de direção OOC — 30/11/2026
+Depois do checkpoint histórico **25/11 ~14h12**, foi jogada nova fala de Henrico a Enzo e resposta dele até **~14h13**, registradas em [[Estado Atual]], [[Cronologia]], [[Matriz de Conhecimento]] e [[Sessão — O despertar de São Paulo (25-11-2026)]]. **A conversa OOC não foi avanço de tempo e não é um novo salve narrativo.** Nova direção mestre: [[Nova Fase — O Sangue e a Rua]], Giovanni mafiosos e necromantes, oportunidade próxima com Ottavia e Abraço **voluntário**. Salves antigos permanecem fatos históricos.

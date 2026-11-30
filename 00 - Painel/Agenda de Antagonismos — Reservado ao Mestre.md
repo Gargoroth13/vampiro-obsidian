@@ -35,3 +35,9 @@
 
 ## Oposição material e geração antiga — ajuste OOC 27/11/2026
 Dante deve manifestar rancor em situação **profissional concreta** e produzir custo (recusa, influência, reputação), sem inventar confrontos passados. Enzo pode desconfiar, negar ou impor preço à colaboração; a cena 25/11 14h exige ação humana e informação vivida, não só outra assinatura. Álvaro pode agir por interesse próprio se descobrir ameaça à custódia, não sabe intrusão ou marca do lacre por padrão. Leandro age por Máscara e território com recursos e limites, não por sermão. Rivalidades por um eventual neófito de **6ª geração** podem surgir somente **depois de Abraço voluntário** e mediante conhecimento plausível da linhagem; potencial alto e experiência baixa. Preservar amizades e discordâncias particulares. [[Ritmo Vivo — Guia de Execução do Mestre]].
+
+
+---
+
+## OOC 30/11/2026 — antagonismo com consequências no submundo
+Os Giovanni podem confrontar **interesses reais** com recursos e lealdades, não apenas burocratas desconfiados. Negócios perdidos, favores cobrados, reputação contestada, lealdades cindidas e tradições mortuárias disputadas podem criar adversários fortes e autônomos. **Dante ainda não apareceu nem realizou sabotagem confirmada**, mas ressentimento privado do Mestre pode desenvolver-se quando surgir contato causal. Leandro/Joana/Marcelo/Álvaro/Enzo não ganham conhecimento de reuniões ou futura linhagem por roteiro. Não punir toda decisão de Henrico com retaliação automática; preservar vitórias justificadas. [[Nova Fase — O Sangue e a Rua]].

@@ -26,3 +26,9 @@ O jogador apontou neutralidade excessiva de NPCs, sem ninguém que odiasse Henri
 
 ## Vida horizontal sem obrigatoriedade de pistas — OOC 27/11/2026
 A vida de Cecília (conservação urbana), Luísa (engenharia ambiental), Valéria (distribuição/importação), Chiara (ateliê), Roberto e Aldo continua com metas próprias. Incluir trabalho, decisões, atritos entre cônjuges, parentes e clientes, lazer e humor mesmo quando não há conexão com Sepulcro. Família não é uma fila de quest givers. Dante mantém ressentimento e pode minar prestígio quando contexto de negócio justificar, sem aparecer em toda cena. Evitar violência gratuita contra Isabella/família para induzir Abraço. [[Ritmo Vivo — Guia de Execução do Mestre]].
+
+
+---
+
+## OOC 30/11/2026 — Giovanni como família mafiosa viva
+A influência criminal de Aldo/Roberto deve ser **tangível**, mas não converte automaticamente Cecília, Luísa, Valéria, Chiara ou Isabella em criminosas ou conhecedoras dos vampiros. Trabalho, casamento, disputas de prestígio e parentesco correm em paralelo às operações; cenas domésticas também têm importância e não devem virar somente “missões” ou reféns para induzir o Abraço. [[Nova Fase — O Sangue e a Rua]] · [[Submundo Giovanni — Operações e Poder — Reservado ao Mestre]].

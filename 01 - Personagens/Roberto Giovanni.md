@@ -61,3 +61,9 @@ Segundo [[Aldo Giovanni]], Roberto se ausentou da [[Residência de Roberto]] par
 **Última posição efetivamente observada:** ausente da reunião de 24/11 na residência, segundo Aldo encontrando Sérgio para apurar segurança San Michele; **não houve retorno confirmado ou nova conversa com Henrico**. Nem resultados do Lote 18 nem decisão de Isabel/filho pela visita foram transmitidos.
 **Novo dado de Henrico:** relógio de luxo que Roberto lhe deu de presente quando completou **18 anos**, hoje usado em 25/11; marca e custo desconhecidos.
 [[Mapa Familiar Giovanni — Relações Autônomas]] · [[Estado Atual]] · [[Sessão — O despertar de São Paulo (25-11-2026)]].
+
+
+---
+
+## OOC 30/11/2026 — Roberto, o pai, diante do legado criminoso
+Roberto mantém relação protetora com Henrico e vínculo autônomo com Aldo/Cecília/Luísa. A família mais ampla possui interesses mafiosos, mas **não declarar participação de Roberto em crimes específicos ou conhecimento oculto novo sem evidência/cena**. Ele pode divergir de Aldo sobre métodos, proteção do filho, uso do nome Giovanni e custo dos favores. Sua voz importa mesmo quando Henrico buscar Ottavia. [[Nova Fase — O Sangue e a Rua]] · [[Submundo Giovanni — Operações e Poder — Reservado ao Mestre]].
