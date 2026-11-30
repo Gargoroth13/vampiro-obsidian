@@ -623,3 +623,9 @@ Ver [[Sessão — Lote 18, procurações e encontro com a Brujah (24-25-11-2026)
 - **Beatriz:** desaparecida; informações **atribuídas a ela por Enzo**, não como conhecimento diretamente testemunhado por Henrico.
 - **Marcelo Vieira:** já conhecido de Henrico como capitão dos homens armados da San Michele, alegou ordem de Aldo negada por Aldo; responsabilidade por barrar médicos continua **alegação**, não fato estabelecido.
 - **Álvaro, Aldo, Lorenzo, Roberto, Cláudio, Rafael, Isabella, Joana, Leandro, Ottavia, demais:** nada lhes foi comunicado automaticamente. SMS sobrenatural de Henrico segue conhecida diretamente só pelos participantes (Enzo e Henrico), Helena não leu. [[Estado Atual]].
+
+
+---
+
+## 25/11/2026 ~14h13 — conhecimento do último diálogo
+**Enzo, Helena e Henrico estão juntos no Café Aroeira**. Henrico perguntou se Enzo estava preocupado com o compromisso às 15h30; Enzo revelou diante deles que não pode remarcar facilmente, mas ainda há tempo; sente culpa por não ter ajudado Beatriz quando a cientista procurou-o e teme outro desaparecimento. **Henrico e Helena ouviram**, os demais personagens **não**. Não é confissão sobre Dario nem prova dos fatos anteriores narrados por Enzo. **Enzo não recebeu explicitamente o sussurro prévio sobre contato de Armando**. **OOC 30/11 não é fato diegético**, ninguém recebeu notícia sobre Ottavia; a agente não respondeu em cena. [[Estado Atual]].
