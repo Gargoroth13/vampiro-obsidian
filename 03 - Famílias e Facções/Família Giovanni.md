@@ -32,3 +32,9 @@ Família extensa de Henrico, ligada à influência, negócios patrimoniais e tra
 
 ## Referências
 [[Mapa Familiar Giovanni — Relações Autônomas]] · [[Agenda Familiar — Reservado ao Mestre]] · [[Agenda de Antagonismos — Reservado ao Mestre]] · [[Relações]] · [[Estado Atual]] · [[Matriz de Conhecimento]] · [[Cronologia]] · [[Sessão — O despertar de São Paulo (25-11-2026)]]
+
+
+---
+
+## Nova direção de ambientação (OOC 30/11/2026)
+**Os Giovanni não são apenas gestores de patrimônio.** O núcleo poderoso tem influência **mafiosa**, relações de coerção, dívidas e negócios ilícitos, além da necromancia Hecata e das empresas lícitas. Mostrar essa face por encontros com gente de carne e osso e por consequências reais, não por relatórios. **Não presumir** que todas as empresas, esposas, parentes civis ou empregados são criminosos ou sabem vampiros. Henrico é um herdeiro com recursos e escolhas, não capanga. [[Submundo Giovanni — Operações e Poder — Reservado ao Mestre]] · [[Nova Fase — O Sangue e a Rua]].

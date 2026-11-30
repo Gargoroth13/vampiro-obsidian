@@ -11,3 +11,8 @@ O interesse de Henrico em necromancia está ligado ao legado familiar e ao [[Pro
 
 ## Referências
 [[Vampiros]] · [[Espíritos]] · [[Henrico Giovanni]] · [[Lorenzo]] · [[Projeto Sepulcro]] · [[Objetos e Documentos]]
+
+---
+
+## Ênfase vivida de jogo — OOC 30/11/2026
+**Necromancia Giovanni deve aparecer em experiências:** espíritos com desejos/medos/grilhões, cerimônias e objetos funerários, consequências morais e econômicas, mortos que recusam responder, não só bibliografia do Projeto Sepulcro. Restos mortais podem entrar em disputas sem exigência fixa de profanação nem instruções técnicas reais. **Henrico ainda humano e estudante**, sem Disciplinas ou domínio de ritos presumidos. Aprendizado gradual e efeito dramático com limites. Planejamento reservado em [[Necromancia Vivida — Ritos e Consequências — Reservado ao Mestre]].
