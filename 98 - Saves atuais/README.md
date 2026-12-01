@@ -31,3 +31,11 @@ Depois do checkpoint histórico **25/11 ~14h12**, foi jogada nova fala de Henric
 
 ## Novo salve OOC — 30/11/2026 (cena recente, fragmento)
 - [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]]: trecho final da narrativa disponível, com contato espiritual de Domenico e conversa com Aldo sobre Ottavia. **Dia/hora ficcionais e transição desde o Café Aroeira não recuperados**. O ponto de retomada mais recente é a última fala de Henrico a Aldo; o estado 25/11 ~14h13 continua documentado como checkpoint histórico. [[Estado Atual]] consolida a distinção.
+
+
+---
+
+## Salve COMPLETO restaurado do PDF (OOC 30/11/2026)
+**A referência prioritária e atual é [[Salve — 25-11-2026 23h11, carro de Aldo e Ottavia]]**. Transcrição fonte: PDF exportado pelo jogador, páginas **960–1182**. Sessão integral reconstruída em [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]]. **Ficção: 25/11/2026, 23h11, carro de Aldo, a caminho da residência, após encontro/rito com Domenico.** Última fala de Henrico pede conversar com Aldo sobre Ottavia, aguardando resposta do tio.
+
+**Correção explícita:** [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]] é **SUPERADO**. Ele registrava indevidamente lacunas porque o PDF ainda não fora acessado. A audiência de [[Ottavia Giovanni]] **foi confirmada para 26/11 às 21h em Higienópolis sem Lorenzo**; negociação dos sequestradores de [[Emilio Conti]] em **27/11 às 20h, lugar pendente**; operação mafiosa com dedo mumificado de Domenico e novo acordo espiritual ocorreram efetivamente. O checkpoint do café ~14h13 e demais salves antigos continuam **históricos, não ponto atual**.
