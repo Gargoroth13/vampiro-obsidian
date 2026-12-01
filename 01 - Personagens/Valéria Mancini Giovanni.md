@@ -25,3 +25,9 @@ Elegante por disciplina profissional, **objetiva, reservada, estrategista nas re
 - **Conhecimento sobre vampiros e Hecata não estabelecido.** Sua proximidade matrimonial com Aldo não constitui prova nem negativa absoluta.
 
 [[Família Giovanni]] · [[Mapa Familiar Giovanni — Relações Autônomas]] · [[Matriz de Conhecimento]] · [[Estado Atual]]
+
+
+---
+
+## 25/11/2026 ~23h04 — vida familiar independente
+Durante reunião de [[Aldo Giovanni]] com [[Henrico Giovanni]] e espírito de [[Domenico Giovanni]] no antigo necrotério, Aldo recebeu **três mensagens de Valéria**, sua esposa, perguntando quando retornaria para casa. [[Chiara Giovanni]] havia passado para jantar e perguntado por ele; Aldo mencionou uma promessa de reservar tempo com as duas durante a semana. **Valéria não esteve no necrotério e não recebeu automaticamente qualquer informação sobre magia, sequestro de Emilio, relíquia ou mortes**. A troca reforça que o casamento tem vida própria, não apenas interesses criminais. [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]].
