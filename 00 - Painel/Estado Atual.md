@@ -1,5 +1,16 @@
 # Estado Atual — Crônica Giovanni
 
+
+---
+
+## SALVE 30/11/2026 OOC — trecho narrativo posterior com Domenico e Aldo (data ficcional indeterminada)
+**Referência principal:** [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]]. O estado preciso documentado antes era **25/11 ~14h13 no Café Aroeira**; as transições entre o café e esta cena **não estão disponíveis no material acessível**, portanto a cronologia não pode ser preenchida sem inventar ações.
+
+**Cena mais recente visível:** manifestação/contato com espírito chamado **Domenico** em cena com velas/sombras, [[Lorenzo]], [[Aldo Giovanni]] e [[Henrico Giovanni]]. Henrico referiu-se ao espírito como “nosso parente”, propôs que ele tivesse liberdade para aconselhar Aldo, perguntou **“Como ele sabe de Emilio?”**, e sugeriu negociar encontro com remetente não identificado de uma mensagem. **Respostas, identidade de Emilio, conteúdo da mensagem e aceitação das propostas não aparecem no trecho.**
+
+Henrico declarou ter **reunião com [[Ottavia Giovanni]]**, referindo-se a “amanhã” quando falou com o tio, sem horário/local confirmados neste registro. Depois de despedir-se de Domenico, propôs acompanhar Aldo até casa; **não presumir chegada**. **Última fala exata de Henrico:** “Estou bem tio. Cansado mas bem. Agradeço a preocupação. Queria falar com o senhor sobre amanhã, na verdade. Sobre Ottavia”. **Retomar na resposta de Aldo**, sem controlar Henrico. O antigo status “Ottavia ainda não respondeu” é **histórico válido apenas até 25/11 ~14h13**, não negação do compromisso mencionado nesta cena posterior. Protagonista ainda humano, sem Abraço confirmado. **Após este salve, consultar novamente a ficha de cada NPC antes de sua primeira atuação.**
+
+
 ## PONTO EXATO DE RETOMADA — 25/11/2026 ~14h13 + NOVA FASE OOC (30/11/2026)
 O jogador confirmou que o jogo ficou entediante por se tornar **investigação cartorial/administrativa**, apesar de revisão anterior. Ele quer **Ottavia com acesso e possível Abraço em curto prazo**, o **submundo mafioso Giovanni em atos** (não gerentes bem-comportados), e **necromancia vivida com mortos, ritos e custos**. *Mafia II* é **referência de atmosfera**, não checklist: exemplos de cobrança, invasão ou restos mortais para rito são ideias não obrigatórias. [[Nova Fase — O Sangue e a Rua]] é orientação dominante e [[Oportunidades de Cena — Crime, Sangue e Mortos (25-28-11-2026) — Reservado ao Mestre]] traz frentes condicionais. Sepulcro permanece coerente, porém **não monopoliza** próximas cenas; a campanha vira história de herdeiro entre crime, política noturna e morte. Sem tornar Henrico capanga, sem inventar ações/consentimento, sem atribuir delitos a todos os parentes.
 
