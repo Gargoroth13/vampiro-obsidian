@@ -35,3 +35,9 @@ Direção integral: [[Direção da Campanha — Reservado ao Mestre]].
 > Diretrizes para cenas futuras, não fatos retroativos. Hipóteses não equivalem a conhecimento de personagem.
 
 Personagem de alcance histórico e grande poder, mas não onisciente. Preservar a verdade reservada já registrada; dar-lhe estratégia, custos e limites consistentes. Não pressupor que conheça Henrico, saiba dos acontecimentos recentes ou esteja presente no Sepulcro. Seus interesses podem colidir com os do protagonista sem que o mundo exista apenas para confrontá-lo.
+
+
+---
+
+## Relato espiritual novo — 25/11/2026 ~21h51–21h54 (PDF OOC 30/11)
+A **manifestação parcial de [[Domenico Giovanni]]** perante [[Henrico Giovanni]] e [[Lorenzo]] atribuiu a **Augustus Giovanni** presença na violação de seu sepulcro em **1987**, buscando **receptáculo prateado** com algo que Domenico descreveu como batendo. [[Cesare Bellandi]] teria levado três páginas do *Il Libro delle Sette Promesse*. O coração de Domenico, segundo o próprio, foi separado **antes** de 1987 e confiado a mulher Giovanni desconhecida. **São alegações do espírito, não comprovação física de retirada por Augustus ou de conteúdo do receptáculo**. Não inferir automaticamente que Augustus ordenou o assalto em 2026, sequestro de Emilio ou atuação de Orsini. [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Matriz de Conhecimento]].
