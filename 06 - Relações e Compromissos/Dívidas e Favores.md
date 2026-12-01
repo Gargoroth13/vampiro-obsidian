@@ -26,3 +26,14 @@ Henrico pagou R$ 2.500 de adiantamento e mais R$ 3.500 a Marina após a alimenta
 ## 24/11/2026 — articulação noturna
 [[Aldo Giovanni]] e [[Pietro]] negociaram pagamento a segurança do [[Archivio Bellini]] para entrada de dois visitantes às 23h30, **ainda não executada**, valor exato não declarado. Cooperação limitada de Aldo e [[Leandro Vasconcelos]] no caso [[San Michele]] não criou boon formal de Henrico.
 Referências: [[Promessas]] · [[Matriz de Conhecimento]] · [[Sessão — Camarilla, Aldo e a noite do Archivio (24-11-2026)]].
+
+
+---
+
+## Favores e custos da sessão 25/11/2026 — fonte PDF OOC 30/11
+- [[Aldo Giovanni]] confiou a Henrico autoridade/recursos por uma noite, com [[Pietro]], [[Bruno Marchetti]] e [[Sandro Ricci]]. **Dedo de Domenico recuperado; resultado material favorável**. A operação deixou **três mortos diretamente por ação de Henrico** e uma contenção espiritual perturbada; isso pode gerar custos humanos, políticos e familiares, **sem punições automáticas já narradas**.
+- [[Silvano Rizzi]] prestou informação durante abordagem negociada; Henrico prometeu evitar exposição de esposa e filha **Bianca**. **Promessa futura ativa**, sem obrigação mensurada em dinheiro ou proteção concedida.
+- [[Rafael Moreira]] aceitou tentar verificar Mercedes **GDK2F84** por contato, em troca de brincadeira/promessa informal de um kit de ferramentas. **Nenhum resultado nem despesa comprovada**.
+- [[Henrico Giovanni]] ↔ [[Domenico Giovanni]]: acordo de palavra **sem juramento sobrenatural**, colaboração sobre objetos desaparecidos/pactos antigos e conhecimento; pode ser encerrado em caso de interesses divergentes. **Domenico disse considerar favor pessoal** eventual negociação bem-sucedida com Aldo; Aldo/Domenico chegaram a princípio de acordo sobre conselhos, sem favor quantificado.
+- [[Aldo Giovanni]] ↔ sequestradores [[Emilio Conti]]: negociação **27/11 20h**, lugar não dado, prova de vida de 11s recebida. **Nenhum resgate, pagamento, promessa financeira ou segurança duradoura consumados**.
+[[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Promessas]].
