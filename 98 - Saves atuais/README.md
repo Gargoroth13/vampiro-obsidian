@@ -1,5 +1,11 @@
 # Saves históricos
 
+## SALVE ATUAL — 26/11/2026, 20h47
+**Para retomar AGORA:** [[Salve — 26-11-2026 20h47, recepção de Ottavia]], [[Estado Atual]] e [[Sessão — De Aldo à audiência de Ottavia (25-26-11-2026)]]. Henrico chegou ao palacete em Higienópolis; **Ottavia acaba de se apresentar e estender a mão**, aguardando ação do jogador. **Nenhuma proposta nem Abraço.** O checkpoint de **25/11 23h11, carro de Aldo**, agora é histórico e não o ponto de retomada.
+
+---
+
+
 Esta pasta preserva os relatórios originais da crônica.
 
 - [[Convenção de comunicação e primeiro salve]]: convenções iniciais e primeiro relatório.
