@@ -1,0 +1,6 @@
+# Vittorio — recepção do palacete de Ottavia
+
+## Primeira aparição
+**26/11/2026, ~20h41–20h47**, no **[[Palacete de Ottavia — Higienópolis]]**, recebeu [[Henrico Giovanni]] que chegou cedo à audiência. Homem de cerca de cinquenta anos, terno escuro impecável, modos formais, apresentou-se como “**Vittorio, responsável pela recepção desta residência**”. Já conhecia nome e chegada de Henrico; elogiou as abotoaduras com brasão Giovanni, guiou-o ao salão e ofereceu bebida. Ao entrar [[Ottavia Giovanni]], endireitou-se e chamou-a *Signora*.
+
+**ATENÇÃO: personagem distinto de [[Vittorio Mancini]]**, ligado à operação da relíquia e ferido anteriormente. Não misturar ações, conhecimentos ou relações. Relação exata de trabalho, condição sobrenatural e demais segredos não estabelecidos. [[Sessão — De Aldo à audiência de Ottavia (25-26-11-2026)]] · [[Salve — 26-11-2026 20h47, recepção de Ottavia]].
