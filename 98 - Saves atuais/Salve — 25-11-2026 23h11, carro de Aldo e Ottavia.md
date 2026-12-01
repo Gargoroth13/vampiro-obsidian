@@ -27,3 +27,9 @@
 - Respeitar fonte: [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]]; [[Estado Atual]]; [[Matriz de Conhecimento]].
 
 **Após este salve: consultar a ficha atual de Aldo antes de sua próxima fala; consultar as fichas atuais dos demais NPCs antes de primeira interpretação, conforme [[Protocolo do Narrador — continuidade e agência]].** Não revelar planejamento secreto do Mestre.
+
+
+---
+
+## Complemento de precisão — mortes no terraço, fonte PDF págs. 1108–1113
+Henrico **não apenas participou de combate**: o primeiro segurança ficou gravemente ferido por canivete (d20 19), o segundo foi **nocauteado por Pietro**; Henrico então **deliberadamente matou ambos ainda incapacitados** (~21h12), com Pietro como testemunha. Os corpos foram jogados/ocultados no terreno abandonado (**d20 20 natural CD16**), com ajuda de Pietro. Somados a Toninho, são **três mortos diretamente pelas decisões de Henrico** nesta noite. Pietro advertiu que suas preocupações eram prudência e lealdade à família, não desafio a Henrico. **Ocorreu em cena e deve produzir consequências plausíveis, sem condenação automática que ainda não foi jogada**. Detalhes e fonte em [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]].
