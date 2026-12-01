@@ -624,3 +624,9 @@ Henrico libertou Helena, posicionou Cláudio junto à passagem da sala de equipa
 
 ## 25/11/2026 ~14h13 — depois do último salve (fato efetivamente jogado)
 **Henrico:** “Preocupado com o compromisso, Enzo?” **Enzo:** respondeu que o compromisso às 15h30 não é facilmente remarcável, mas ainda há mais de uma hora e não está expulsando Henrico/Helena. Admitiu preocupação com o que farão das informações; afirmou que Beatriz o procurou porque esperava sua ajuda, ele não a ajudou e agora ela desapareceu. **Última fala do NPC:** “Gostaria apenas de não acrescentar outro desaparecimento à lista.” **Sem confissão de envolvimento em Dario e sem novas provas sobre Beatriz.** O trio continua na mesa do [[Café Aroeira]], ~14h13, Henrico **ainda não respondeu, não ligou para Armando, não saiu**. A conversa **OOC de 30/11/2026** aprovou nova direção, não moveu a ficção nem informou NPCs. [[Estado Atual]] · [[Nova Fase — O Sangue e a Rua]].
+
+
+---
+
+## Registro OOC 30/11/2026 — sequência posterior incompleta (sem data diegética comprovada)
+Há um trecho posterior de jogo com [[Henrico Giovanni]], [[Aldo Giovanni]], [[Lorenzo]] e o espírito chamado [[Domenico]] na presença de velas/sombras. Henrico chama Domenico de “nosso parente”, propõe que possa aconselhar Aldo, pergunta “Como ele sabe de Emilio?” e sugere conversar/negociar com remetente desconhecido de mensagem. Posteriormente Henrico menciona **reunião com Ottavia**, alega incompatibilidade de agenda para outro encontro, despede-se de Domenico, propõe acompanhar Aldo até casa e diz estar cansado, porém bem. **Última fala:** “Queria falar com o senhor sobre amanhã, na verdade. Sobre Ottavia.” Não estão disponíveis data/hora exatas, resposta do tio, percurso nem o intervalo entre esse trecho e o Café Aroeira de 25/11 ~14h13. **Não atribuir eventos intermediários retroativos.** [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]].
