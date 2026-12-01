@@ -70,3 +70,14 @@
 **Henrico e [[Armando Ferraz]]:** colaboraram durante fuga San Michele; Armando resgatou pela galeria hidráulica, conduziu caminhão, depois foi confrontado pela tentativa de Henrico de incendiá-lo, apagou fogo e protestou. Henrico se desculpou, eles apertaram mãos. Armando aceitou cartão do hotel de Sorocaba, não quis dinheiro inicialmente e queria consultar esposa; a segurança da família importa. Em 25/11 Henrico **afirmou à Helena possuir contato de Armando** desde a oferta de hotel; não houve conversa efetiva depois, dígitos não registrados, **não presumir gratidão, dívida ou disponibilidade**.
 **Henrico e Helena:** sinalizou para ocultar conhecimento anterior de Armando, ela captou e desconversou com Enzo; recebeu sussurro sobre contato e fez alerta autônomo sobre limites do trabalhador. **Helena é humana e não sabe vampiros**.
 **Enzo e a dupla:** Enzo se irritou com ameaça de usar tio Álvaro, mas forneceu depoimento concreto sobre Beatriz/Armando/Vieira. Suspeitou de familiaridade e cochicho, porém **não sabe que Henrico possui telefone de Armando**, não se tornou aliado. [[Estado Atual]].
+
+
+---
+
+## Relações observadas em trecho posterior — salve OOC 30/11/2026
+- **Henrico — [[Aldo Giovanni]]:** sobrinho deseja acompanhá-lo até casa e falar sobre reunião com Ottavia; Aldo tem a próxima resposta, sem concordância assumida.
+- **Henrico — [[Domenico]]:** contato com espírito chamado Domenico, ao qual Henrico se refere como “nosso parente”; laço genealógico específico não comprovado. Propôs liberdade para aconselhar Aldo, sem confirmação de acordo.
+- **Aldo — Domenico:** interlocutores possíveis na proposta de Henrico, **relação e aceitação efetivas não recuperadas**.
+- **Henrico — [[Ottavia Giovanni]]:** ele declara reunião no dia seguinte ficcional; sem detalhes/resultado da interação.
+- **Henrico/Aldo — Emilio:** pergunta sobre como Domenico o conhece, **sem informação adicional recuperada**.
+[[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]].
