@@ -92,3 +92,9 @@ O ponto vivo é **[[Café Aroeira]]**, Pinheiros: [[Henrico Giovanni]] (humano),
 
 ## NOVA DIREÇÃO APROVADA — OOC 30/11/2026
 **Prioridade:** [[Nova Fase — O Sangue e a Rua]]. Consultar também [[Submundo Giovanni — Operações e Poder — Reservado ao Mestre]], [[Necromancia Vivida — Ritos e Consequências — Reservado ao Mestre]] e [[Oportunidades de Cena — Crime, Sangue e Mortos (25-28-11-2026) — Reservado ao Mestre]]. **Ottavia e Abraço voluntário em curto prazo são centrais;** reduzir domínio dos arquivos/Sepulcro, mostrar Giovanni mafiosos/necromantes, conflitos e relações. *Mafia II* é inspiração de atmosfera, não roteiro. **Retomada correta:** 25/11/2026 ~14h13, no Café Aroeira. Henrico perguntou a Enzo se estava preocupado com compromisso; Enzo disse que há tempo e encerrou: **“Gostaria apenas de não acrescentar outro desaparecimento à lista.”** Henrico ainda não respondeu nem ligou para Armando. [[Estado Atual]].
+
+
+---
+
+## Retomada canônica mais recente — 25/11/2026 23h11 (PDF de 30/11)
+**Não continuar no Café Aroeira**: a sessão prosseguiu até **23h11 de 25/11**, com [[Henrico Giovanni]] e [[Aldo Giovanni]] **no carro de Aldo** após conversa com [[Domenico Giovanni]] no necrotério de [[Lorenzo]]. Última fala de Henrico pede tratar do encontro com [[Ottavia Giovanni]] no dia seguinte; **Aldo ainda não respondeu**. Fonte prioritária: [[Estado Atual]] · [[Salve — 25-11-2026 23h11, carro de Aldo e Ottavia]] · [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]]. **Ottavia: 26/11 às 21h em Higienópolis, sem Lorenzo; negociação Emilio: 27/11 às 20h, local pendente.** O salve de 30/11 marcado “fragmento” está superado e serve apenas como histórico. Após cada Salve, reler a ficha atual dos NPCs antes de primeira interpretação.
