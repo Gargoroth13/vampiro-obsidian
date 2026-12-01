@@ -71,3 +71,16 @@ Henrico disse que **se Enzo não trouxesse nada, o próximo a ser procurado seri
 
 ## Declarações sobre agenda em cena posterior — salve OOC 30/11/2026
 Henrico **disse** ter reunião com [[Ottavia Giovanni]] e relacionou a “amanhã” em diálogo com [[Aldo Giovanni]]. A única evidência recuperada é a **fala do protagonista**; não se conhecem data absoluta, horário, local, condições, convite efetivamente visto ou aceite de Ottavia. A negociação de encontro com **remetente não identificado de mensagem** foi **proposta**, sem acordo verificável. Henrico **propôs acompanhar Aldo até casa**; não registrar deslocamento concluído. [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]].
+
+
+---
+
+## 25/11/2026 até 23h11 — compromissos corretos após o PDF OOC 30/11
+**Confirmado, com horário e lugar:** [[Ottavia Giovanni]] concedeu audiência a [[Henrico Giovanni]] para **26/11/2026 (quinta-feira), 21h, palacete em Higienópolis, São Paulo, Henrico sem Lorenzo**. Henrico confirmou via resposta a Aldo às 14h14. **Não significa Abraço prometido**, e Ottavia ainda não esteve em cena pessoalmente.
+**Emilio:** sequestradores enviaram vídeo de prova de vida e aceitaram **encontro para sexta-feira, 27/11/2026 às 20h, local ainda não fornecido**. Pedido inicial de **quinta 26/11 às 20h exclusivamente com Henrico sem Aldo** foi rejeitado por conflito com Ottavia; condição de quem pode comparecer no encontro final **ainda não especificada**. Aldo quer descobrir por que sequestradores pedem Henrico e pretende averiguar situação de Emilio.
+**Acordo com Domenico:** Henrico prometeu **investigar o que foi retirado do sepulcro em 1987**; [[Domenico Giovanni]] aceitou colaborar oferecendo conhecimento sobre pactos antigos e envolvidos. Acordo **verbal, sem vínculo sobrenatural, revogável por divergência**. Aldo e Domenico aceitaram em princípio contato como **conselheiro** sem poder de mando nem convocação de servos sem autorização, condicionado a contenção ritual que Lorenzo **não terminou até ~23h05**. Não registrar pacto vinculante ou permissão irrestrita.
+**Aldo/Henrico:** Aldo autorizou Henrico a comandar recuperação de relíquia e disponibilizou Pietro/Bruno/Sandro; missão de recuperar o dedo **CUMPRIDA**, com **selo externo rompido e três mortes**. Pedido de identificar e, se possível, **entregar vivo eventual traidor** não foi cumprido; ninguém identificado com certeza. Relíquia encontra-se **em guarda temporária de Lorenzo**. Aldo aceitou acompanhar Henrico em sedã até casa; **ainda em deslocamento 23h11**.
+**Silvano Rizzi:** Henrico deu palavra de não envolver a esposa e a filha **Bianca** no conflito ligado a Gino; promessa segue ativa, **não houve proteção garantida**.
+**Rafael:** troca informal/brincadeira sobre eventual compra de **kit de ferramentas** por consulta a placa Mercedes **GDK2F84**; Rafael aceitou tentar consultar contato sem se comprometer com resultado, **resultado não recebido**. Busca do [[Mitsubishi Lancer Evo X]] **adiada**, trato condicional Giulia/Lancer com Lorenzo **NÃO cumprido**.
+**Isabella:** Henrico a chamou de “minha noiva” perante Silvano, mas **pedido formal não ocorreu**; a joia encomendada continua secreta, sem aceitação de Isabella.
+[[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Estado Atual]].
