@@ -26,3 +26,10 @@ Quem morreu? O que essa entidade sabe **com origem plausível**? O que quer e po
 
 ## Limites de horror
 Horror gótico, luto, tabus, coerção espiritual, tragédia e tentação sem glamourizar violência aleatória; tratar mortais como pessoas. Não ameaçar Isabella ou Rafael gratuitamente só para forçar Abraço. O horror será mais forte com vontade própria e consequências do que com imagens grotescas sem efeito.
+
+
+---
+
+## PRIMEIRA CENA DE NECROMANCIA VIVIDA REALIZADA — 25/11/2026 21h44–23h05 (PDF OOC 30/11)
+**Fato consumado:** Henrico recuperou dedo mumificado de [[Domenico Giovanni]], rompendo **selo externo**, embora vidro estivesse intacto. [[Lorenzo]] realizou rito no necrotério, produzindo comunicação com **parte da vontade** de Domenico, seguido de [[Agnes]] e outros servidores interessados. Henrico, **humano**, conversou/negociou, **NÃO aprendeu nem executou rito**. Houve acordo **verbal sem juramento sobrenatural** e reconhecimento da autoridade decisória de Aldo em contato supervisionado com ancestral. **Contenção final ainda pendente**; primeira camada testada. Diferenciar afirmações do espírito sobre Augustus/Cesare, coração e receptáculo de fatos provados. Não converter potência narrativa em onisciência de espírito nem fazer todo ritual resolver todos mistérios.
+**Conseqüências humanas relacionadas:** missão de obter relíquia matou **Toninho e dois homens incapacitados executados deliberadamente por Henrico**; Pietro viu, e não se deve suavizar isso nem predeterminar punição. Registro operacional: [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Estado Atual]].
