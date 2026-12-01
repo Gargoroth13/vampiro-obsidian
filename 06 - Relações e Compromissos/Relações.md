@@ -81,3 +81,20 @@
 - **Henrico — [[Ottavia Giovanni]]:** ele declara reunião no dia seguinte ficcional; sem detalhes/resultado da interação.
 - **Henrico/Aldo — Emilio:** pergunta sobre como Domenico o conhece, **sem informação adicional recuperada**.
 [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]].
+
+
+---
+
+## Relações e consequências 25/11/2026 até 23h11 (fonte PDF OOC 30/11)
+- **Henrico–[[Aldo Giovanni]]:** tio confiou comando real de operação mafiosa, subordinados e recursos, sem controlar decisões de Henrico; missão de recuperar dedo foi bem-sucedida mas teve mortes e violação de selo. Às 23h11 conversam afetivamente **no carro de Aldo**; última fala de Henrico sobre Ottavia ainda sem resposta.
+- **Henrico–[[Roberto Giovanni]]:** telefonema sobre encontro Ottavia e ambição explícita por poder. Roberto manifesta cautela, afeto e conselhos. Nenhum abraço presencial: estavam ao telefone.
+- **Henrico–[[Helena Duarte (biomédica)]]:** amizade e passeio Farol Santander, flerte/possibilidade casual **recusado por Helena**; houve respeito aos limites, pedido de desculpas e despedida com beijo na **bochecha**, sem romance.
+- **Henrico–[[Lorenzo]]:** professor executou rito para comunicar-se com Domenico; protegeu Henrico de juramento sobrenatural e ficou de guardião provisório dos restos, **não mudou em cria/vampiro**.
+- **Henrico–[[Domenico Giovanni]]:** **acordo verbal** de investigação por conhecimento, sem pacto sobrenatural. O espírito como parente e potencial fonte de conselhos não se tornou subordinado; possui interesses conflitantes.
+- **[[Aldo Giovanni]]–Domenico:** aceitaram **princípio** de conselho sem poder decisório, condicionado à segurança/ritual; atrito e independência de ambos persistem.
+- **Henrico–[[Pietro]]:** Pietro atuou experientemente e presenciou fatos gravíssimos (três mortos no âmbito da operação); pode avaliar o sobrinho por sua conduta, não é obediente incondicional.
+- **Henrico–[[Silvano Rizzi]]:** obteve pistas por diálogo e prometeu não envolver esposa/filha **Bianca**; Silvano teme Gino/mandantes, não é automaticamente leal.
+- **Henrico–Isabella:** noiva apenas na **fala social a Silvano**; Isabella não recebeu pedido formal nem conhece anel/possível Abraço. Não converter essa palavra em mudança conjugal canônica.
+- **Aldo–Valéria/Chiara:** Valéria enviou mensagens sobre o retorno do marido, Chiara jantou/visitou; Aldo quer passar tempo com família além de responsabilidades mafiosas.
+- **Emilio–Domenico:** custodiante teria conversado sozinho com relicário por anos, segundo Domenico; vínculo real com “minha menina” desconhecido. Não presumir culpa por transferência de R$180 mil a Orsini.
+[[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Matriz de Conhecimento]].
