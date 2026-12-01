@@ -131,3 +131,8 @@ Na presença de Lorenzo, Domenico apresentou relatos sobre violação do própri
 
 ## 26/11/2026, 02h19 — Mensagem de madrugada
 Henrico escreveu que Lorenzo podia retornar à cobertura se não quisesse permanecer no necrotério com Domenico. Lorenzo respondeu ~**02h19** agradecendo, dizendo que a **primeira camada de contenção permanece estável**, mas que ficaria no antigo necrotério para concluir verificações e supervisionar relicário; avisaria se retornasse antes do amanhecer. **Não existe retorno confirmado nem conclusão de contenção completa** nos acontecimentos até 20h47. Não atribuir ao Doutor conhecimento de clínica, bebedeira, jantar ou chegada a Ottavia. [[Sessão — De Aldo à audiência de Ottavia (25-26-11-2026)]] · [[Salve — 26-11-2026 20h47, recepção de Ottavia]].
+
+---
+
+## Menções na conversa com Ottavia — 26/11 21h22–21h48
+[[Henrico Giovanni]] elogiou a atenção metódica de Lorenzo e disse que salvou sua vida na [[San Michele]] tanto por compaixão quanto por recusar perda do conhecimento que acumulou; confessou gostar do Doutor. [[Ottavia Giovanni]] disse ter estima por ele, provocou seu metodismo e aceitaria contribuição dele na formação de um possível recém-Abraçado. **Lorenzo NÃO esteve no encontro, não ouviu elogios e não possui ciência automática.** Henrico comunicou a Ottavia sobre a manifestação de Domenico pelo dedo mumificado, contenção e futura transferência, mas **não revelou endereço do necrotério**. Não inventar que Lorenzo concluiu todo o ritual ou autorizou revelar o fato a Ottavia. [[Salve — 26-11-2026 22h29, conversa e partitura de Ottavia]] · [[Sessão — Primeira audiência com Ottavia (26-11-2026, 20h47–22h29)]].

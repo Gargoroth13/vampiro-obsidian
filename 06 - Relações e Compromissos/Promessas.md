@@ -95,3 +95,14 @@ Henrico **disse** ter reunião com [[Ottavia Giovanni]] e relacionou a “amanh�
 - **Família:** jantar com pais e Luísa em 26/11 ocorreu, sem planos futuros firmes além de desejo de repetir/Natal cogitado. Luísa **ofereceu** levar Isabella para casa após saída de Henrico; deslocamento ainda não foi jogado.
 - **Joalheria:** Valentina informou trabalho em andamento, nenhuma data prometida; **noivado não ocorreu**.
 [[Sessão — De Aldo à audiência de Ottavia (25-26-11-2026)]] · [[Salve — 26-11-2026 20h47, recepção de Ottavia]].
+
+---
+
+## 26/11/2026 20h48–22h29 — Propostas e obrigações (DISTINGUIR)
+- **Proposta não vinculante de Ottavia:** considerar tornar-se a senhora do Abraço de Henrico, explicando riscos, ensino, obrigações e ausência de juramento mágico/laço de sangue exigido como condição. **NÃO há aceite definitivo, Abraço, data, aliança política concluída ou contrato**; Henrico ainda humano. Discurso de ambos sobre honestidade e respeito vale como posição expressa, não garantia sobrenatural executada.
+- **Possível colaboração política:** Ottavia quer que Henrico conheça argumentos de administradores sobre bens Giovanni e forme opinião própria; **não houve aceite explícito de tarefa nem acesso concedido**.
+- **Auxílio à relíquia:** Ottavia ofereceu assessoria discreta para transporte/segurança de dedo de Domenico; **Henrico não contratou nem revelou local**; contenção total não confirmada.
+- **Recado aceito verbalmente:** **Henrico prometeu** passar a Domenico mensagem de Ottavia sobre antiga discussão dos sinos de San Michele em Veneza, ela ainda considerando sua interpretação correta. **Pendente; Domenico não foi contatado após a audiência.**
+- **Cartão da equipe pessoal de Ottavia:** oferecido, sem retirada física narrada.
+- **Partitura “Il Ritorno”:** **empréstimo proposto** de caderno de Ottavia, sobre mesa desde 22h29, **sem aceite/retirada narrados**. Não converter em presente ou dívida. 
+[[Salve — 26-11-2026 22h29, conversa e partitura de Ottavia]] · [[Sessão — Primeira audiência com Ottavia (26-11-2026, 20h47–22h29)]].

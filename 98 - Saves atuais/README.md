@@ -1,5 +1,11 @@
 # Saves históricos
 
+## CHECKPOINT ATUAL — 26/11/2026, 22h29
+**Retomada PRIORITÁRIA:** [[Salve — 26-11-2026 22h29, conversa e partitura de Ottavia]], [[Sessão — Primeira audiência com Ottavia (26-11-2026, 20h47–22h29)]] e [[Estado Atual]]. No **salão de música** de Ottavia, após conversas extensas e ambos tocarem o Bösendorfer Imperial, **Ottavia ofereceu emprestado o caderno original azul de “Il Ritorno”, colocou-o perto de Henrico e disse “Quanto à amizade, meu caro, creio que começamos bem.”** Henrico **NÃO respondeu ou pegou a partitura**. **Possibilidade séria de futuro Abraço foi conversada, mas ele ainda é HUMANO, sem juramento/Abraço/aliança concluída.** Estados anteriores, inclusive 26/11 20h47, agora são **históricos**, não ponto de retomada.
+
+---
+
+
 ## SALVE ATUAL — 26/11/2026, 20h47
 **Para retomar AGORA:** [[Salve — 26-11-2026 20h47, recepção de Ottavia]], [[Estado Atual]] e [[Sessão — De Aldo à audiência de Ottavia (25-26-11-2026)]]. Henrico chegou ao palacete em Higienópolis; **Ottavia acaba de se apresentar e estender a mão**, aguardando ação do jogador. **Nenhuma proposta nem Abraço.** O checkpoint de **25/11 23h11, carro de Aldo**, agora é histórico e não o ponto de retomada.
 

@@ -184,3 +184,13 @@ Referências: [[Archivio Bellini]] · [[Helena Voss]] · [[Álvaro Bellini]] · 
 - **Material genético de Henrico:** uma coleta foi entregue ao laboratório da clínica em **04/11** e, em **26/11**, a clínica confirmou registro de coleta anterior. **Não há resultado laboratorial documentado, unidades viáveis nem comprovação de congelamento final; não afirmar armazenamento plenamente contratado.** Isabella foi apresentada ao setor de documentos para indicação como responsável designada; autorizações específicas e requisitos legais/clínicos pendentes. Clínica sem nome próprio canônico no relato consolidado.
 - **Veículo:** Alfa Romeo Giulia levado da casa de Aldo à cobertura e, em 26/11, à residência dos pais e ao palacete. Último local: propriedade de Ottavia em Higienópolis, ~20h41.
 [[Sessão — De Aldo à audiência de Ottavia (25-26-11-2026)]] · [[Salve — 26-11-2026 20h47, recepção de Ottavia]].
+
+---
+
+## Objetos e ofertas — palacete de Ottavia 26/11 20h48–22h29
+- **Cartão de contato de Ottavia:** ofereceu ao protagonista **pequeno cartão de papel espesso com número telefônico de sua equipe pessoal**, deslizando-o sobre a mesa do salão de recepção. **Henrico não o pegou explicitamente; não registrar automaticamente posse nem número literal**, que não foi dito em voz alta.
+- **Partitura manuscrita “Il Ritorno”:** **caderno de capa de couro azul-escuro**, páginas amareladas, notação musical com correções em tintas distintas, fita de seda. Ottavia disse ter aprendido a peça com professor de Veneza, autoria original desconhecida; frase marginal **“Non avere fretta di arrivare”**. Na **sala de música às 22h29**, colocou caderno perto de Henrico e ofereceu **APENAS EMPRESTADO**, expressamente não de presente, e disse querer ouvi-lo tocá-la um dia. **Henrico NÃO respondeu ou pegou o objeto ainda; pertence a Ottavia.**
+- **Piano:** Bösendorfer Imperial de **97 teclas** na sala de música do palacete; Henrico tocou “Damocles”, Ottavia tocou “Il Ritorno”; piano **não presenteado nem emprestado para remoção**.
+- **Dedo de Domenico:** Henrico disse à anciã que está contido em **local secreto e seguro** e planeja transporte futuro; **ele NÃO revelou localização**, e nenhuma transferência aconteceu em cena; conclusão total da contenção não comprovada.
+- **Foto/planta de imóvel na pasta de couro:** mostrada como exemplo de disputa entre administradores Giovanni; **não consta entrega de documento, acordo de tarefa ou identificação suficiente de imóvel**.
+[[Salve — 26-11-2026 22h29, conversa e partitura de Ottavia]] · [[Sessão — Primeira audiência com Ottavia (26-11-2026, 20h47–22h29)]].
