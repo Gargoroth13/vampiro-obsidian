@@ -66,3 +66,11 @@
 - Não confundir **Marcelo do galpão** com [[Marcelo Vieira]], nem as empresas Orsini com mandante final comprovado, nem tratar alegações sobre 1987 como evidência independente.
 - Não atribuir a Helena, Isabella, Roberto, Rafa, Enzo ou Lorenzo conhecimentos de operações sem conversa/transmissão. Não anunciar **segredos reservados ao Mestre** como fatos do protagonista.
 - Após Salve reler fichas dos NPCs antes de primeira interpretação; consultar [[Matriz de Conhecimento]].
+
+
+---
+
+## Precisão adicional conferida no PDF — páginas 1108–1113 (22ª hora fictícia)
+**Terraço da confecção ~21h10–21h14:** Henrico atingiu o **primeiro homem no pescoço com canivete** (d20 19 contra CD14), deixando-o gravemente ferido **ainda vivo**. Pietro golpeou o **segundo homem** com a coronha até deixá-lo **inconsciente**. **Não foram mortes automáticas do confronto inicial.** O jogador então **determinou expressamente** que Henrico terminasse a vida do primeiro com golpe fatal na cabeça e **cortasse a garganta do segundo enquanto ele ainda estava desacordado**. A narração confirmou que **ambos morreram por essas ações voluntárias de Henrico**, à ~21h12. Pietro **testemunhou**, manifestou cautela e reprovou confundir sua advertência com deslealdade, mas ajudou a ocultar os dois corpos no terreno abandonado ao lado da confecção (**d20 20 natural contra CD16, ~21h14**). Resultado: **três mortes confirmadas diretamente por Henrico no total, incluindo Toninho**. Três 20 naturais relevantes na noite: esconder-se no depósito, chegar ao terraço para escuta e ocultar corpos. Não suavizar esse registro ou reatribuir mortes a Pietro; não predeterminar punição que ainda não ocorreu.
+
+**Identificações secundárias:** [[Bruno Marchetti]] disse servir os Giovanni havia **16 anos**; [[Sandro Ricci]] disse ter trabalhado **6 anos como motorista de segurança e antes servido no Exército**. [[Silvano Rizzi]] exibiu telefone de Gino Caruso **(11) 99874-3621** (número comunicado em cena, disponibilidade atual desconhecida); disse que [[Clara Vescovi]] dirigia Mercedes preto, usava broche serpente/cruz e era conhecida como **“a Viúva”**, relato não suficiente para identificar motorista na filmagem. Para preservação de prova, a **gravação da reunião** permanece com Henrico ao retirar-se. 
