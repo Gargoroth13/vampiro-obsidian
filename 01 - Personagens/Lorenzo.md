@@ -111,3 +111,9 @@ Conduziu Alfa Giulia à cobertura Paulista ~02h12, **devolveu chaves a Henrico**
 
 ## Necromancia viva — orientação OOC 30/11/2026
 Lorenzo, o Doutor, é **vampiro Hecata de 9ª**, necromante e pesquisador, **não apenas consultor de documentos**. Sua prática pode trazer encontros espirituais, ritos, objetos mortuários e dívidas antigas em locais físicos, com custos, perigos e limites; não dar Disciplinas a Henrico humano só porque assiste. Possui interesses próprios e pode discordar de Aldo, Ottavia e Henrico; mantém personalidade reservada, orgulhosa, metódica, ironia rara. Necromancia cruza poder mafioso Giovanni, mas não é ferramenta infalível para revelar Sepulcro. **Continuidade:** ainda dorme protegido na suíte leste da cobertura Paulista durante o encontro diurno do Café Aroeira ~14h13; não soube do diálogo Enzo/Helena nem de diretrizes OOC. [[Necromancia Vivida — Ritos e Consequências — Reservado ao Mestre]] · [[Nova Fase — O Sangue e a Rua]].
+
+
+---
+
+## Cena recente referida no salve OOC 30/11/2026 (data ficcional indeterminada)
+O trecho final do jogo e o pedido de arte do jogador situam [[Lorenzo]] com [[Henrico Giovanni]], [[Aldo Giovanni]] e manifestação do espírito **[[Domenico]]**, entre velas/sombras. **Não há fala, ritual específico executado por Lorenzo, resultado mágico ou conhecimento sobre Emilio atribuíveis a ele no material visível.** Não usar a imagem artística como evidência de poderes adquiridos por Henrico. [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]].
