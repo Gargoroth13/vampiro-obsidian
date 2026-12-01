@@ -10,3 +10,10 @@ Acertou via responsável do turno noturno, com pagamento e favores, **possível 
 Não sabe automaticamente dos rituais, vampirismo de Lorenzo, conteúdo dos lotes, joia de noivado ou detalhes de acordos com Camarilla. Motivações e grau de conhecimento precisam ser revelados em futuras cenas.
 ## Referências
 [[Aldo Giovanni]] · [[Henrico Giovanni]] · [[Archivio Bellini]] · [[Vettore Logística]] · [[Cesare Bellandi]] · [[Arcádia Administração Patrimonial]] · [[Em Aberto]] · [[Matriz de Conhecimento]]
+
+
+---
+
+## Operação de Henrico 25/11/2026 18h35–23h03 (PDF OOC 30/11)
+Por ordem de Aldo, [[Pietro]] atuou como **operador e conselheiro experiente subordinado ao comando operacional de [[Henrico Giovanni]]**, com [[Bruno Marchetti]] e [[Sandro Ricci]] na equipe. Pietro acompanhou ida a Silvano Rizzi, infiltração do galpão e escuta no terraço da antiga confecção. **Testemunhou morte de [[Toninho]] por Henrico**, ordem de cortar dedo do cadáver para trocar na caixa, recuperação do dedo verdadeiro e rompimento do selo externo. Participou do confronto no terraço contra dois homens armados que morreram depois; **não reduzi-lo a espectador, nem atribuir-lhe atitudes/culpa que a cena não narrou**. Conhece **três mortes** na operação e preocupa-se com consequências. Ajudou a preservar gravação de Henrico das conversas Vescovi/Caruso/Orsini e recuperou celular de filmagem ao fim. Avaliou necessidade de retirada, e Henrico decidiu sair após recuperar relíquia.
+Através de sua rede, recebeu notícia de saída/desaparecimento de [[Emilio Conti]] ~20h26 com mulher apresentada como sobrinha. Forneceu a Aldo informação de **transferência R$180 mil da conta Emilio para Orsini**, sem atribuir autorização ao custodiante. Por instrução de Aldo, respondeu à mensagem de sequestradores, pediu prova de vida, intermediou contraproposta de horário: encontro **sexta 27/11 20h, lugar pendente**. **Pietro não presenciou o primeiro diálogo espiritual entre Lorenzo, Henrico e Domenico**, não pode citar seus detalhes sem informação transmitida. [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Estado Atual]].
