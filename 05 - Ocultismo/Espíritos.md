@@ -14,3 +14,10 @@ Henrico estudou com Lorenzo conceitos sobre aparições/Wraiths, Corpus, Pathos,
 
 ## Referências
 [[Necromancia]] · [[Vampiros]] · [[Custode delle Anime]] · [[Vittoria Giovanni]] · [[Projeto Sepulcro]] · [[Informações Não Confirmadas]]
+
+---
+
+## Manifestação de Domenico Giovanni — 25/11/2026 21h44–23h05 (PDF OOC 30/11)
+[[Lorenzo]] executou rito em seu **antigo necrotério na Rua dos Franceses**, diante de [[Henrico Giovanni]], usando dedo mumificado de [[Domenico Giovanni]] recuperado em galpão. **Selo externo rompido pela transferência**, cilindro de vidro intacto. O fenômeno permitiu contato com **parte da vontade de Domenico vinculada aos restos**, sem provar recuperação de alma completa, e apresentou sombras, velas e voz. **Henrico humano não executou rito**.
+[[Agnes]], governanta morta em 1889, foi ouvida e outros servidores espirituais responderam; não presumir que todos atravessaram o Véu ou que podem ser controlados sem custo. Domenico quer esclarecimentos sobre pactos violados, objetos retirados em 1987 e contato com servidores. Henrico/Domenico **aceitaram acordo verbal sem juramento sobrenatural**. [[Aldo Giovanni]] admitiu contato do ancestral como **conselheiro que não toma decisões nem convoca livremente**, sujeito à contenção adequada; **Lorenzo testou somente a primeira camada**, sem garantir conclusão. Relíquia permaneceu com Lorenzo ao fim (~23h05).
+**Distinção:** comunicação confirmada em cena ≠ veracidade independente de todas as alegações do espírito sobre Augustus, Cesare, coração e receptáculo prateado. [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Matriz de Conhecimento]].
