@@ -18,3 +18,9 @@
 
 ## Atualização observável — 25/11/2026 ~10h17
 Henrico soube por [[Aldo Giovanni]] que o tio **já contatou uma agente feminina de Ottavia no Brasil naquela manhã** e forneceu o nome de Henrico e de seu pai Roberto. A agente perguntou idade e se houve apresentação formal; Aldo cogitou resposta fim da tarde. **Até ~13h59 NÃO houve resposta, convite, encontro, proposta ou Abraço.** Não declarar que Ottavia pessoalmente ouviu a conversa ou está em São Paulo. **Henrico não conhece sua geração**; detalhes secretos exclusivamente em [[Ottavia Giovanni — Reservado ao Mestre]].
+
+
+---
+
+## Registro posterior OOC 30/11/2026 — apenas o que Henrico declarou
+No trecho final de narrativa de data ficcional indeterminada, [[Henrico Giovanni]] disse possuir **reunião com Ottavia**, aparentemente em relação a **“amanhã”**, e mencionou essa reunião ao discutir a agenda e depois em conversa privada com [[Aldo Giovanni]]. Esta é uma **declaração posterior do protagonista**: o trecho recuperado não inclui aceite de Ottavia, horário, lugar, condições, presença ou resposta dela. Portanto o registro anterior “nenhum convite até 25/11 ~14h13” continua histórico, **não deve ser aplicado cegamente a esta cena mais recente**. Não inferir Abraço ou informações reservadas. [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]].
