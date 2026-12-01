@@ -1,4 +1,7 @@
 # Salve — 30/11/2026 (OOC): Domenico e conversa sobre Ottavia
+
+> **⚠️ REGISTRO FRAGMENTÁRIO SUPERADO EM 30/11/2026 PELO PDF ORIGINAL (PÁGINAS 960–1182).** Este arquivo foi criado sem o conteúdo completo, e suas declarações de “hora/local desconhecidos”, “reunião com Ottavia não confirmada”, “acordo com Domenico não comprovado” e “não houve chegada ao carro” **não são mais válidas para o ponto atual**. A fonte correta é [[Salve — 25-11-2026 23h11, carro de Aldo e Ottavia]], com [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]]. Preserva-se este fragmento **somente como histórico da falha de migração**, nunca como estado canônico.
+
 > **Checkpoint de continuidade parcial:** feito com o trecho final de jogo visível nesta conversa, sem o restante da sessão. A data 30/11/2026 é a data do comando fora de jogo. **Hora, lugar e data dentro da ficção não estão registrados.** O checkpoint anterior completo era 25/11/2026 ~14h13, no Café Aroeira; não inventar a transição entre esses episódios.
 
 ## Premissa e situação
