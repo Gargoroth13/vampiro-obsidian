@@ -664,3 +664,9 @@ Lorenzo soube por Henrico do roubo e relíquia, preparou necrotério, **ele pró
 Emilio saiu por garagem ~20h26 na companhia de mulher apresentada como sobrinha, vínculo desconhecido; vídeo às ~23h confirma que estava ferido e vivo naquele momento. **Não sabemos sua participação voluntária, quem ordenou transferência, localização, se o vídeo foi coercitivo, nem por que querem especificamente Henrico**. Remetente desconhecido conhece nome de Henrico e pediu reunião inicialmente sem Aldo; não atribuir onisciência.
 ### Roberto, Isabella, Helena, Rafael, Enzo, demais
 Roberto **foi informado sobre a audiência Ottavia** por telefonema e conhece a própria experiência remota na Itália, **não** detalhes posteriores da relíquia/vidas/mortes sem relato. Helena conhece saída do Café e passeio ao Farol Santander, seus limites românticos; **não sabe vampiros nem operação**. Rafael sabe de tentativa adiada do Evo e pedido sobre Mercedes GDK2F84, **não** motivos/mortes ou rito. Isabella permanece sem conhecimento do pedido de casamento/anel e não recebeu confissão do encontro com Helena ou da operação. Enzo sabe diálogo no Café até saída, **não** Ottavia, galpão ou reunião de Emilio. Nenhum conhecimento passa automaticamente de jogador para NPC.
+
+
+---
+
+## Exatidão da testemunha Pietro — PDF 1111–1113
+**Pietro viu**: Henrico matando o primeiro adversário quando já estava gravemente ferido e o segundo quando estava inconsciente após ter sido nocauteado pelo próprio Pietro; **ambas mortes por ações de Henrico**. Ele questionou a interpretação de Henrico de sua cautela como falta de lealdade e disse trabalhar para a família havia **23 anos**. Ajudou a ocultar os corpos, não executou os golpes finais. Não distribuir esse conhecimento a Bruno, Sandro, Aldo ou qualquer terceiro sem relato. [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]].
