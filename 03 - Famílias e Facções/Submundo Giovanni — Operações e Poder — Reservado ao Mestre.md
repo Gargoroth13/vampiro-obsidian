@@ -32,3 +32,8 @@ Local físico, beneficiário humano, oponente com interesse próprio, escolha de
 
 ## Regra de rigor
 Aldo já ordenou apurações por Pietro e tomou medidas cautelosas na Vettore; não retroagir um império criminoso específico com nomes, empregados, propriedades, valores ou contratos que nunca foram fixados. Expandir gradualmente com causas plausíveis. [[Família Giovanni]] · [[Aldo Giovanni]] · [[Agenda Familiar — Reservado ao Mestre]] · [[Matriz de Conhecimento]].
+
+---
+
+## MARCO EFETIVAMENTE JOGADO 25/11/2026 — primeira operação sob comando de Henrico (PDF OOC 30/11)
+**Separar acontecimentos de planejamento:** Aldo designou Henrico **responsável pela recuperação do dedo de [[Domenico Giovanni]]**, com [[Pietro]], [[Bruno Marchetti]], [[Sandro Ricci]] e veículo blindado. A missão mostrou poder mafioso concreto sem tratar Henrico como capanga: abordou [[Silvano Rizzi]], rastreou Vescovi, entrou em galpão e **RECUPEROU a relíquia** (selo externo rompido). Em contrapartida, **Henrico matou deliberadamente Toninho e, mais tarde, dois homens já incapacitados na confecção; total TRÊS mortes executadas por Henrico**, Pietro presente e preocupado com consequências. Não desfazer vitória, não absolver automaticamente. O áudio/vídeo da reunião Vescovi/Orsini está com Henrico; mandante real desconhecido. [[Emilio Conti]] desapareceu; encontro negociado para **27/11 20h, local pendente**. A audiência de [[Ottavia Giovanni]] foi confirmada **26/11 21h Higienópolis sem Lorenzo**. **Continuar da conversa no carro de Aldo às 23h11**, não do café. Não transformar episódio em nova série de carimbos/documentos. Fonte: [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Estado Atual]].
