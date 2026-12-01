@@ -30,3 +30,36 @@ Não inventar biografia, genealogia, natureza espectral específica, grilhões, 
 
 ## Recado de Ottavia pendente — 26/11 21h44–21h48
 Na audiência, [[Henrico Giovanni]] revelou a [[Ottavia Giovanni]] que conversou com a manifestação parcial de Domenico conduzida por Lorenzo e que o dedo está em lugar secreto sob contenção; não revelou onde. Relatou alegações de Domenico sobre **Cesare Bellandi levando três páginas** de *Il Libro delle Sette Promesse* e **Augustus Giovanni retirando receptáculo prateado com algo pulsante** na violação de 1987; permanece **testemunho espiritual não verificado independentemente**. Ottavia afirmou conhecer Domenico e pediu que Henrico lhe transmita recado sobre antiga discussão dos **sinos de San Michele em Veneza**, dizendo que “continua considerando sua interpretação correta”. **Henrico prometeu transmitir, mas NÃO voltou ao necrotério e Domenico NÃO recebeu ainda.** Não presumir história real dos sinos além do relato de Ottavia. [[Salve — 26-11-2026 22h29, conversa e partitura de Ottavia]] · [[Sessão — Primeira audiência com Ottavia (26-11-2026, 20h47–22h29)]].
+
+---
+
+## Diretrizes observáveis de interpretação, conhecimento e objetivos — revisão OOC 01/12/2026
+> Este bloco organiza material já jogado, sem criar biografia, revelações ou motivações ocultas retroativas. Para planejamento do Mestre, ler também o dossiê **reservado** separado. Não tratar hipóteses narrativas como verdades demonstradas.
+
+### Personalidade inferível das atitudes em cena
+- **Postura:** ancestral Giovanni habituado a ser tratado como alguém de peso na família; fala como interlocutor político com história própria, não como um efeito mágico ou oráculo à disposição do protagonista.
+- **Traços demonstrados / interpretação plausível:** orgulho da própria história e pactos; indignação diante da profanação do sepulcro; capacidade de barganha e aceitar condições práticas; interesse vivo em ser ouvido e influenciar decisões; vínculo antigo com criados espirituais, como Agnes. Pode ser perspicaz, exigente e até desafiador quando algo toca em seus assuntos. **Detalhes de humor, voz e temperamento não precisam ser fixados sem evidência.**
+- **Duas faces compatíveis:** aceita um acordo de palavra revogável e limites de manifestação, mas não equivale a subordinação afetiva nem a confiança incondicional em Aldo ou Henrico.
+- **Agência:** pode argumentar, contestar, sugerir e rejeitar propostas ou guardar informação que considere perigosa; **não ordena Aldo nem invoca servidores sem autorização**, conforme o princípio aceito no necrotério. Conflitos têm consequências e razões, não antagonismo automático.
+
+### O que Domenico conhece, afirma conhecer e ignora
+- **Tem experiência pessoal alegada** sobre seu sepulcro, pactos antigos, livro, separação ritual do próprio coração antes de 1987, e sobre os eventos de 1987 envolvendo Cesare e Augustus. São **depoimentos espirituais**: para os demais, ainda não foram materialmente confirmados. Não atribuir automaticamente a ele o que ocorreu depois que sua consciência deixou de acompanhar o mundo.
+- **Ouviu dos vivos no necrotério, em 25/11:** o nome e os interesses de Henrico, ambição confessada por Henrico de subir o máximo na família, o compromisso verbal de investigar violação em troca de conhecimento, e a autoridade que Aldo reivindica sobre os assuntos atuais. Ouviu conversas sobre o relicário, contenção e negociação; distinguir aquilo efetivamente ouvido do que outros discutiram fora de seu alcance.
+- **Alega conhecer Emilio** por conversas feitas diante de seu relicário no passado, citando “minha menina” e pedido de perdão. Não sabe necessariamente **quem** seja a menina, se Emilio colaborou voluntariamente com os sequestradores, onde está ou o que ocorreu longe do relicário.
+- **Conhece Ottavia por experiência própria declarada**, mas não presenciou a audiência de 26/11 à noite, não recebeu recado dos sinos de San Michele nem foi informado de possível Abraço de Henrico, de “Damocles”, de “Il Ritorno”, de encontro marcado para 29/11 ou dos fatos pessoais de Isabella. Só poderá saber mediante informação transmitida em cena ou mecanismo sobrenatural efetivamente demonstrado.
+- **Não comprovados/desconhecidos:** alcance efetivo de sua percepção quando não manifestado, alma integral ou fragmento, controle sobre outros mortos, grilhões exatos, poderes, identidade da mulher que recebeu seu coração, conteúdo/localização atual do receptáculo, intenções atuais de Cesare e Augustus, resultado completo da contenção e ações de terceiros em tempo real. **Nunca usá-lo como narrador onisciente.**
+
+### Objetivos declarados e limites atuais
+1. **Investigar a violação de 1987**, descobrir o destino do que foi levado e dos pactos que diz terem sido quebrados.
+2. **Trocar informação por investigação** com Henrico, sob **acordo verbal revogável, não juramento sobrenatural**.
+3. **Ter voz de conselheiro** quando Aldo consentir, sem poder de comando político, e preservar algum acesso controlado à comunicação com mortos de sua antiga casa.
+4. **Preservar sua própria autonomia e dignidade** dentro das proteções supervisionadas por Lorenzo; até o momento aceitou cautela e não chamar espíritos livremente. Isso **não é permissão para burlar lacres**.
+5. **Agnes e demais servidores** têm individualidade; o chamado foi respondido, mas sua reação e compromissos futuros não foram controlados definitivamente.
+
+### Estado temporal para próxima cena
+- **Última manifestação efetivamente registrada:** 25/11, por rito de Lorenzo no antigo necrotério da Rua dos Franceses, com Aldo e Henrico. Às ~22h59, a **primeira camada de contenção** foi testada com sucesso; **não** se confirmou contenção final nem transferência.
+- **26/11 ~02h19:** Lorenzo informou por mensagem a Henrico que seguia no necrotério fazendo verificações. **26/11 ~22h47:** Lorenzo reafirmou ao telefone que ainda está no necrotério, com a primeira camada estável e proteções secundárias em ajuste; **a relíquia não foi transportada** e ele continua cauteloso.
+- **26/11 ~22h48:** Henrico anunciou estar bem após encontro com Ottavia e querer falar pessoalmente; Lorenzo o convidou ao necrotério e disse preparar café. **A ligação não incluiu o conteúdo do encontro**. Em seguida, Henrico declarou estar a caminho. **Domenico ainda não foi chamado nesta nova cena nem ouviu o recado de Ottavia.**
+- **Ao aparecer:** exigir meio plausível de manifestação (ritual ou contenção com acesso supervisionado) conforme estabelecimento da cena. Permitir reação própria, mas não inventar conhecimento dos acontecimentos do palacete.
+
+[[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Salve — 26-11-2026 22h29, conversa e partitura de Ottavia]] · [[Matriz de Conhecimento]].
