@@ -85,3 +85,9 @@
 
 ## 25/11/2026 ~14h13 — depois do último salve (fato efetivamente jogado)
 **Henrico:** “Preocupado com o compromisso, Enzo?” **Enzo:** respondeu que o compromisso às 15h30 não é facilmente remarcável, mas ainda há mais de uma hora e não está expulsando Henrico/Helena. Admitiu preocupação com o que farão das informações; afirmou que Beatriz o procurou porque esperava sua ajuda, ele não a ajudou e agora ela desapareceu. **Última fala do NPC:** “Gostaria apenas de não acrescentar outro desaparecimento à lista.” **Sem confissão de envolvimento em Dario e sem novas provas sobre Beatriz.** O trio continua na mesa do [[Café Aroeira]], ~14h13, Henrico **ainda não respondeu, não ligou para Armando, não saiu**. A conversa **OOC de 30/11/2026** aprovou nova direção, não moveu a ficção nem informou NPCs. [[Estado Atual]] · [[Nova Fase — O Sangue e a Rua]].
+
+
+---
+
+## CONTINUAÇÃO EFETIVAMENTE JOGADA 25/11, 14h14–23h11 (PDF exportado 30/11)
+**Este documento narrava a manhã e início da tarde** até o Café Aroeira ~14h13. O ponto do café **NÃO É MAIS ATUAL**. A continuação inteira está em [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]]. Nela, **Ottavia concede audiência 26/11 21h Higienópolis sem Lorenzo**, Henrico sai do café, conversa com Roberto/Rafael, passeia com Helena, lidera missão mafiosa e recupera dedo de Domenico, testemunha rito feito por Lorenzo, negocia com Domenico/Aldo e recebe situação de Emilio. **Ponto exato final: 25/11 23h11 no carro de Aldo**, última fala de Henrico pedindo conversa sobre Ottavia, ainda sem resposta. [[Estado Atual]] · [[Salve — 25-11-2026 23h11, carro de Aldo e Ottavia]].
