@@ -36,3 +36,8 @@ Um **herdeiro Giovanni humano e privilegiado** entrando no poder da família ita
 
 ## Proteções de cânone
 Segredos Augusto/Vittoria/Custode/Dario e Círculo da Soleira continuam fixos; Beatriz desaparecida, fita 19-B/04 não localizada; Álvaro apenas recebedor; Helena/Isabella/Rafael humanos que não conhecem vampiros; Enzo no café 14h13, sem revelar contato de Armando; Lorenzo dorme durante dia; Ottavia ainda não apareceu. [[Matriz de Conhecimento]].
+
+---
+
+## PRIMEIRO RESULTADO EM JOGO DA NOVA DIREÇÃO — 25/11/2026 (PDF OOC 30/11)
+**A orientação acima foi EXECUTADA após ~14h13**: a rede de Ottavia **confirmou audiência para 26/11 21h em Higienópolis, sem Lorenzo**, e Henrico aceitou; [[Aldo Giovanni]] lhe entregou comando de recuperação da relíquia de [[Domenico Giovanni]], com subordinados, risco, violência, vitória material e custos. Na mesma noite, rito necromântico de Lorenzo provocou **manifestação de parte da vontade de Domenico**, intervenção de [[Agnes]] e negociação real entre vivo e morto. A operação deixou **três mortes deliberadas por Henrico**, observadas na medida descrita em [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]]. **Esse progresso é FATO JOGADO**, não sugestão futura. Ottavia ainda não apareceu pessoalmente nem Abraçou Henrico; morte de Emilio não ocorreu, apenas vídeo de vida e negociação pendente em **27/11 às 20h sem local**. **A retomada agora é 25/11 às 23h11 no carro de Aldo**, não no Café Aroeira. Preservar agência e consequências; acompanhar avanço sem voltar à burocracia. [[Estado Atual]].
