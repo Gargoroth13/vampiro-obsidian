@@ -38,3 +38,9 @@ Família extensa de Henrico, ligada à influência, negócios patrimoniais e tra
 
 ## Nova direção de ambientação (OOC 30/11/2026)
 **Os Giovanni não são apenas gestores de patrimônio.** O núcleo poderoso tem influência **mafiosa**, relações de coerção, dívidas e negócios ilícitos, além da necromancia Hecata e das empresas lícitas. Mostrar essa face por encontros com gente de carne e osso e por consequências reais, não por relatórios. **Não presumir** que todas as empresas, esposas, parentes civis ou empregados são criminosos ou sabem vampiros. Henrico é um herdeiro com recursos e escolhas, não capanga. [[Submundo Giovanni — Operações e Poder — Reservado ao Mestre]] · [[Nova Fase — O Sangue e a Rua]].
+
+
+---
+
+## Rede familiar e atos reais — 25/11/2026 à noite (PDF OOC 30/11)
+[[Aldo Giovanni]] confiou a [[Henrico Giovanni]] o comando de recuperar relíquia de [[Domenico Giovanni]], ancestral necromante, com [[Pietro]], [[Bruno Marchetti]] e [[Sandro Ricci]]. Henrico recuperou o dedo no galpão dos Vescovi e três homens foram mortos por ações dele durante a operação. **Não normalizar essa conduta como unanimemente aprovada por todos os familiares**; Pietro advertiu sobre consequências. [[Ottavia Giovanni]] confirmou audiência de Henrico para **26/11 21h, Higienópolis sem Lorenzo**; nenhum Abraço ocorreu. [[Valéria Mancini Giovanni]] e [[Chiara Giovanni]] tinham noite familiar separada enquanto Aldo trabalhava; esposa perguntou pelo retorno, filha visitou para jantar. **[[Domenico Giovanni]]** manifestou parte de sua vontade por rito de Lorenzo e negociou condição de conselheiro sem autoridade decisória. Tudo pode afetar as relações Giovanni, mas não atribuir notícias a parentes que não foram avisados. [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Matriz de Conhecimento]].
