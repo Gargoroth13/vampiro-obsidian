@@ -51,3 +51,9 @@ Passou a noite como convidado na cobertura Paulista. Preparou **pão na chapa** 
 
 ## 25/11/2026 ~12h17 — oficina e Lancer
 Por SMS relatou a Henrico: **“Abri a oficina. O Diego está cuidando de um cliente e eu consegui conversar com o pessoal sobre seu Lancer. Ainda não temos acesso ao carro. Te conto melhor depois.”** Mantém clientes, equipe e compromissos próprios, sem ser somente informante/assistente de Henrico. Evo X segue em San Michele sem acesso, Giulia ainda é de Henrico, aposta com Lorenzo não cumprida. Rafael **não conhece vampirismo**, fotos do Lote18, SMS a Enzo, contato Ottavia nem o trato Giulia/Lancer. [[Ritmo Vivo — Guia de Execução do Mestre]].
+
+
+---
+
+## 25/11/2026, contato telefônico e pedido sobre Mercedes (PDF OOC 30/11)
+Henrico ligou para Rafael ~15h05 para avaliar acesso ao [[Mitsubishi Lancer Evo X]] na San Michele; nova tentativa com carona foi **adiada por horários**, veículo **não recuperado** e acordo condicional com Lorenzo **não cumprido**. Em ~18h46, Henrico enviou SMS a Rafael solicitando consulta discreta com contato do Detran sobre **Mercedes preto, placa GDK2F84**, para-choque esquerdo amassado e lanterna traseira danificada, ressalvando possível falsificação. Henrico brincou que compraria **kit de ferramentas** em troca; Rafael respondeu que procuraria averiguar sem criar problema e perguntou qual kit; **resultado da consulta não foi entregue até ~23h11**. Rafael não recebeu detalhes da relíquia, mortos, espionagem, Ottavia além de eventual informação explícita de Henrico (não presumir) e desconhece vampiros. [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]].
