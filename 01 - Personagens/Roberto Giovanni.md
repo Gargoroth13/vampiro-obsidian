@@ -67,3 +67,9 @@ Segundo [[Aldo Giovanni]], Roberto se ausentou da [[Residência de Roberto]] par
 
 ## OOC 30/11/2026 — Roberto, o pai, diante do legado criminoso
 Roberto mantém relação protetora com Henrico e vínculo autônomo com Aldo/Cecília/Luísa. A família mais ampla possui interesses mafiosos, mas **não declarar participação de Roberto em crimes específicos ou conhecimento oculto novo sem evidência/cena**. Ele pode divergir de Aldo sobre métodos, proteção do filho, uso do nome Giovanni e custo dos favores. Sua voz importa mesmo quando Henrico buscar Ottavia. [[Nova Fase — O Sangue e a Rua]] · [[Submundo Giovanni — Operações e Poder — Reservado ao Mestre]].
+
+
+---
+
+## Ligação com Henrico 25/11/2026 ~14h53–15h04 (PDF OOC 30/11)
+[[Henrico Giovanni]] informou ao pai que [[Ottavia Giovanni]] aceitou recebê-lo em **26/11 à noite, 21h**. Roberto disse que conheceu Ottavia **pessoalmente na Itália há muitos anos**, mas não há prova de relacionamento recente ou de que conheça planos e opiniões atuais dela. Alertou para assimetria de poder e para não confundir atenção de anciã com confiança. Henrico revelou buscar **poder**, admitiu que pode aparentar concessões temporárias, mas prometeu que não pertenceria a ninguém. Roberto respondeu com preocupação e apoio, aconselhando Henrico a sondar o que Ottavia quer e ser discreto, sem tentar impressioná-la artificialmente. Henrico pediu que mandasse abraço à mãe [[Cecília Arantes Giovanni]]. **IMPORTANTE correção:** Henrico digitou ação física de abraçar Roberto durante a conversa; o narrador confirmou que **era ligação telefônica e não houve abraço nem encontro presencial**. Roberto não foi informado automaticamente do passeio com Helena, do galpão, das mortes ou de Domenico mais tarde; só saberá conforme transmissão em cena. [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]].
