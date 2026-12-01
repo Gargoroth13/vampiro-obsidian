@@ -37,3 +37,19 @@ Mover um item para [[Resolvidos]] apenas quando a crônica trouxer evidência su
 - Enzo também atribuiu a Beatriz relato de **empregado ferido que tentou impedir uma transferência não identificada**, tendo atendimento médico supostamente barrado por [[Marcelo Vieira]] (Capitão Vieira da perseguição armada). **Nome do ferido, objeto/pessoa transferido, data exata e autorização da ação desconhecidos.** Alegação **não** é prova contra Marcelo.
 - **Contato de Armando:** Henrico declarou em sussurro a Helena que tem seu contato desde ocasião do hotel Sorocaba. Arquivos anteriores registram apenas cartão oferecido a Armando, **não dígitos, troca exata ou chamada realizada**; preservar afirmação do protagonista, não inventar telefone nem invalidá-lo por falta de registro. Enzo não recebeu o conteúdo do sussurro e nenhum personagem o transmitiu a Armando.
 [[Estado Atual]] · [[Em Aberto]] · [[Armando Ferraz]].
+
+
+---
+
+## Novos relatos/hipóteses que NÃO são verdades comprovadas — sessão 25/11/2026, PDF OOC 30/11
+- **Alessandro Vescovi** afirma seis pessoas na violação do sepulcro de Domenico em 1987, três mortas, uma desaparecida e **Cesare Bellandi** participante/descendente Giovanni por lado materno. **Não corroborado**; não converter genealogia em certeza universal.
+- **Domenico**, manifestação parcial, alega presença de **Augustus Giovanni**, Cesare levando três páginas do *Il Libro delle Sette Promesse*, receptáculo prateado com algo batendo e existência de coração separado antes de 1987 sob cuidado de mulher Giovanni não identificada. **Testemunho espiritual sujeito a limites, não documento físico.**
+- **Gino Caruso** alega que [[Maurício Ferraz]] foi morto por dois tiros e computador levado. Henrico não viu corpo nem investigação policial. Não confundir com [[Armando Ferraz]].
+- **Selo de três pregos** atribuído por Alessandro à **Confraria do Último Sino** e [[Ludovico Bellandi]], com supostas conexões aos Orsini e a ossuário em Santos; nenhuma prova independente da filiação, história ou status atual da Confraria.
+- **Orsini Patrimônio e Restauro**: contrato e transferências relatados por NPCs; representante diz serem intermediários de comprador desconhecido. Não se confirma mandante final nem inocência; transferência **R$180 mil conta Emilio** não prova consentimento do titular.
+- **“Minha menina” / sobrinha**: suposta filha ameaçada de Emilio segundo relato de Domenico; mulher que saiu com Emilio foi apresentada como sobrinha, segundo vigia; Aldo diz que Emilio não tinha filhos conhecidos. **Nenhuma identidade/parentesco ou coerção comprovada**.
+- **Emilio:** vídeo de 11 segundos prova que aparecia vivo e ferido naquele momento, não prova paradeiro futuro nem autenticidade total do contexto.
+- **Mercedes GDK2F84**: placa pode ser falsa; não liga condutor e proprietário sem investigação. Distintivo serpente/cruz apareceu na câmera, e Silvano relatou Clara com broche similar; **isso não comprova que motorista era Clara**.
+- **“Noiva Isabella”**: foi fala de Henrico diante de Silvano, **sem pedido formal de casamento** e sem conhecimento/aceite de Isabella; não transformar em fato jurídico/afetivo consumado.
+- **Acordo de Domenico:** acordo verbal realmente ocorreu; porém não prova lealdade duradoura ou contenção concluída. **Houve contato supervisionado apenas em princípio**.
+[[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Matriz de Conhecimento]].
