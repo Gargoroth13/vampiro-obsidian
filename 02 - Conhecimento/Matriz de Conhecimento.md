@@ -629,3 +629,14 @@ Ver [[Sessão — Lote 18, procurações e encontro com a Brujah (24-25-11-2026)
 
 ## 25/11/2026 ~14h13 — conhecimento do último diálogo
 **Enzo, Helena e Henrico estão juntos no Café Aroeira**. Henrico perguntou se Enzo estava preocupado com o compromisso às 15h30; Enzo revelou diante deles que não pode remarcar facilmente, mas ainda há tempo; sente culpa por não ter ajudado Beatriz quando a cientista procurou-o e teme outro desaparecimento. **Henrico e Helena ouviram**, os demais personagens **não**. Não é confissão sobre Dario nem prova dos fatos anteriores narrados por Enzo. **Enzo não recebeu explicitamente o sussurro prévio sobre contato de Armando**. **OOC 30/11 não é fato diegético**, ninguém recebeu notícia sobre Ottavia; a agente não respondeu em cena. [[Estado Atual]].
+
+
+---
+
+## Trecho narrativo posterior preservado no salve OOC 30/11/2026 — lacunas explícitas
+**Henrico:** participou de cena de comunicação/manifestação espiritual de **Domenico** na companhia de Aldo e Lorenzo; chamou-o de “nosso parente”, propôs que aconselhasse Aldo e perguntou **como ele sabia de Emilio**. Sugeriu negociar encontro com remetente de mensagem não identificada. Declarou ter **reunião com Ottavia** relacionada ao dia ficcional seguinte (“amanhã”); isso não comprova data/local/aceitação no trecho. Continua humano por falta de qualquer Abraço confirmado.
+**Aldo:** estava presente na cena espiritual; ouviu ao menos a proposta de aconselhamento e a pergunta sobre Emilio dirigidas a ele, e é interlocutor da última fala de Henrico sobre Ottavia. **Sua resposta e conhecimento prévio de Domenico/Emilio não constam aqui**.
+**Lorenzo:** aparece na cena espiritual, **sem ações/falas próprias recuperadas**; não presumir presença na conversa posterior de Henrico com Aldo nem conhecimento de seu conteúdo privado.
+**Domenico:** tratado por Henrico como parente e como espírito; o conteúdo efetivo de suas informações, a origem do conhecimento de Emilio, identidade exata e acordo de aconselhamento **não são observáveis aqui**.
+**Ottavia:** nada lhe foi comunicado **em cena recuperada**; reunião é **afirmação de Henrico** e não confirmação de quais mensagens chegaram a ela. **Emilio e remetente da mensagem**: identidades, intenções e saberes ainda não identificados.
+**Não atualizar conhecimento de Isabella, Helena, Roberto, Enzo ou terceiros sem fonte.** [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]].
