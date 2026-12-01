@@ -23,3 +23,9 @@ Observadora, comunicativa quando quer, confiante no ofício, seletiva com compro
 - Não participou de reunião Camarilla, nem foi vista na manhã de 25/11; **local atual não apurado**. Conhecimento do mundo sobrenatural **não estabelecido**.
 
 [[Família Giovanni]] · [[Mapa Familiar Giovanni — Relações Autônomas]] · [[Matriz de Conhecimento]] · [[Estado Atual]]
+
+
+---
+
+## 25/11/2026 à noite — visita familiar enquanto Aldo estava fora
+Segundo [[Aldo Giovanni]] às ~23h04, [[Chiara Giovanni]] passou na residência dos pais para **jantar com [[Valéria Mancini Giovanni]]** e perguntou repetidamente pelo pai ausente. **Chiara não apareceu em cena direta e não conversou com Henrico nessa noite**, nem possui conhecimento automático da missão da relíquia, mortes ou manifestação de Domenico. O episódio foi relatado por Aldo como parte de suas responsabilidades familiares. [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]].
