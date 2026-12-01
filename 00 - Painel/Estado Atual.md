@@ -104,3 +104,9 @@ O jogador confirmou que o jogo ficou entediante por se tornar **investigação c
 - Henrico, protagonista, controlado apenas pelo jogador: não presumir emoções, decisões, diálogos, lembranças, telefonemas ou chegada. NPCs têm vidas próprias, inclusive familiares **contra ou a favor** de Henrico.
 - Feedback persistente: [[Lorenzo]] reservado, orgulhoso e metódico com ironia rara; [[Aldo Giovanni]] pragmático, perigoso e autoritário, não cômico. Joana não é caricatura moral ou aliada automática. **Antagonismo mais pessoal e consequente**, ver [[Agenda de Antagonismos — Reservado ao Mestre]] e [[Mapa Familiar Giovanni — Relações Autônomas]].
 - Ficha pública ≠ plano reservado; não revelar segredos de Mestre ao jogador.
+
+
+---
+
+## Retificação factual de violência — PDF págs. 1108–1113 (aplica-se ao estado vivo acima)
+Os **dois homens armados da antiga confecção** foram primeiro neutralizados (um gravemente ferido por Henrico, outro nocauteado por Pietro). **Henrico matou os dois deliberadamente quando estavam incapacitados**, conforme ações do jogador; Pietro **testemunhou** as mortes e ajudou a ocultar corpos no terreno abandonado. Junto à morte prévia de [[Toninho]], são **TRÊS mortos diretamente por Henrico** na operação. A ocultação dos dois corpos foi bem-sucedida no momento (**20 natural vs CD16**), não significa impunidade permanente. Essa observação prevalece sobre resumos vagos que diziam “morreram durante confronto”.
