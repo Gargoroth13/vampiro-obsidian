@@ -65,3 +65,9 @@ Referências: [[Sessão — Camarilla, Aldo e a noite do Archivio (24-11-2026)]]
 
 ## 25/11/2026 ~14h12 — intenções, sem novos compromissos
 Henrico disse que **se Enzo não trouxesse nada, o próximo a ser procurado seria tio Álvaro**; Enzo, contudo, trouxe pista testemunhal concreta sobre Armando/Beatriz. Henrico manifestou desejo de investigar Armando e sussurrou a Helena que **tem seu contato desde episódio do hotel de Sorocaba**. **Não prometeu formalmente ligar, não ligou, não agendou encontro, não ofereceu mais dinheiro/proteção.** Helena aconselhou fazê-lo em local reservado, sem executar chamada por ele. Enzo não prometeu encontrar Armando ou fornecer endereço e recusou envolver-se em intimidação de tio. Ottavia/vetor Vettore e demais compromissos continuam com estado anterior, sem resultado. [[Estado Atual]].
+
+
+---
+
+## Declarações sobre agenda em cena posterior — salve OOC 30/11/2026
+Henrico **disse** ter reunião com [[Ottavia Giovanni]] e relacionou a “amanhã” em diálogo com [[Aldo Giovanni]]. A única evidência recuperada é a **fala do protagonista**; não se conhecem data absoluta, horário, local, condições, convite efetivamente visto ou aceite de Ottavia. A negociação de encontro com **remetente não identificado de mensagem** foi **proposta**, sem acordo verificável. Henrico **propôs acompanhar Aldo até casa**; não registrar deslocamento concluído. [[Salve — 30-11-2026, Domenico e conversa sobre Ottavia (fragmento)]].
