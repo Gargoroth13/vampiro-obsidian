@@ -1,3 +1,17 @@
+# ESTADO ATUAL PRIORITÁRIO — SALVE 27/11/2026 17h21
+
+> **RETOMADA VIGENTE, substitui os diversos títulos antigos “SALVE MAIS RECENTE” abaixo.** Ver [[Salve — 27-11-2026 17h21, preparação de Emilio e noivado]] e [[Sessão — Da partitura de Ottavia ao treino com Pietro (26–27-11-2026)]]. Arquivos/quadros de 26/11 abaixo ficam como **histórico**, não cenário presente.
+
+**Sexta-feira, 27 de novembro de 2026, 17h21; sala de jantar da residência de [[Aldo Giovanni]] e [[Valéria Mancini Giovanni]].** [[Henrico Giovanni]] continua **HUMANO, sem Abraço nem poderes vampíricos**. Está sentado tomando café e comendo sfogliatelle, uvas, pão, mortadela e queijo, acompanhado de Aldo e Valéria; Pietro organiza cobertura do encontro mais tarde. **Última fala de Valéria, resposta ainda NÃO dada:** “E já pensou em como vai fazer o pedido? Algum lugar especial? Ou pretende surpreendê-la em casa?” — pergunta sobre a intenção de Henrico de pedir [[Isabella Moretti]] em casamento. Henrico confirmou a existência de **anel muito bonito em confecção**, prometeu mostrá-lo a Aldo; não descreveu como fará o pedido. **Não há noivado consumado nem pedido feito.** Valéria sabe intenção e que há anel, mas não detalhes; Isabella NÃO sabe.
+
+**O que vem hoje:** remetentes que retêm [[Emilio Conti]] devem enviar **endereço às 18h30**, ainda não enviado; encontro **20h**, Henrico exigido sozinho. Pietro lidera equipe de apoio discreto, colete + telefone comum, check-ins na chegada e de 30 em 30 min, alerta após 15 min de atraso e código “tio Raimundo” para coação. Aldo autorizou negociar até **R$500 mil** sem divulgar teto; nada de território/aliança/promessa maior sem permissão; Henrico não aceitará trocar a própria vida por Emilio. Possível traição/coação de Emilio **não confirmada**. Transferência R$180 mil à Orsini e “minha menina” permanecem mistérios.
+
+**Vínculos e segredos:** Ottavia ofereceu **Abraço pessoal**, decisão pendente; jantar **domingo 29/11 às 20h**. Ela emprestou original de “Il Ritorno”; original guardado no cofre, cópia com final esperançosamente adaptado tocada a Lorenzo e Isabella, mas **não a Ottavia**. **Isabella já sabe a verdade sobre vampiros e Lorenzo e a oferta de Ottavia**, porque Henrico confessou e Lorenzo demonstrou a condição por consentimento; ela sabe que a história de doença solar/genética anterior era mentira. **Aldo ACREDITA ERRADAMENTE que Isabella não sabe do sobrenatural** porque Henrico lhe mentiu. Valéria não sabe vampiros. Anel customizado com Valentina Ricci: 6 ct esmeralda, platina, aro 16, gravação “Per sempre tuo. H.G.”, depósito de 30%; em produção. Henrico e Pietro lutaram em treino no tatame, Henrico venceu por submissão, sem lesões graves; rivalidade amistosa.
+
+**Regras permanentes:** só jogador decide, fala, pensa e age voluntariamente como Henrico; jogador rola **todos os d20**, narrador **não revela CD** nem rola por ele; descrição inteligente pode conferir bônus numérico, vantagem (2d20 maior) ou sucesso automático plausível. Narração concisa, NPCs com própria vontade. **Só atualizar GitHub mediante “Salve” expresso.** Após este salve, reler **ficha de cada NPC** antes de sua próxima primeira atuação e conferir matriz de segredos.
+
+---
+
 # Estado Atual — Crônica Giovanni
 
 ## ESTADO ATUAL CANÔNICO — 26/11/2026 22h29 (SALVE MAIS RECENTE)

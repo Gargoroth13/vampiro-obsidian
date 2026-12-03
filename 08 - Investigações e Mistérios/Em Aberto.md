@@ -177,3 +177,12 @@ Ver [[Estado Atual]] · [[Sessão — Lote 18, procurações e encontro com a Br
 - **Mercedes GDK2F84:** número da placa pode ser falso; Rafael ainda não informou resultado; distintivo serpente/cruz e Clara como condutora são conexões relatadas, **não prova de titularidade**.
 - **Ottavia:** audiência **CONFIRMADA para 26/11 às 21h no palacete em Higienópolis, sem Lorenzo**, Henrico aceitou; o encontro/Abraço ainda **NÃO ocorreram**. Não confundir ausência de Abraço com falta de convite.
 - **Pendências anteriores** (Beatriz/Dario/Sepulcro/Lote17/Evo X/noivado) permanecem, sem resolução automática. O último ponto no Café Aroeira foi superado pela sessão posterior; não usar como presente.
+
+
+
+## Pendências prioritárias — 27/11/2026 17h21
+1. **Resgate Emilio:** identidade dos capturadores, por que querem especificamente Henrico, destino do refém e “minha menina”, relação com transferência R$180 mil aos Orsini, e se há traição, coação ou encenação: **nada concluído**. Endereço prometido **18h30**, reunião **20h**. Aldo autorizou até R$500 mil, com salvaguardas. Não precipitar entrega de dinheiro ou resgate sem cena.
+2. **Abraço Ottavia:** decisão de Henrico pendente, jantar **29/11 20h**; tarefa futura, riscos e resposta de Roberto ainda em aberto. Ottavia não sabe que Isabella soube dos vampiros; não ouviu versão modificada de Il Ritorno.
+3. **Revelação à Isabella:** conversa ocorreu; Aldo recebeu versão falsa. Possíveis consequências da revelação da Máscara dependem de informação plausível e escolhas dos NPCs, não vazamento automático.
+4. **Anel:** fabricação por Valentina ainda em curso, pedido ainda não feito, Isabella não sabe; Valéria já sabe que há intenção de pedido e anel ainda não pronto. O jeito de pedir **ainda não foi escolhido em cena**; ela perguntou às 17h21.
+5. **Domenico:** recado a espírito cumprido, resposta a Ottavia não entregue; contenção secundária não comprovadamente terminada. A identidade da “menina” de Emilio permanece desconhecida. [[Salve — 27-11-2026 17h21, preparação de Emilio e noivado]].

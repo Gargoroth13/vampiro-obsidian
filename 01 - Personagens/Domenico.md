@@ -63,3 +63,8 @@ Na audiência, [[Henrico Giovanni]] revelou a [[Ottavia Giovanni]] que conversou
 - **Ao aparecer:** exigir meio plausível de manifestação (ritual ou contenção com acesso supervisionado) conforme estabelecimento da cena. Permitir reação própria, mas não inventar conhecimento dos acontecimentos do palacete.
 
 [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Salve — 26-11-2026 22h29, conversa e partitura de Ottavia]] · [[Matriz de Conhecimento]].
+
+
+
+## 26/11 ~23h53 – 27/11 ~00h14 — Nova manifestação
+Sob supervisão de Lorenzo e contenção ainda sendo concluída, Domenico voltou a conversar com Henrico. Recebeu **recado de Ottavia** sobre antiga discussão em Veneza acerca dos sinos de San Michele e respondeu, divertido e contrariado, que **Ottavia permanece errada**. Ele alegou ter ouvido [[Emilio Conti]] junto à relíquia falar de **“minha menina”** e que não podia perdê-la de novo; **não sabe quem era, se filha ou outro vínculo**. Também conversou sobre 1987, três páginas do Livro das Sete Promessas, receptáculo prateado pulsante, coração removido antes da profanação; nada disso constitui prova autônoma. Não atribuir-lhe acesso a segredos privados de Isabella, anel ou operação de Aldo após a cena. [[Salve — 27-11-2026 17h21, preparação de Emilio e noivado]].

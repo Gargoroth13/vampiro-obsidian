@@ -194,3 +194,11 @@ Referências: [[Archivio Bellini]] · [[Helena Voss]] · [[Álvaro Bellini]] · 
 - **Dedo de Domenico:** Henrico disse à anciã que está contido em **local secreto e seguro** e planeja transporte futuro; **ele NÃO revelou localização**, e nenhuma transferência aconteceu em cena; conclusão total da contenção não comprovada.
 - **Foto/planta de imóvel na pasta de couro:** mostrada como exemplo de disputa entre administradores Giovanni; **não consta entrega de documento, acordo de tarefa ou identificação suficiente de imóvel**.
 [[Salve — 26-11-2026 22h29, conversa e partitura de Ottavia]] · [[Sessão — Primeira audiência com Ottavia (26-11-2026, 20h47–22h29)]].
+
+
+
+## Itens recentes — 27/11/2026
+- **Caderno original azul “Il Ritorno” de Ottavia:** **EMPRÉSTIMO** aceito, agora no **cofre de Henrico**. Foi copiado; versão trabalhada com final mais esperançoso existe em cópia, que ele tocou para Lorenzo e Isabella; **Ottavia não ouviu**.
+- **Bilhete de Isabella:** nota carinhosa da manhã de sexta, guardada por Henrico no cofre; texto literal não preservado aqui, não inventar.
+- **Anel de noivado encomendado:** [[Valentina Ricci]] produz anel com diamante 6 quilates corte esmeralda, platina, aro 16 e gravação “Per sempre tuo. H.G.”, sinal de 30% pago; **não pronto nem entregue** e Isabella não sabe. Aldo sabe do plano; Valéria sabe da existência de um anel bonito em produção, não especificações.
+- **Colete e telefone para negociação:** opção flexível do colete escolhida para sexta 27/11; transmissor experimental foi detectado em revista, **não usá-lo**; comunicações por celular normal e código “tio Raimundo”. [[Salve — 27-11-2026 17h21, preparação de Emilio e noivado]].

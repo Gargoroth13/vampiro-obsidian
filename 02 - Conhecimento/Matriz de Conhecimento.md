@@ -1,5 +1,21 @@
 # Matriz de Conhecimento
 
+## ATUALIZAÇÃO MAIS RECENTE — 27/11/2026 17h21 (sobrepõe negações históricas abaixo)
+
+**Henrico:** segue humano; sabe oferta pessoal de Abraço por Ottavia, jantar 29/11 20h, detalhes de Emilio e segredo de Isabella, projeto de anel e limite de R$500 mil autorizado por Aldo. Sabe que Ottavia é 5ª geração no conhecimento revelado em jogo mais recente; 6ª seria condição apenas após Abraço hipotético.
+**Isabella:** Henrico contou existência dos vampiros/Hecata, Ottavia e oferta do Abraço, confessou que a história de doença genética/fertilidade/sol era mentira. Lorenzo permitiu que ela verificasse diretamente que ele é vampiro ~02h06 de 27/11. Isabella prometeu sigilo, mas **não concordou automaticamente com Abraço**; pode apoiar escolha autônoma. Ela **NÃO sabe** do anel feito por Valentina nem de futuro pedido concreto, investigação/situação operacional de Emilio ou homicídios.
+**Aldo:** Henrico informou da oferta de Ottavia, jantar domingo, possível resposta, plano de noivado/anel, esquema Emilio e técnicas de contato. Aldo autorizou teto de R$500 mil. **Aldo foi ativamente ENGANADO**: acredita que Isabella recebeu apenas referência genérica a proposta importante sem saber nada de sobrenatural. **Não** sabe do encontro secreto com Lorenzo que revelou vampirismo a ela. Não presumir descoberta espontânea.
+**Lorenzo:** sabe que Isabella ouviu e verificou o seu vampirismo sob seu consentimento; ouviu adaptação de Il Ritorno; considera Henrico amigo. Não sabe automaticamente declarações de Aldo sobre operação financeira, anel, teto.
+**Ottavia:** ofereceu Abraço pessoal e emprestou partitura; jantar 29/11 20h. Não sabe que Isabella foi efetivamente informada nem ouviu adaptação. Não sabe do anel ou do limite Emilio por omissão das cenas.
+**Valéria:** pela conversa com Henrico às 17h21, sabe que ele planeja pedir Isabella em casamento e que anel bonito **ainda está sendo feito** e será mostrado a Aldo. Não sabe lapidação, caratagem, gravação, detalhes de joalheria, Abraço, vampirismo de Lorenzo, encontro/rapto Emilio. **Chiara e Luísa NÃO sabem automaticamente**.
+**Pietro:** sabe preparativos operacionais do encontro 20h de Emilio, código “tio Raimundo”, checagens e colete/telefone; testemunhou sparring (Henrico venceu). **Não** sabe que Isabella sabe vampiros nem necessariamente o plano de noivado.
+**Domenico:** recebeu recado dos sinos de Ottavia por Henrico; relatou ouvir Emilio dizer “minha menina” próximo ao relicário, sem identidade da pessoa; não é onisciente.
+**Emilio:** desaparecido/sequestrado, nada prova consentimento na transferência R$180 mil, identidade da “menina” incerta. Seu conhecimento atual dos planos de resgate não estabelecido.
+**Regras:** informação do jogador ≠ NPC, não preencher lacunas por conhecimento de parentesco. Ver [[Salve — 27-11-2026 17h21, preparação de Emilio e noivado]].
+
+---
+
+
 ## Objetivo
 
 Registrar quais informações cada personagem conhece, como teve acesso a elas e quais são os limites desse conhecimento.

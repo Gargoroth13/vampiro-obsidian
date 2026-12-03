@@ -106,3 +106,11 @@ Henrico **disse** ter reunião com [[Ottavia Giovanni]] e relacionou a “amanh�
 - **Cartão da equipe pessoal de Ottavia:** oferecido, sem retirada física narrada.
 - **Partitura “Il Ritorno”:** **empréstimo proposto** de caderno de Ottavia, sobre mesa desde 22h29, **sem aceite/retirada narrados**. Não converter em presente ou dívida. 
 [[Salve — 26-11-2026 22h29, conversa e partitura de Ottavia]] · [[Sessão — Primeira audiência com Ottavia (26-11-2026, 20h47–22h29)]].
+
+
+
+## 27/11/2026 17h21 — Compromissos e limites novos
+- **Emilio:** compromisso de negociação sexta **27/11 20h**, endereço previsto para 18h30 (não recebido). Henrico fará contato sozinho com apoio distante; celular simples/colete, check-ins na chegada e a cada 30 min, atraso de 15 min alerta Aldo, código “tio Raimundo”. Aldo autorizou **até R$500.000**, nada de bens familiares/território/alianças sem permissão, exigir prova de vida. Não trocar Henrico pelo refém; investigar antes de acusar traição.
+- **Ottavia:** jantar privado **domingo 29/11 20h** confirmado para tratar possível Abraço, que continua **não aceito definitivamente**. Partitura “Il Ritorno” **emprestada, já em posse de Henrico**; original guardado e cópia com adaptação, ainda não tocada a Ottavia. Recado dos sinos a Domenico **entregue**, resposta dele ainda não transmitida de volta a Ottavia.
+- **Isabella:** já recebeu revelação completa e foi a Lorenzo; confissão de mentira anterior mudou a relação. **Não houve pedido de casamento/noivado**. Concluintes jurídicos da clínica reprodutiva continuam pendentes.
+- **Joalheria:** anel com Valentina Ricci 6 ct corte esmeralda, platina, aro 16, gravação “Per sempre tuo. H.G.” e sinal de 30% está **em produção**, data de entrega não estabelecida. Henrico prometeu **mostrar o anel a Aldo quando pronto**; Valéria sabe dessa promessa e da intenção de pedido, não dos detalhes. [[Salve — 27-11-2026 17h21, preparação de Emilio e noivado]].
