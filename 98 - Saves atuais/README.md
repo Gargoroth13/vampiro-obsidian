@@ -1,3 +1,9 @@
+## CHECKPOINT VIGENTE — 27/11/2026 20h37 (ficção)
+
+**Prioritário:** [[Salve — 27-11-2026 20h37, negociação no Ipiranga]] · [[Sessão — Galpão do Ipiranga, Emilio e Fondazione San Lazzaro (27-11-2026)]] · [[Estado Atual]]. **Henrico Giovanni HUMANO** sentado à mesa no galpão Ipiranga; **Vittorio Salviati** acaba de responder à ironia de Henrico sobre *Il Libro delle Sette Promesse* com conclusão **“E talvez tenha razão.”** Emílio vivo no vídeo, **ainda não entregue**; acordo pessoal limitado com Fondazione San Lazzaro **assinado**, alegada assinatura digital de Beatrice recebida por Salvetti, documento sem cópia na mão de Henrico; transporte prometido. **Retomada à fala seguinte do jogador**. Todos os checkpoints abaixo são históricos e não refletem o presente.
+
+---
+
 # Saves históricos
 
 ## CHECKPOINT ATUAL — 26/11/2026, 22h29

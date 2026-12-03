@@ -1,3 +1,15 @@
+## Prioridades adicionais — galpão Ipiranga, sexta 27/11/2026 20h37
+
+- **Primeiro: Emilio ainda não foi solto**. Verificar chegada da viatura/veículo ao galpão, estado físico, liberdade real de saída e validade dos compromissos, sem assumir que transporte anunciado já cumpriu obrigação; permitir assistência médica e entrega segura. Investigar frase interrompida “diga a Don Aldo que eu não...”.
+- Identificar **mandantes reais do rapto**, fundos e pessoas por trás de [[Fondazione San Lazzaro]]; confirmar poderes de [[Beatrice Valenti]], identidade de [[Maurício Salvetti]] e de [[Vittorio Salviati]] e a quem Marcelo obedece. San Lazzaro reclama objeto mas não está provado que ordenou sequestro.
+- Verificar **texto integral, assinaturas, anexos e validade de contrato San Michele 17/09/1989** e provas efetivas de supostas condições de restituição; origens do objeto após 1987; eventual participação de Cesare e outros.
+- Analisar alegações de Vittorio sobre 1989, “âncora”, risco da abertura, acordo ORIGINAL anterior ao contrato de 1989, sete promessas e páginas faltantes, sem canonizar enunciados.
+- Confirmar se fotos de Henrico e conhecimento da operação da Mooca indicam vigilância específica; investigar quem sabia de Domenico e do dedo.
+- **Segurança operacional:** telefone de Henrico está com guarda, suporte de Pietro distante, nenhum check-in posterior mostrado. Plano é checagem a cada 30min e alerta 15min depois do atraso. Não presumir que já houve alarme/resgate; tempo em cena ~20h37.
+- **Condições do acordo:** verificar assinatura digital, guardar cópia, exigir observância da libertação e não agressão. O acordo limita responsabilidade pessoal de Henrico, não toda família Giovanni; encaminhar a Aldo quando houver comunicação.
+- A reunião formal com Beatrice **ainda não foi agendada** (só compromisso de pedi-la dentro de 72h).
+
+---
 # Em Aberto
 
 ## San Michele e Projeto Sepulcro

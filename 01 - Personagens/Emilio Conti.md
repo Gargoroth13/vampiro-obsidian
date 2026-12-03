@@ -1,3 +1,9 @@
+## Novo estado observado — 27/11/2026 20h13–20h37
+
+**VIVO às ~20h13 em videochamada com Henrico Giovanni**; sentado, hematoma facial, camisa amarrotada, dor, consciente, voz rouca, soube dizer sexta 27/11/2026. Ao vê-lo perguntou por **Aldo**, mostrou gratidão e preocupação, quis dizer **“diga a Don Aldo que eu não...”**, interrompido por homem fora do enquadramento. Azulejos claros e outro homem parcialmente visível ao fundo; local não estabelecido. Henrico disse que iria levá-lo para casa e que poderia falar pessoalmente com Aldo. Essa breve fala não esclarece intenção nas movimentações bancárias nem “minha menina”.
+
+Às 20h23 [[Beatrice Valenti]], como representante alegada da [[Fondazione San Lazzaro]], **autorizou transporte/libertação** em negociação com [[Maurício Salvetti]]; mensagens recebidas depois dizem que veículo com Emilio se aproximava do Ipiranga, mas **ele não foi entregue, nem visto presencialmente, até o checkpoint de 20h37**. Condição de refém permanece em aberto. Não presumir chegada espontânea, recuperação médica, traição ou inocência.
+
 # Emilio Conti
 > Ficha observável com limites — [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]], fonte PDF da conversa OOC 30/11.
 

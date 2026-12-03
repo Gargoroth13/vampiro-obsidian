@@ -1,3 +1,15 @@
+## Atualização prioritária — galpão Ipiranga, 27/11/2026 20h37
+
+- **Foto de contrato de 17/09/1989:** cabeçalho **San Michele** e cláusula textual “A custódia do receptáculo permanecerá sob responsabilidade da parte depositária até o cumprimento das condições de restituição.” Salvetti alega depositária San Michele Serviços Funerários com procurador Giovanni e reclamante Fondazione San Lazzaro. Supostas condições: encerramento procedimento original, identificação reclamante, autorização custodiante. **Original, cláusulas completas, anexos e prova de cumprimento não mostrados; autenticidade incerta**. A foto está com/na mesa da negociação (posse final não confirmada).
+- **Comprovante bancário Arcádia→Emilio:** Salvetti mostrou transferência de R$190 mil; outros fluxos investigados R$24 mil Emilio→Orsini 14/11 e R$180 mil Emilio→Orsini 24/11. Documentos requerem autenticação, intenção e contexto não provados.
+- **Minuta de compromisso 27/11 ~20h22:** Henrico **assinou pessoalmente** compromisso de encaminhar reivindicação, **solicitar** reunião em até 72h e não destruir documentos; nada de entregar objeto/reconhecer propriedade/obrigar Aldo. Contrapartida prometida libertar Emilio sem pagamento, não agressão/retaliação recíproca pessoal x fundação/representados, proteção de Henrico, Emilio, familiares até reunião; defesa e cuidados médicos não vedados. Salvetti assinou testemunha, fotografou, recebeu **suposta assinatura digital** de Beatrice. **Nenhuma cópia no celular de Henrico até o corte, nem autenticação independente.**
+- **Telefone de Henrico:** revistado e apreendido por Marcelo na entrada, ainda sem devolução. **Pistola 1911** deixada com Pietro; colete balístico flexível sob vestes, **sem transmissor**.
+- **Dedo mumificado de Domenico:** Henrico afirmou à mesa que está sob guarda Giovanni com proteções refeitas, sem local; Lorenzo ainda é responsável pela contenção, segundo registros anteriores a segunda camada era incompleta. Não deslocar relíquia automaticamente nem confundir dedo e receptáculo.
+- **Receptáculo selado de prata:** ainda **não localizado, não recuperado, não aberto**. Ligação com depoimentos de 1987 plausível, **não comprovada**.
+- **Il Libro delle Sette Promesse:** páginas faltantes, segundo relatos anteriores **três por Cesare Bellandi**; Vittorio alega que páginas ausentes conteriam autoridade de desfazer acordo original (não necessariamente contrato San Michele). **Nenhuma página mostrada nem conteúdo estabelecido como verdadeiro.**
+- **Água mineral:** Marcelo entregou garrafa **lacrada** e copo a Henrico; ele pegou água; **não afirmar que bebeu**.
+
+---
 # Objetos e Documentos
 
 Registro de objetos relevantes e de sua situação conhecida. Não inferir posse atual quando a fonte só registra uso passado.

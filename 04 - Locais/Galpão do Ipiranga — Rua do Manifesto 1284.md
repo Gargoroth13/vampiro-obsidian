@@ -1,0 +1,7 @@
+# Galpão do Ipiranga — Rua do Manifesto, 1.284
+
+Local da negociação sobre resgate de [[Emilio Conti]], sexta-feira 27/11/2026 às 20h, endereço enviado por desconhecidos às 18h30. Galpão dos fundos na **Rua do Manifesto, 1.284, Ipiranga, São Paulo**. Área industrial com caixas, marca de pneus/trilho de carrinho estreito, mesa sob **câmera com indicador vermelho**, portão/segurança de acesso, **porta metálica guardada e trancada** ao fundo. Há vigilância e pontos eletrônicos. Pietro e apoio aguardam discretamente a quarteirões; acesso não liberado aos aliados.
+
+Segurança identificou-se como **Marcelo**, revistou Henrico e reteve telefone. A porta traseira produziu pancadas, arrastos, vozes e foi aberta por outro segurança, de onde saiu **Vittorio Salviati**. Não concluir que armazena receptáculo ou que tenha sido cativeiro de Emilio: **Salvetti disse que Emilio estava em outro endereço**. Uma van branca e SUV locado estiveram nos arredores antes, conteúdo desconhecido.
+
+**20h37:** Henrico (humano, colete) sentado à mesa com Maurício Salvetti e Vittorio; Marcelo e guardas perto, chamada de Emilio concluída; veículo trazendo Emilio **anunciado como próximo, sem chegada confirmada**. [[Estado Atual]].

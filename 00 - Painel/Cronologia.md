@@ -1,3 +1,18 @@
+# Atualização prioritária da cronologia — 27/11/2026, 17h21–20h37
+
+> Complemento documentado em [[Sessão — Galpão do Ipiranga, Emilio e Fondazione San Lazzaro (27-11-2026)]]. Esta seção é cronológica; relato de NPC não equivale a prova.
+
+- **~17h21–18h30:** conversa familiar sobre possível noivado em Firenze e Chiara; Pietro prepara cobertura. Extratos indicam R$24 mil Emilio→Orsini em 14/11, R$190 mil Arcádia→Emilio em 23/11, R$180 mil Emilio→Orsini em 24/11; consentimento e motivo desconhecidos.
+- **18h30:** mensagem com endereço do encontro: Rua do Manifesto 1.284, Ipiranga; horário 20h. Reconhecimento por Pietro: vans/carro e segurança observados, sem conclusões sobre Emilio.
+- **20h00–20h12:** Henrico sozinho, telefone confiscado, colete oculto; conhece Salvetti. Mostrada fotografia de pretenso contrato San Michele de **17/09/1989** sobre receptáculo de prata selado reclamado por Fondazione San Lazzaro; **integridade e condições não provadas**. Salvetti admite não ter comprovantes.
+- **20h12–20h14:** **Emilio em videochamada**, vivo e ferido, data correta, impede-se de concluir “eu não...”. Henrico reconhece custódia Giovanni do dedo e proteções refeitas sem revelar localização.
+- **20h15–20h23:** identificada representante declarada Dra. Beatrice Valenti; negociações de libertação no galpão, sem pagamento. Henrico assina pessoalmente compromissos LIMITADOS (encaminhar reivindicação, solicitar reunião 72h, preservar documentos). Beatrice consente por chamada de áudio e envia assinatura eletrônica a Salvetti; **autenticidade pendente, Emilio ainda cativo**.
+- **20h24–20h30:** água entregue, conversa sobre jantar em vez de sequestro, batidas/voz atrás da porta metálica. **Vittorio Salviati** aparece, afirma conhecer Aldo e ser opositor da fundação; identidade/alegações sem autenticação.
+- **20h31–20h37:** Vittorio alega participação em ocultação do receptáculo em 1989, fala em material retirado de morto e “âncora”, em páginas faltantes de *Il Libro delle Sette Promesse* e autoridade sobre acordo original. Admite não conhecer texto integral. Henrico reage contra reduzir livro a adendo de contrato; **última fala Vittorio diz que livro é mais amplo e “talvez tenha razão”**. **Retomada às 20h37, não avançar.**
+- **Depois de 20h37:** não narrado. O transporte com Emilio estava a caminho segundo Salvetti, não há entrega confirmada nem contato de Pietro depois de entrar.
+
+---
+
 # Cronologia da Crônica Giovanni
 
 ## Como ler esta cronologia

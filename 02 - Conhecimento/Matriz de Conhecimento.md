@@ -1,3 +1,23 @@
+# Atualização prioritária de conhecimento — 27/11/2026 20h37
+
+> Esta matriz prevalece sobre declarações históricas obsoletas abaixo. [[Salve — 27-11-2026 20h37, negociação no Ipiranga]].
+
+- **Henrico (JOGADOR):** conhece nome/alegação de representação de **Maurício Salvetti**, **Fondazione San Lazzaro**, **Beatrice Valenti**, **Vittorio Salviati**, **Marcelo**; leu foto de pretenso contrato San Michele 17/09/1989 e condições alegadas, sabe falta de comprovação. Viu **Emilio VIVO e ferido em videochamada**; ouviu frase interrompida. Assinou compromisso pessoal limitado e sabe que Beatrice o aceitou por áudio e enviou assinatura digital (não auditada). Ouviu depoimento **NÃO VERIFICADO** de Vittorio sobre 1989, receptáculo e livro; sabe alegação prévia de Domenico de três páginas retiradas por Cesare, não revelada na cena a Vittorio. Sabe o que contou na sala: dedo Giovanni sob proteção, localização secreta. **Não sabe paradeiro atual de Emilio ou identidade real dos mandantes.**
+- **Maurício Salvetti:** sabe que Henrico não promete entrega/propriedade, só solicitar reunião, repassar pedido e guardar documentos. Sabe por fala de Henrico que o dedo de Domenico está sob custódia Giovanni e protegido, mas **NÃO sua localização**. Presenciou videochamada, viu Beatrice aceitar acordo, ouviu Vittorio e discussões. Sua identificação dos clientes é limitada; **não sabe segredos internos da família, Isabella, Ottavia, anel ou local do dedo**.
+- **Marcelo (segurança do galpão Ipiranga):** recebeu ordem da fundação, detém telefone de Henrico, vigiou porta onde estava Vittorio; ouviu negociação e declaração limitada sobre o dedo. Deve ser tratado como segurança humano de motivações/afiliações não comprovadas, não onisciente. **Não confundir com Marcelo Vieira ou Marcelo do galpão Vescovi**.
+- **Beatrice Valenti (voz por telefone):** pôde receber minuta enviada por Salvetti, foi informada de que Henrico recusou contato direto e assinou proposta; aceitou verbalmente e enviou documento assinado digitalmente. **NÃO conversou com Henrico, não viu o anel ou Isabella, não conhece local do dedo por acesso comprovado**; não assumir que seja mandante do rapto.
+- **Vittorio Salviati:** conhece, segundo diz, **Aldo Giovanni** de tempos antigos; foi informado no galpão de que Henrico assinou proposta limitada, ouviu que Emilio estaria sendo libertado, ouviu Henrico saber que o *Libro* está incompleto. **NÃO recebeu fonte de Henrico para as páginas faltantes, localização do dedo, acordo Ottavia, revelação a Isabella ou planos familiares.** Suas afirmações de ter ajudado em 1989 e conhecer redatores do livro são **relatos, ainda não autenticados**. Sua identidade não implica parentesco com Vittorio Mancini.
+- **Emilio Conti:** viu Henrico pelo vídeo e ouviu promessa de levá-lo para casa; perguntou por Aldo e tentou frase interrompida. Não ouviu necessariamente contrato ou conversa na mesa, nem se presume que saiba quem é Vittorio.
+- **Pietro:** conhece local e plano de apoio anterior, mas **não sabe a redação do acordo, nomes apresentados ou Vittorio**, pois Henrico estava sem telefone e nenhuma comunicação foi mostrada.
+- **Aldo Giovanni:** sabe missão planejada, limite R$500 mil, intenção de salvar Emilio, oferta de Ottavia e noivado futuro; **NÃO informado ainda da negociação, documento assinado, Fondazione, Vittorio ou chegada de Emilio.** Mantém crença ERRADA de que Isabella não conhece vampiros.
+- **Isabella Moretti:** sabe vampirismo e oferta a Henrico, por confissão e demonstração de Lorenzo; **NÃO** sabe da operação Emilio, documento, anel, pedido de casamento ou fatos do galpão.
+- **Ottavia Giovanni:** NÃO sabe que Isabella recebeu revelação sobrenatural nem ouviu adaptação de Il Ritorno; não recebe notícias do galpão automaticamente.
+- **Domenico:** alegou informações históricas de receptáculo e livro; não está presente no galpão e não adquire falas dos vivos automaticamente.
+
+**Princípio:** distinguir presença, audição, dedução e relatos. Nenhum NPC sabe por vínculo familiar o que só o jogador/assistente viu.
+
+---
+
 # Matriz de Conhecimento
 
 ## ATUALIZAÇÃO MAIS RECENTE — 27/11/2026 17h21 (sobrepõe negações históricas abaixo)

@@ -1,3 +1,10 @@
+## Atualização prioritária — acordo no galpão de 27/11/2026, 20h22–20h23
+
+**Compromisso ASSINADO por [[Henrico Giovanni]] pessoalmente**, sem poderes para obrigar [[Aldo Giovanni]] ou demais Giovanni: (1) **encaminhar formalmente** reivindicação de receptáculo ao responsável, (2) **solicitar** reunião com [[Beatrice Valenti]] em até **72 horas**, sem assegurar que o responsável aceite/compareça, (3) **preservar** documentos apresentados. **Não há promessa de entregar receptáculo, reconhecimento de propriedade, cessão de patrimônio nem pagamento.**
+
+**Contrapartida assumida por representação ALEGADA da [[Fondazione San Lazzaro]]:** libertar [[Emilio Conti]] naquela noite no galpão **sem pagamento**; não atacar, intimidar ou retaliar contra Henrico, Emilio ou familiares até encerramento da reunião, inclusive por agentes sob ordens; compromisso recíproco de não agressão no lado Giovanni **somente de Henrico**, preservando direito de defesa e atendimento médico e comunicação à família. [[Maurício Salvetti]] assina testemunha; mulher apresentada como Dra. Valenti concorda por ligação de áudio e envia suposta assinatura digital. **Poderes e assinatura não verificados independentemente, execução ainda pendente, Emilio AINDA não chegou.** Prazo de 72h deriva da reunião em 27/11 às ~20h22, mas reunião **não foi marcada nem realizada**, somente prometida sua solicitação. O contato por áudio de Beatrice **não conta como reunião formal**; Henrico recusou falar com ela.
+
+---
 # Promessas
 
 ## Lorenzo a Henrico

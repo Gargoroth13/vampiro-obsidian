@@ -1,3 +1,17 @@
+## Atualização prioritária — Ipiranga, 27/11/2026, 20h37
+
+**NÃO converter em fato confirmado:**
+- Autenticidade, integralidade, procuradores e efeitos da fotografia de **contrato San Michele 17/09/1989**; cumprimento das três condições alegadas de restituição; alegação de titularidade da **Fondazione San Lazzaro**. Salvetti admite que não recebeu provas complementares.
+- Poderes e identidade efetivos de **Beatrice Valenti**: cartão, cópia de procuração, ligação de voz e arquivo supostamente assinado digitalmente foram apresentados por Salvetti; assinatura criptográfica/cadeia de representação e titularidade da fundação não auditadas.
+- Sequestro de Emilio perpetrado pessoalmente/por ordem da fundação ou por terceiros; Salvetti distingue representante patrimonial de mandante do sequestro. Videochamada **confirma Emilio vivo, ferido, consciente às ~20h13**, mas não seu endereço, liberação ou voluntariedade de transações.
+- A frase cortada **“diga a Don Aldo que eu não...”** não comprova inocência, culpa ou motivo de Emilio. Mulher chamada “sobrinha” ou “minha menina” ainda sem parentesco confirmado.
+- O **receptáculo prata selado** mencionado por Salvetti ser necessariamente o mesmo “prateado pulsante” que Domenico disse ter visto retirado por Augustus em 1987. Conteúdo, propriedades, destino e paradeiro desconhecidos.
+- Depoimentos de **Vittorio Salviati** de participação em 1989, ligação com Aldo, risco de abrir o objeto, “âncora” de algo que não parte, páginas do *Il Libro delle Sette Promesse* com autoridade para desfazer acordo original, redatores ainda vivos em 1987. Não identificou nomes, não mostrou provas, admite não conhecer livro integralmente.
+- Depoimento de Vittorio de que a fundação não deseja o objeto pelo motivo declarado; possível objetivo oculto não esclarecido.
+- Identidade, autonomia e controle de **Marcelo**; por que grupo escondeu Vittorio atrás da porta; se outros seguranças têm alianças divergentes.
+- Segurança de Henrico e Emilio no traslado, entrega e efetividade do acordo recíproco ainda NÃO verificadas.
+
+---
 # Informações Não Confirmadas
 
 Use esta nota para interpretações e dados incompletos. Um relato pode ser verdadeiro, mas continua sendo relato até haver confirmação independente. As hipóteses abaixo não devem virar fatos por repetição.

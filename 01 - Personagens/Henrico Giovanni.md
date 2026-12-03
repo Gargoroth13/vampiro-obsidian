@@ -1,3 +1,8 @@
+## Atualização PRIORITÁRIA de atuação — 27/11/2026, 20h37
+
+**HUMANO**, ainda não Abraçado. Entrou sozinho em galpão Rua do Manifesto 1.284 Ipiranga para negociar libertação de Emilio; veste colete balístico discreto, sem arma/transmissor, telefone comum confiscado por segurança Marcelo, apoio externo de Pietro (sem check-in pós-entrada narrado). Defendeu negociação transparente/convite a jantar em vez de sequestro, questionou reivindicação sem anexos, brincou bastante com Salvetti, Marcelo e Vittorio. Em videochamada viu Emilio vivo, ferido, prometeu levá-lo para casa. Respondeu que dedo de Domenico fica sob guarda Giovanni com proteções refeitas, sem revelar local. **Assinou EM NOME PRÓPRIO** compromisso de encaminhar reivindicação, solicitar reunião com Beatrice Valenti em até 72h e preservar documentos, em troca da libertação de Emilio sem pagamento e não agressão recíproca pessoal / proteção até encerramento da reunião; **nenhuma promessa de entrega, propriedade ou autoridade de Aldo**. Recusou conversa diretamente com Beatrice antes da reunião formal. Investigou porta, conheceu Vittorio Salviati e ouviu alegações sobre receptáculo e *Il Libro delle Sette Promesse*. Disse saber que o livro está incompleto, **NÃO contou a Vittorio a fonte**. Ponto atual: **sentado**, após sua fala ironizando que o livro fosse mera ajuda ao contrato; Vittorio encerrou com “E talvez tenha razão”, aguardando o jogador. Nunca escrever pensamento, resposta ou ação voluntária por Henrico.
+
+**Isabella ainda não foi pedida em casamento**; anel em fabricação, proposta futura cogitada em Firenze, sem certeza. **Domingo 29/11 20h** jantar com Ottavia sobre Abraço hipotético, nenhuma decisão tomada.
 # Henrico Giovanni
 
 ## Identificação

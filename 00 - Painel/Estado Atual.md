@@ -1,3 +1,19 @@
+# ESTADO ATUAL PRIORITÁRIO — SALVE 27/11/2026 20h37
+
+> **O ponto de retomada atual é este, e todos os checkpoints mais abaixo são HISTÓRICOS.** Consulte [[Salve — 27-11-2026 20h37, negociação no Ipiranga]] e [[Sessão — Galpão do Ipiranga, Emilio e Fondazione San Lazzaro (27-11-2026)]].
+
+**Ficção: sexta-feira 27/11/2026 às 20h37.** Galpão na **Rua do Manifesto, 1.284, Ipiranga**. [[Henrico Giovanni]], **HUMANO e não Abraçado**, está **sentado à mesa** com [[Maurício Salvetti]] e [[Vittorio Salviati]]. [[Marcelo (segurança do galpão Ipiranga)]] e outro guarda estão no local; câmera de gravação ligada. **ÚLTIMA FALA DE VITTORIO, SEM RESPOSTA DO JOGADOR:** após Henrico ridicularizar a ideia de que *Il Libro delle Sette Promesse* seria mero auxílio contratual, Vittorio disse que o livro trata de sete promessas mais amplas, admitiu não conhecer texto integral, e concluiu **“Mas sua reação me diz uma coisa: você esperava que aquele livro fosse muito mais importante do que um registro de obrigações. [...] E talvez tenha razão.”** **Não narrar ação voluntária de Henrico.**
+
+**Emilio:** visto VIVO porém ferido na chamada de vídeo atual (~20h13); tentou falar sobre o que não teria feito, foi interrompido. **NÃO libertado**. Segundo mensagens recebidas por Salvetti, um veículo com ele se aproxima do Ipiranga; **não chegou**. Henrico assinou **compromisso pessoal** de transmitir demanda por receptáculo, **solicitar reunião** com Dra. Beatrice Valenti dentro de 72h e preservar documentos, **não** reconhecer propriedade, entregar objeto ou vincular Aldo. Beatrice aceitou por chamada de áudio e enviou a Salvetti documento com alegada assinatura digital; autenticidade não confirmada. Contrapartida: soltar Emilio hoje sem pagamento, cláusulas recíprocas de não agressão e proteção de Henrico, Emilio e familiares até conclusão da reunião, limitada no lado Giovanni à conduta pessoal de Henrico. **Não houve pagamento de resgate nem cópia já recebida por Henrico.**
+
+**Cena tática:** Henrico desarmado, colete balístico discreto, celular apreendido por Marcelo; Pietro e apoio discreto a quarteirões, check-in a cada 30min + alerta depois de 15min, sem contato novo mostrado; água mineral lacrada disponibilizada. Não inventar resgate ou proteção automática. Fundação chamada [[Fondazione San Lazzaro]], representante alegada [[Beatrice Valenti]]. Contrato fotográfico 17/09/1989 San Michele; condições e titularidade **NÃO COMPROVADAS**. Vittorio alega ter ajudado a esconder receptáculo em 1989 e conhecer fragmentos do livro — **depoimento, não confirmação**. Não confundir com outros Vittorios.
+
+**Segredos relevantes:** Henrico continua mortal; Domingo 29/11 20h jantar com Ottavia para discutir Abraço pessoal ainda não aceito. Isabella conhece segredo de vampiros mas **Aldo acredita que não**; Isabella não sabe do anel 6ct em produção ou pedido planejado; Ottavia não sabe que Isabella foi informada. Leia matriz de conhecimento.
+
+**Protocolo:** após este salve, antes de narrar primeira atuação de NPC, consultar sua ficha no GitHub; jogador controla Henrico; só ele rola d20, CD oculta; narração viva e concisa. GitHub só por “Salve”.
+
+---
+
 # ESTADO ATUAL PRIORITÁRIO — SALVE 27/11/2026 17h21
 
 > **RETOMADA VIGENTE, substitui os diversos títulos antigos “SALVE MAIS RECENTE” abaixo.** Ver [[Salve — 27-11-2026 17h21, preparação de Emilio e noivado]] e [[Sessão — Da partitura de Ottavia ao treino com Pietro (26–27-11-2026)]]. Arquivos/quadros de 26/11 abaixo ficam como **histórico**, não cenário presente.

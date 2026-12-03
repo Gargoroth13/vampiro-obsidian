@@ -1,0 +1,9 @@
+# Beatrice Valenti
+
+> **Identidade e poderes alegados, ainda não confirmados independentemente.** Primeira apresentação no galpão Ipiranga, 27/11/2026, por [[Maurício Salvetti]].
+
+Chamada “Doutora Beatrice Valenti”, suposta representante jurídica autorizada da [[Fondazione San Lazzaro]] para tratar de reivindicação do receptáculo. Salvetti mostrou cartão profissional e cópia de procuração. Voz feminina com leve sotaque italiano em **chamada de áudio** às ~20h23; **não apareceu pessoalmente em cena e não conversou diretamente com Henrico**.
+
+Recebeu minuta assinada por Henrico e Salvetti, concordou oralmente **em nome da fundação**, desde que não agressão recíproca Giovanni se limitasse a compromisso pessoal de Henrico. Enviou suposta assinatura digital a Salvetti e **autorizou transporte de Emilio**, que não fora entregue até 20h37. Mensagem transmitida: não quer Henrico como inimigo e espera conversa mais civilizada. **Henrico recusou participar da chamada para que não fosse interpretada como reunião formal**; reunião de 72h não marcada.
+
+**Não estabelecer como comprovado:** poderes de representação, mandante do sequestro, propriedade do objeto, conhecimento sobrenatural, assinatura validada ou vínculos com outros personagens. [[Matriz de Conhecimento]] · [[Informações Não Confirmadas]].
