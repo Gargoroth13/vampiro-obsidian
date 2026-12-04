@@ -1,3 +1,10 @@
+# Matriz prioritária — 29/11 08h37
+Henrico: fatos vividos, não segredos Mestre. Aldo: acordo, testemunho Emilio/celular e info reunião Lívia, apoio Isa, visita 18h, intenção considerar Abraço, anel/Florença, NÃO sabe Isa sabe vampiros, Liminalis, Elisabetta, decisão definitiva. Roberto: oferta, termos, anel/Florença, segredo Isa sabe vampiros sob promessa, não decisão posterior/Liminalis. Isa: vampiros, oferta, decisão tomada (inferência), Chiara e Florença turística, casaco, não anel/Liminalis/Elisabetta/frenesi discutido. Lorenzo: Isa sabe vampiros, decisão Henrico, disciplinas/medos/sono, Liminalis, acordo Evo, contenção, Elisabetta; NÃO reforma/Chiara/empresa anterior (retcon), anel/Florença/segredo Roberto ou desfecho Emilio não explicitamente comunicado. Ottavia: jantar/oferta anterior, não resposta/adaptação Il Ritorno/Liminalis/Isa por nome e ciência, local dedo. Chiara: reforma e alergia solar amigo, filhos, empresa/estúdio, música amiga sem nome, não vampiros/Abraço/anel/Liminalis. Valéria: intenção noivado, sem pedido de apoio diretamente transmitido, não segredo Isa. Cecília/Lexie: visita almoço, não vampiros/oferta/decisão/anel/Liminalis. Pietro: resgate/celular e investigação, não onisciente. Emilio: próprio testemunho, não verdade completa Lívia. Salvetti/Beatrice/Vittorio/Marcelo: acordo/libertação, não localização dedo ou infos posteriores. Elisabetta: rito/música/gravação/filhos, não Liminalis ou Abraço. Domenico não sabe conversa cemitério. Enzo não informado alegada irmã/filha. Beatriz Valença não sabe investigação.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Atualização prioritária de conhecimento — 27/11/2026 20h37
 
 > Esta matriz prevalece sobre declarações históricas obsoletas abaixo. [[Salve — 27-11-2026 20h37, negociação no Ipiranga]].

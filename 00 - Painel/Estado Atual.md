@@ -1,3 +1,15 @@
+# ESTADO ATUAL PRIORITÁRIO — 29/11/2026 08h37
+**Domingo 29/11/2026, 08h37, cobertura Paulista, sala de jantar. Henrico HUMANO, NÃO Abraçado.** Telefonema a Cecília avisando almoço e perguntando se leva algo; Isabella foi tomar banho e se arrumar. Cecília convida chegar cedo, Roberto no jardim, Lexie de pijama grita “EU OUVI!”, ossobuco com polenta cremosa, pergunta se Isa gosta tiramisù, não trazer nada. Última fala sem resposta: **“Aconteceu alguma coisa ou resolveu simplesmente matar a saudade da sua mãe?”** Retomar resposta do jogador. 
+Hoje almoço pais/Lexie, Henrico quer contar decisão à Isa junto do pai; mãe e irmã não sabem. Visita Aldo ~18h, jantar Ottavia 20h Higienópolis. Henrico explicitou a Lorenzo que aceitará se ela quiser; Aldo sabe que considera aceitar, Isa sabe que decidiu (inferiu). Ottavia ainda não recebeu resposta. Sem Abraço, laço, juramento ou poderes. Conversar com ela sobre primeira alimentação, frenesi, tutela e convivência Isa, sono diurno, possível Liminalis. 
+Emilio libertado sexta ~20h40 sem resgate, duas costelas fraturadas, protegido; Aldo detém celular recuperado Pietro. Lívia desaparecida; filiação e S-07 testemunho não confirmado, mensagens e foto existem, autores não. **Solicitar reunião Beatrice Valenti até segunda 30/11 ~20h22–23 (72h assinatura), ainda não solicitada**, Aldo fará em nome Henrico se indisponível, verificar cumprimento pessoal e poderes fundação. 
+Dedo Domenico no necrotério, segunda camada concluída madrugada sábado, em observação, dois guardas; Lorenzo retornou ~21h17. Elisabetta, música coautoral, gravação e descendentes pendentes. **Instituto Liminalis** sociedade verbal entre iguais, sem formalização/compra, Lorenzo sondará imóveis grandes SP ou próximo e recuperação Evo X sem novos arranhões; Giulia ainda Henrico.
+Chiara proposta segunda, reforma/blackout não contratado, **Lorenzo NÃO sabe reforma nem intenção anterior de empresa engenharia; duas falas anuladas OOC.** Aldo NÃO sabe que Isa sabe vampiros. Roberto sabe sob sigilo. Anel em produção, Isa não sabe. Casaco surpresa não comprado, clínica fertilidade pendente. 
+Após cada salve ler ficha GitHub antes primeira interpretação de cada NPC (Cecília próxima); jogador controla Henrico e rola d20; NPCs autônomos, conhecimento não automático, não antecipar Abraço. Todos checkpoints abaixo históricos. [[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]].
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # ESTADO ATUAL PRIORITÁRIO — SALVE 27/11/2026 20h37
 
 > **O ponto de retomada atual é este, e todos os checkpoints mais abaixo são HISTÓRICOS.** Consulte [[Salve — 27-11-2026 20h37, negociação no Ipiranga]] e [[Sessão — Galpão do Ipiranga, Emilio e Fondazione San Lazzaro (27-11-2026)]].
