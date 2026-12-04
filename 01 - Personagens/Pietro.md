@@ -1,3 +1,10 @@
+# 27–28/11
+Conduziu Henrico/Emilio à clínica sem cauda percebida. Aldo encarregou recuperação celular e investigação fundação/Beatriz Valença. Recuperou celular sem incidente sábado, comunicou 16h48, entregou Aldo. Não presume conteúdo privado não transmitido.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 ## Atualização operacional — 27/11/2026, galpão Ipiranga
 
 Chefe do apoio discreto de Henrico no encontro de 20h para negociar resgate de Emilio, Rua do Manifesto 1.284, Ipiranga. Reconhecimento de perímetro (veículos anteriores, acesso, segurança); armamento 1911 de Henrico ficou sob sua guarda. Henrico entrou só, com colete discreto **sem transmissor** e telefone comum que seguranças confiscaram na entrada. Plano pré-acordado de check-in ao chegar e a cada 30min, com alerta a Aldo se atraso passar de 15min, código “tio Raimundo” para coação e pergunta combinada sobre condição de Emilio; **nenhuma comunicação depois do confisco, alerta ou invasão foi narrada até 20h37**. Pietro **NÃO ouviu** negociações, pessoas presentes, contrato, nomes Beatrice/Vittorio e não sabe se Emilio foi solto; manter competência e autonomia sem onisciência.

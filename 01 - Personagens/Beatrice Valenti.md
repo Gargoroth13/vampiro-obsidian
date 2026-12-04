@@ -1,3 +1,10 @@
+# 28/11
+Libertação cumprida, solicitação reunião ainda não enviada. Aldo investiga autenticidade assinatura e poderes. Não confundir Beatriz Valença. Não conhece local dedo/Isa/Liminalis por transmissão.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Beatrice Valenti
 
 > **Identidade e poderes alegados, ainda não confirmados independentemente.** Primeira apresentação no galpão Ipiranga, 27/11/2026, por [[Maurício Salvetti]].

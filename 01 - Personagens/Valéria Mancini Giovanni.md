@@ -1,3 +1,10 @@
+# 28/11
+Henrico pediu a Aldo apoio a Isa com Chiara e Valéria se ausente após possível Abraço; não há pedido diretamente transmitido a Valéria. Sabe intenção noivado anterior, não ciência vampiros de Isa.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Valéria Mancini Giovanni
 
 > **Esposa de Aldo definida na ampliação familiar solicitada no salve de 25/11/2026.** Estrutura presente, não aparição ou conversa retroativa.

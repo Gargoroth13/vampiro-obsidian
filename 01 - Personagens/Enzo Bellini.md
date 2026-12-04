@@ -1,3 +1,10 @@
+# Conhecimento 29/11
+Emilio alegou Teresa Bellini irmã Enzo e mãe Lívia. NÃO confirmado nem comunicado a Enzo; não fazer reconhecer automaticamente.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Enzo Bellini
 
 ## Identificação

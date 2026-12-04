@@ -1,3 +1,10 @@
+# 28/11
+Lorenzo relata segunda camada concluída madrugada sábado em observação, restringe chamados livres, não garantia absoluta. Relíquia no necrotério com guarda. Não esteve capela nem conhece Liminalis. Resposta sobre sinos ainda não transmitida a Ottavia.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Domenico
 > **Ficha observável parcial — salve OOC 30/11/2026.** Registrar somente informações presentes no último trecho narrativo acessível.
 

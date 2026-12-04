@@ -1,3 +1,10 @@
+# 28/11
+Celular Emilio aponta encontro marcado Lívia terça antes sumiço. Realização não confirmada, Pietro investiga; Beatriz não sabe da investigação por transmissão. Não confundir Beatrice Valenti.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Beatriz Valença
 ## Identificação
 Dra. Beatriz Valença, ex-pesquisadora ou pesquisadora associada a documentação histórica científica; investiga eventos da Tríade de Continuidade, 1989, com Helena Duarte. **Desaparecida / sem contato há cerca de onze dias** na manhã de 24/11/2026, segundo Helena e Marta.

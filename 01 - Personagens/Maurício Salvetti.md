@@ -1,3 +1,10 @@
+# 27/11 ~20h40
+Emilio libertado sem pagamento após acordo. Não atribuir informação posterior sobre Lívia, local dedo, Isa/Liminalis. Autoridade fundação sob verificação.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Maurício Salvetti
 
 > Primeira apresentação em [[Sessão — Galpão do Ipiranga, Emilio e Fondazione San Lazzaro (27-11-2026)]], 27/11 20h00–20h37. **Novo NPC.**

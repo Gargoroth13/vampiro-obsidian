@@ -1,3 +1,10 @@
+# 27/11
+Alega âncora e risco de abrir receptáculo, páginas faltantes e autoridade; não comprovado. Cartão com Henrico, recado Veneza; Aldo pediu retorno de que deve garrafa vinho (pendente).
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Vittorio Salviati
 
 > Primeira aparição em [[Sessão — Galpão do Ipiranga, Emilio e Fondazione San Lazzaro (27-11-2026)]], ~20h29–20h37. **NPC DISTINTO de [[Vittorio Mancini]] e [[Vittorio (recepção de Ottavia)]].** Autodeclarações históricas não comprovadas.
