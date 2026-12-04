@@ -1,3 +1,10 @@
+# Atualização prioritária 28–29/11
+Segunda camada contenção Domenico concluída madrugada sábado, em observação, dois guardas externos Aldo. Levou Henrico à capela Consolação 19h52, rito com foto/medalhão/velas para Elisabetta Marchetti, professora música morta 1934 que conheceu viva; contato espectral ~15 anos, adquiriu seis folhas meses atrás, restaurou piano e afinou quinta. Henrico humano natural 20 interpretou e completou canção La carezza della buonanotte, coautoria, propôs gravação e devolver a descendentes, Lorenzo ajudará localizar. Sem gravação/entrega. Sofia morreu 1997, não encontrada entre mortos; não presumir por quê. Lorenzo nunca encontrou mãe após Abraço 1876, evitou vínculos décadas, admitiu instrumentalizar mortos, amizade sincera e não condicional. Henrico informou aceitar se Ottavia quiser; Lorenzo oferece ensino necromancia/Auspex, auxílio em frenesi a qualquer hora, conversar Isa se preciso (não fez), doadores/espíritos quando instruído. Confessou matar mulher sem intenção nos primeiros anos e outras perdas de controle, não inventar detalhes. Explicou PS/geração, disciplinas, diablerie, carniçais, sono diurno. Sociedade verbal Liminalis 20h59, iguais, 50% descobertas proposto, autonomia, PI/finanças a negociar após tutela. Quer pesquisas genuínas e independência família, corpo artificial/identidade/sentidos/tecnologia, liberdade de saída do espírito. Sondará propriedades grandes SP ou próximo, Mooca/Ipiranga/Barra Funda, andares/subsolos, sem comprar; planeja recuperar Evo X sem arranhões novos. Giulia não ganhou, devolveu chaves. Tem casa própria local desconhecido, retornou necrotério 21h17. **NÃO sabe reforma/Chiara ou intenção anterior empresa engenharia: duas falas anuladas OOC.** Sabe Isa conhece vampiros, não anel, Florença, segredo Roberto, nem desfecho Emilio explicitamente comunicado. Culto/metódico/orgulhoso, ironia ocasional; não onisciente.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Lorenzo — o Doutor
 
 ## Identificação

@@ -1,3 +1,10 @@
+# Atualização 27–28/11
+Libertado vivo ferido ~20h40 sem pagamento, clínica e tomografia, duas costelas fraturadas, protegido pela família. Alega Lívia 28 filha não sobrinha, nascida 1998 San Michele ala clandestina, mãe Teresa Bellini suposta irmã Enzo/amante, sumiu três dias depois; Cesare teria assinado transferência Sujeito 07, Emilio e enfermeira registraram bebê morta e ocultaram. Não confirmado. Lívia desaparecida, mensagem “Pai, encontrei o nome da minha mãe. Precisamos conversar sobre o que fizeram comigo.” Voz parecida Marcelo Vieira ligou 23/11, R$190k Arcádia não solicitados 23/11, R$180k Orsini 24/11 chantagem por foto, R$10k intocados segundo ele; R$24k 14/11 inexplicados. Perguntas sobre 1989/Cesare/receptáculo/docs, sem demanda específica libertação Lívia. Celular escondido em casa, chave vizinha Carmela; Pietro recuperou, Aldo tem; mensagens/conversas/foto existem, autores e conteúdo integral não verificados. Encontro Lívia/Beatriz Valença agendado terça anterior, realização incerta. Não presumir culpa ou verdade integral.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 ## Novo estado observado — 27/11/2026 20h13–20h37
 
 **VIVO às ~20h13 em videochamada com Henrico Giovanni**; sentado, hematoma facial, camisa amarrotada, dor, consciente, voz rouca, soube dizer sexta 27/11/2026. Ao vê-lo perguntou por **Aldo**, mostrou gratidão e preocupação, quis dizer **“diga a Don Aldo que eu não...”**, interrompido por homem fora do enquadramento. Azulejos claros e outro homem parcialmente visível ao fundo; local não estabelecido. Henrico disse que iria levá-lo para casa e que poderia falar pessoalmente com Aldo. Essa breve fala não esclarece intenção nas movimentações bancárias nem “minha menina”.

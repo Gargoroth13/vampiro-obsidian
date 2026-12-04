@@ -1,3 +1,10 @@
+# Atualização 27–29/11
+Sexta 21h46–22h16 recebeu filho, risoto cogumelos, anel platina corte esmeralda em produção, proposta Florença; aconselhou descobrir lembranças Isa. Oferta Ottavia domingo 20h, autonomia sem juramento/laço, então indeciso; **Henrico revelou em segredo que Isa sabe vampiros e oferta, conheceu Lorenzo; Roberto prometeu não contar Aldo/Cecília/ninguém salvo perigo imediato.** Respeito autonomia Isa, orgulhoso, pede notícia decisão. Domingo 08h37 jardim, filho e Isa planejam visita almoço. Não sabe decisão posterior ou Liminalis, Elisabetta, discussões frenesi ou Beatrice.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Roberto Giovanni
 
 ## Identificação

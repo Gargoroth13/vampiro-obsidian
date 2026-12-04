@@ -1,3 +1,10 @@
+# Atualização prioritária 27–29/11
+Conhece vampiros/oferta Ottavia, não anel. Sexta pizza/What We Do in the Shadows, conversa sobre amor e envelhecimento, não exige desistir/Abraço próprio; ainda ferida por mentira. Avós maternos e mãe nasceram Florença, mãe veio jovem; lembra avó/padaria/bairro, quer viagem sem ligações trabalho (Henrico promete). Não sabe propósito noivado. Planeja casaco histórico veludo vinho para Lorenzo como piada Viago, não comprado, ateliê a consultar, segredo. Lexie quer café/compras; apelido Lex Luthor bebê careca/arteira. Sábado lasanha Henrico e petit gâteau dela (mãe ensinou); Chiara almoço, participa decoração igual, estilo natural/contemporâneo, blackout mantém segredo com justificativa alergia solar amigo; ambos querem dois filhos, proposta segunda. Ibirapuera bicicleta/piquenique/fotos/pôr sol. À noite lê, fala Lexie, acolhe Henrico e programa alarme 05h10 para sol. Ele confirma decisão tomada, quer contar com pai junto, ela respeita, não fala vampiros/negócios, diz amor sem prazo. Domingo café completo, varanda 05h15–08h24, café 05h43, livro, respeita silêncio, piada fotossíntese. 08h34 avisa Lexie visita, vai banho. Não sabe Liminalis, Elisabetta, detalhes frenesi discutidos, acordo Emilio, anel ou capa apêndice não transmitida. Não presumir aceitação irrestrita de riscos.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Isabella Moretti
 
 ## Identificação

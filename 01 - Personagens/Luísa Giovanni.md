@@ -1,3 +1,10 @@
+# 27–29/11
+Isa e Lexie planejam café/compras só as duas, conversaram sábado noite. Henrico contou a Isa apelido Lex Luthor (bebê careca/arteira), Lex→Lexie. Domingo 08h34 responde Isa convite visita, pais em casa, mãe prepara almoço, avise antes. 08h37 pijama, grita EU OUVI. Não sabe oferta/decisão/vampiros/anel/Liminalis.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Luísa Giovanni
 
 > **Nova personagem familiar definida no salve de 25/11/2026, a pedido do jogador.** O parentesco é estabelecido como estrutura da campanha, não como lembranças de infância ou episódios jamais narrados.

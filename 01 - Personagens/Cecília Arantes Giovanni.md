@@ -1,3 +1,10 @@
+# 29/11 08h37 — cena atual
+Telefonema Henrico, convida casal cedo para almoço, ossobuco/polenta cremosa, pergunta se Isa gosta tiramisù, não levar nada. Roberto jardim, Lexie pijama grita EU OUVI. Última fala sem resposta: “Aconteceu alguma coisa ou resolveu simplesmente matar a saudade da sua mãe?” Não conhece oferta/decisão, vampiros, anel ou Liminalis. Ler ficha antes de continuar.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Cecília Arantes Giovanni
 
 > **Personagem familiar definida no salve de 25/11/2026 ~09h20 por solicitação do jogador.** Criação de estrutura familiar, **não cena retroativa**. O parentesco é cânone; cenas íntimas/lembranças de Henrico nunca devem ser inventadas por causa desta ficha.

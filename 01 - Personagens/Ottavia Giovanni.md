@@ -1,3 +1,10 @@
+# 29/11 08h37
+Jantar 20h Higienópolis. Henrico decidiu aceitar se ela quiser, mas **Ottavia não recebeu resposta**. Não sabe Liminalis, adaptação Il Ritorno ou resposta Domenico, identidade/ciência Isa por transmissão. Sem Abraço, laço ou juramento. Primeira alimentação e tutela a conversar.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Ottavia Giovanni
 > **Ficha observável até 25/11/2026 ~00h59.** Não contém informações ocultas da direção reservada do Mestre. Não confundir com nota reservada de Ottavia (Mestre).
 

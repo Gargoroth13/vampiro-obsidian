@@ -1,3 +1,10 @@
+# Atualização 28/11
+Humana ~30, filha Aldo/Valéria, designer produto/interiores dois sócios, segundo espaço não fechado. Almoçou 14h31–15h13 lasanha e petit gâteau, recebeu pedido valor integral e sem teto mas insiste orçamento responsável. Estilo contemporâneo íntimo natural, areia/cinza/oliva, luz quente, mogno/ébano/bétula; tapetes/cortinas/quadros, canto leitura/música acústico, automação, blackout completo rápido manual/vedado e claraboia retrátil. Justificativa amigo alergia solar, NÃO sabe vampiros, Abraço, anel, Liminalis. Casal participa igualmente, quer dois filhos futuramente, Henrico cogita empresa engenharia ou estúdio jogos; Lorenzo ausente. Layout e detalhes na sessão. Proposta segunda 30/11, levantamento técnico com sócio, ateliê materiais, sem contrato/pagamento. Convidou jantar domingo, Henrico indisponível, outro fim semana não marcado, Isa convidada e troca contato. Ouviu adaptação Il Ritorno, conhece compositora amiga sem nome. Mensagem Aldo elogia lasanha.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Chiara Giovanni
 
 > **Filha adulta de Aldo e Valéria, definida na ampliação familiar do salve de 25/11/2026.** Henrico declarou que mal se lembrava se Aldo tinha filho ou filha; não atribuir-lhe automaticamente conhecimento atualizado ou grande intimidade.

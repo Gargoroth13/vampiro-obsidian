@@ -1,3 +1,10 @@
+# Atualização 27–29/11
+Emilio libertado ~20h40 sem resgate, recebeu relato clínico de filiação Lívia/S-07/Teresa Bellini e chantagem, Henrico contou Enzo/Helena/Beatriz/Armando, mandou Pietro recuperar celular e investigar fundação/poderes Beatrice. Acordo recebido 21h21, pessoal Henrico, 72h assinatura ~20h22–23 segunda; sem entrega/propriedade, protege famílias/agentes sob ordens, autoridade incerta. Celular em posse sábado, mensagens e foto existem, Lívia marcou encontro Beatriz Valença terça, realização incerta. Emilio duas costelas fraturadas sem complicação relevante, protegido. Aldo fará pedido reunião segunda em nome Henrico se indisponível, sem má-fé, confirmar cumprimento. Henrico considera aceitar Abraço, pediu apoio Isa com Chiara/Valéria, cobertura apêndice, Aldo assume trabalho/Pietro, visita domingo ~18h. Pela primeira vez disse “Amo você, rapaz”, retribuído. **NÃO sabe Isa sabe vampiros**, decisão final a Lorenzo, Liminalis/Elisabetta. Conhece anel e intenção. Recado Vittorio deve vinho pendente.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Aldo Giovanni
 
 ## Identificação
