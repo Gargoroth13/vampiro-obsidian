@@ -1,3 +1,10 @@
+# 27/11 ~20h40 — Emilio libertado sem resgate
+Vivo ferido, atendimento/proteção, recuperação em curso. Lívia, chantagem, documentos e fundação NÃO resolvidos. Contenção segunda camada concluída 28/11, sem garantia absoluta.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Resolvidos ou esclarecidos
 
 Registrar aqui somente questões que receberam resposta suficiente na crônica. Correções de versões anteriores devem preservar a origem da informação.

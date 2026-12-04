@@ -1,3 +1,10 @@
+# 28/11
+Elisabetta Marchetti, rito capela por Lorenzo, Henrico humano colaborou musicalmente natural 20, não adquiriu poderes. Acordos voluntários com espíritos e pesquisa Liminalis discutidos, hipótese de corpo artificial e experiência sensorial não demonstrada. Ver ficha Elisabetta e sessão. Segunda camada Domenico restringe chamados livres, risco residual.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Espíritos e manifestações
 
 ## Registro da crônica

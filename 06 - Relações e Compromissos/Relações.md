@@ -1,3 +1,10 @@
+# Atualização 29/11
+Lorenzo e Henrico amizade sincera e sociedade verbal igualitária Liminalis, mentor e possível sócio, não hierarquia geracional societária. Aldo e Henrico expressão mútua amor tio/sobrinho, apoio Isa; Roberto guarda segredo Isa, não Aldo. Isa e Henrico amor e diálogo, ainda inseguranças, sem noivado. Chiara designer profissional com casal, não sabe vampiros. Elisabetta colaboradora artística autônoma, não servidora. Ver matriz prioritária.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Relações
 
 | Pessoas | Relação registrada | Limites |

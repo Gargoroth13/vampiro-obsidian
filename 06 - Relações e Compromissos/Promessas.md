@@ -1,3 +1,16 @@
+# Compromissos vigentes — 29/11 08h37
+- Emilio libertado sem pagamento. **Solicitar reunião Beatrice Valenti até segunda 30/11 ~20h22–23 (72h assinatura)**; encaminhar reivindicação e preservar documentos, não entregar/reconhecer propriedade nem vincular Aldo. Aldo prepara solicitação em nome Henrico se indisponível, verificar poderes e cumprimento. Não agressão até fim reunião, famílias e agentes sob ordens, sem garantia real.
+- Domingo 29/11 ~18h Aldo, 20h Ottavia. Henrico aceita condicionalmente, primeira alimentação/tutela/Isa/sono a discutir. Aldo assume trabalho e apoio Isa; cover apêndice se necessário. Roberto guarda segredo de que Isabella sabe.
+- Chiara proposta segunda 30/11, levantamento técnico futuro, sem contrato; jantar outro fim semana não fixado. Almoço pais hoje.
+- Lorenzo ensino necromancia/Auspex, auxílio frenesi a qualquer hora, apresentar doadores/espíritos quando instruído e possível conversa Isa ainda não realizada. Evo X sem arranhões novos por propriedade Giulia, NÃO cumprido.
+- Elisabetta: gravação e devolução música a descendentes, Lorenzo auxilia pesquisa, nenhuma gravação/contato. Tocar aos futuros filhos.
+- Instituto Liminalis: sociedade verbal de iguais, proposta 50% descobertas, autonomia, PI e investimento a formalizar após tutela; Lorenzo pesquisa imóvel e viabilidade sem compra.
+- Florença sem telefone profissional, anel secreto em produção, sem pedido, clínica fertilidade pendente. Casaco surpresa não comprado. Recado Aldo deve vinho Vittorio pendente; resposta de Domenico sobre sinos ainda não levada a Ottavia.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 ## Atualização prioritária — acordo no galpão de 27/11/2026, 20h22–20h23
 
 **Compromisso ASSINADO por [[Henrico Giovanni]] pessoalmente**, sem poderes para obrigar [[Aldo Giovanni]] ou demais Giovanni: (1) **encaminhar formalmente** reivindicação de receptáculo ao responsável, (2) **solicitar** reunião com [[Beatrice Valenti]] em até **72 horas**, sem assegurar que o responsável aceite/compareça, (3) **preservar** documentos apresentados. **Não há promessa de entregar receptáculo, reconhecimento de propriedade, cessão de patrimônio nem pagamento.**

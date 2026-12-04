@@ -1,3 +1,10 @@
+# Atualização 29/11
+Celular Emilio recuperado Pietro 28/11 16h48, Aldo detém, mensagens/foto confirmadas, autores não. Cópia acordo Ipiranga enviada 27/11 21h21. Dedo Domenico no necrotério, contenção 2 concluída em observação. Original Il Ritorno no cofre Henrico, adaptação tocada Lorenzo/Isa/Aldo/Valéria/Chiara, não Ottavia. Seis folhas Elisabetta + final Henrico, última posição piano capela, sem transferência explícita, gravação pendente. Anel platina 6ct aro16 gravação Per sempre tuo. H.G. sinal 30%, não pronto, segredo. Casaco vinho piada não comprado. Giulia ainda Henrico, Evo X não recuperado.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 ## Atualização prioritária — galpão Ipiranga, 27/11/2026 20h37
 
 - **Foto de contrato de 17/09/1989:** cabeçalho **San Michele** e cláusula textual “A custódia do receptáculo permanecerá sob responsabilidade da parte depositária até o cumprimento das condições de restituição.” Salvetti alega depositária San Michele Serviços Funerários com procurador Giovanni e reclamante Fondazione San Lazzaro. Supostas condições: encerramento procedimento original, identificação reclamante, autorização custodiante. **Original, cláusulas completas, anexos e prova de cumprimento não mostrados; autenticidade incerta**. A foto está com/na mesa da negociação (posse final não confirmada).

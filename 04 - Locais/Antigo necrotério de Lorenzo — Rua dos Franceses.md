@@ -1,3 +1,10 @@
+# 28/11
+Dois guardas externos Aldo, sedã, segunda camada concluída madrugada e em monitoramento. Lorenzo saiu 19h46 com Henrico, relíquia protegida, retornou 21h17. Não houve incidente confirmado.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Antigo necrotério de Lorenzo — Rua dos Franceses
 > Cena sobrenatural em **Bela Vista, São Paulo**, 25/11/2026 ~21h44–23h05. O PDF não dá número de rua, localização exata ou planta permanente.
 

@@ -1,3 +1,10 @@
+# 28/11 — preparação do possível Abraço
+Geração 6ª se Ottavia 5ª, Lorenzo 9ª; diferenciar potência, experiência, maldição Hecata (mordida dolorosa) e restrição alimentação PS3 (animal/armazenado não sacia). Conversa Auspex/Fortitude/Oblívio e variante Giovanni Dominação, externas e vitae, Animalismo/Besta, frenesis fome/fúria/medo, diablerie/assimilação mesmo geração maior, carniçais/laço, sono diurno Humanidade e esforço, proteção solar. Conferir mecânicas oficiais antes adaptação d20, nenhuma mudança ficha humana. Primeira alimentação, tutela e segurança Isa a discutir Ottavia.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Vampiros
 
 ## Fatos estabelecidos na crônica

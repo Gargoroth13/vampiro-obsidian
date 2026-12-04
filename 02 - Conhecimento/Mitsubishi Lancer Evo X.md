@@ -1,3 +1,10 @@
+# 28/11 21h03–04
+Lorenzo devolveu chaves Giulia, Henrico conduziu ao necrotério. Acordo não cumprido: recuperar Evo X da San Michele sem novos arranhões por propriedade Giulia. Lorenzo sondará controle local e planejará durante aprendizado Henrico, sem operação executada ou transferência.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Mitsubishi Lancer Evo X
 
 ## Registro

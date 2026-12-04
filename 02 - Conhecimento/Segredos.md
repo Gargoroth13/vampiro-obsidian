@@ -1,3 +1,10 @@
+# Segredos vigentes 29/11
+Isa sabe vampiros/oferta, Roberto sabe que ela sabe e jurou silêncio salvo perigo imediato; Aldo NÃO sabe. Cecília/Lexie/Chiara não receberam revelação. Anel segredo de Isa, Aldo/Valéria/Roberto sabem intenção. Lorenzo não sabe reforma/empresa anterior (retcon). Liminalis conhecido apenas Henrico/Lorenzo. Casaco piada conhecido só casal. Não revelar localização dedo a Ottavia/fundação. Ver matriz prioritária.
+
+[[Salve — 29-11-2026 08h37, Liminalis e manhã do Abraço]] · [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]]
+
+---
+
 # Segredos e Mistérios
 
 Esta nota registra o que está oculto, para quem está oculto e o que ainda é desconhecido. Ela não deve revelar automaticamente segredos aos personagens. “Segredo do jogador/narrador” significa informação para continuidade do vault; não significa que o personagem a conheça.
