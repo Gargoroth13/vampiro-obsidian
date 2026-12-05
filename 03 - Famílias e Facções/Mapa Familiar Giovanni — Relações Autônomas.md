@@ -1,3 +1,10 @@
+# 29/11
+Revelação conjugal Roberto/Cecília causa tensão não resolvida; Luísa apoio a irmão e Isa, própria carreira permanece. Cecília quer conhecer Ottavia e adaptar casa com orientação. Aldo promete proteger família e assumir assuntos, Valéria não sabe sobrenatural; almoço Isa e viagem Toscana negócios independentes. Chiara proposta reforma segunda, honorários profissionais, sem contrato. Ottavia senhora de Henrico, não substituir relações familiares mortais.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Mapa Familiar Giovanni — Relações Autônomas
 
 > **Ampliação solicitada pelo jogador em 25/11/2026 ~09h20.** Parentesco e profissões estabelecidos agora não implicam episódios passados, memórias, gostos ou ações inventadas de [[Henrico Giovanni]].

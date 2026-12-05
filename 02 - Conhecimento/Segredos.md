@@ -1,3 +1,10 @@
+# 29/11 22h01
+Abraço consumado privado, ainda não anunciado. Ottavia e Henrico sabem, outros aguardam notícias; não inventar vazamento. Geração Ottavia revelada ao protagonista, não pública. Revelação sobrenatural a Cecília e Luísa por Roberto depois do almoço, Aldo informado à noite, Valéria e Chiara não. Isa e Henrico combinam discutir sobrenatural só pessoalmente em privacidade, não por telefone/grupo. Amarelinha exclusivamente irmãos. Lorenzo ainda não sabe reforma apartamento (correção anterior mantida). Noivado e fertilidade mantêm limites anteriores. Ottavia não sabe revelação às duas mulheres, nem plano anel. Não anunciar Liminalis publicamente.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Segredos vigentes 29/11
 Isa sabe vampiros/oferta, Roberto sabe que ela sabe e jurou silêncio salvo perigo imediato; Aldo NÃO sabe. Cecília/Lexie/Chiara não receberam revelação. Anel segredo de Isa, Aldo/Valéria/Roberto sabem intenção. Lorenzo não sabe reforma/empresa anterior (retcon). Liminalis conhecido apenas Henrico/Lorenzo. Casaco piada conhecido só casal. Não revelar localização dedo a Ottavia/fundação. Ver matriz prioritária.
 

@@ -1,3 +1,10 @@
+# 29/11 22h01
+Família aguarda confirmação Abraço; Isa prefere apartamento, deseja visitas e mensagem ok; curso Lorenzo pendente, Lexie apoio e código exclusivo, Cecília quer conhecer Ottavia e está magoada com Roberto, Aldo pretende falar com ele. Valéria e Chiara não sabem. Proposta Chiara segunda, noivado/fertilidade pendentes. Preservar vida autônoma, não produzir reconciliação automática.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Agenda Familiar — Reservado ao Mestre
 > **SPOILERS / PLANEJAMENTO**, não resultados canônicos consumados. Criada a pedido do jogador no salve de 25/11/2026 ~09h20 para dar autonomia aos Giovanni sem transformar todos em colaboradores do Sepulcro.
 

@@ -1,3 +1,25 @@
+# Matriz prioritária — 29/11 22h01
+| Fato | Quem sabe | Não transferir automaticamente |
+|---|---|---|
+| Abraço consumado 21h57, despertou 22h01, PS3 6ª, Fome5 | Henrico (vivência e geração informada), Ottavia; estado mecânico do jogador | Isa, Roberto, Cecília, Luísa, Aldo, Lorenzo ainda NÃO receberam confirmação; Vittorio preparou suíte, não testemunhou |
+| Ottavia 5ª, descendente de Augustus quando 4ª | Ottavia, Henrico (revelado 21h34); Lorenzo já conhecia geração, conforme fala 19h46 | família mortal não recebeu confirmação específica |
+| Decisão de aceitar | Henrico, Isa, Roberto, Cecília, Luísa, Aldo, Lorenzo, Ottavia | Valéria/Chiara não informadas |
+| Isa conhece vampiros | Henrico, Isa, Lorenzo, Roberto, Cecília, Luísa, Aldo (desde 18h18), Ottavia (20h07) | Valéria/Chiara não informadas |
+| Revelação a Cecília e Luísa | cinco presentes: Roberto, Henrico, Isa, Cecília, Luísa; Aldo informado 18h20 | Ottavia/Lorenzo/Valéria não sabem |
+| Código amarelinha e medo específico de falha/frenesi | Henrico e Luísa apenas | não Isa, pais ou outros |
+| Curso frenesi de Isa | Henrico e Lorenzo, acordado 19h45–46 | Isa ainda não recebeu contato |
+| Tutela 2–4 semanas variável, visitas supervisionadas | Ottavia e Henrico | família e Lorenzo não informados |
+| Liminalis | Henrico, Lorenzo, Ottavia (20h48–53) | Aldo, família não informados nesta cena |
+| Elisabetta | Henrico, Lorenzo, Ottavia (nome/morte/obra); Luísa sabe relato anônimo | não transferir detalhes rituais |
+| Domenico resposta sinos | Henrico, participantes originais; Ottavia agora recebeu resposta exata | retorno ainda não transmitido |
+| Adaptação Il Ritorno e presente manuscrito | Henrico, Ottavia; outros já ouviram versão antes, não sabem dedicatória/presente | não transferir |
+| Beatrice prazo 72h | Aldo e Henrico, conforme acordo; pedido prometido segunda manhã | não confundir Beatriz Valença |
+| Fertilidade/noivado | limites anteriores inalterados; Lexie apenas perguntou filhos, resposta vaga | Isa não sabe anel; mãe/irmã não sabem planos específicos |
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Matriz prioritária — 29/11 08h37
 Henrico: fatos vividos, não segredos Mestre. Aldo: acordo, testemunho Emilio/celular e info reunião Lívia, apoio Isa, visita 18h, intenção considerar Abraço, anel/Florença, NÃO sabe Isa sabe vampiros, Liminalis, Elisabetta, decisão definitiva. Roberto: oferta, termos, anel/Florença, segredo Isa sabe vampiros sob promessa, não decisão posterior/Liminalis. Isa: vampiros, oferta, decisão tomada (inferência), Chiara e Florença turística, casaco, não anel/Liminalis/Elisabetta/frenesi discutido. Lorenzo: Isa sabe vampiros, decisão Henrico, disciplinas/medos/sono, Liminalis, acordo Evo, contenção, Elisabetta; NÃO reforma/Chiara/empresa anterior (retcon), anel/Florença/segredo Roberto ou desfecho Emilio não explicitamente comunicado. Ottavia: jantar/oferta anterior, não resposta/adaptação Il Ritorno/Liminalis/Isa por nome e ciência, local dedo. Chiara: reforma e alergia solar amigo, filhos, empresa/estúdio, música amiga sem nome, não vampiros/Abraço/anel/Liminalis. Valéria: intenção noivado, sem pedido de apoio diretamente transmitido, não segredo Isa. Cecília/Lexie: visita almoço, não vampiros/oferta/decisão/anel/Liminalis. Pietro: resgate/celular e investigação, não onisciente. Emilio: próprio testemunho, não verdade completa Lívia. Salvetti/Beatrice/Vittorio/Marcelo: acordo/libertação, não localização dedo ou infos posteriores. Elisabetta: rito/música/gravação/filhos, não Liminalis ou Abraço. Domenico não sabe conversa cemitério. Enzo não informado alegada irmã/filha. Beatriz Valença não sabe investigação.
 

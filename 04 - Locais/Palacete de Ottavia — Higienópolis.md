@@ -1,3 +1,10 @@
+# 29/11 segunda visita e residência temporária
+Sala jantar marfim/molduras douradas/paisagens venezianas, mesa nogueira, lustre cristal, castiçais prata. Sala música Bösendorfer Imperial 97 teclas, cortinas bordô, painéis acústicos madeira, lareira, estantes e toca-discos moderno; armário vidro guarda original Il Ritorno e adaptação Henrico. Ala oeste residencial verde acinzentado/arandelas bronze, pinturas; suíte Henrico cama madeira escura cabeceira entalhada/linho branco, escrivaninha, pequena biblioteca, duas poltronas/lareira, banheiro privativo, cortinas veludo e painéis bloqueio luz, água/toalhas/campainha. Abraço privado 21h57, despertar 22h01, posição atual. Vittorio providenciou preparação; alimento ainda não servido. Matteo chef mencionado, não encontrado pessoalmente. Sem inventar planta exata.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Palacete de Ottavia — Higienópolis
 
 ## Primeira visita jogada — 26/11/2026

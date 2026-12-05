@@ -1,3 +1,19 @@
+# 29/11 — novos objetos/transferências
+- Orquídea branca detalhes violeta: presente Cecília, aparador residência Roberto.
+- Relógio bolso prata maciça c.1912 mecanismo suíço restaurado, corrente prata, inscrição “Il tempo passa, ciò che amiamo rimane.” R$4800 pagos, caixa nogueira/veludo marinho/cartão manuscrito, entregue Roberto 12h11 (texto exato na sessão), usa junto ao peito. Não confundir relógio de Henrico dos 18 anos.
+- Foto cinco familiares 14h12, celular Luísa, Antônio fotógrafo. Impressão/envio planejados, não realizados em cena.
+- Rosário da avó Aldo: ônix negro, elos prata, crucifixo gasto, brasão atrás peça central; recebido Henrico 18h55, caixa ficou Aldo, sem poderes sobrenaturais conhecidos. Local exato junto aos pertences não especificado.
+- Original Il Ritorno caderno azul retirado cofre 17h53, devolvido Ottavia 19h57, agora estante envidraçada sala música. Henrico conserva cópias. Manuscrito adaptado recente assinado e dedicado entregue 21h22, guardado junto original; dedicação literal na sessão.
+- Lenço vermelho perfumado Isa no lado interno 19h37; paletó retirado na suíte antes Abraço, demais pertences não descritos.
+- La carezza della buonanotte tocada para Ottavia; registro/gravação/entrega descendentes ainda pendentes.
+- La piccola rondine ensinada oralmente, sem partitura.
+- Discos Sleep Token/playlist oferecidos, não entregues. Manuscritos rituais Ottavia ofereceu comparar, não transferidos.
+- Caixa musical antiquário NÃO comprada.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Atualização 29/11
 Celular Emilio recuperado Pietro 28/11 16h48, Aldo detém, mensagens/foto confirmadas, autores não. Cópia acordo Ipiranga enviada 27/11 21h21. Dedo Domenico no necrotério, contenção 2 concluída em observação. Original Il Ritorno no cofre Henrico, adaptação tocada Lorenzo/Isa/Aldo/Valéria/Chiara, não Ottavia. Seis folhas Elisabetta + final Henrico, última posição piano capela, sem transferência explícita, gravação pendente. Anel platina 6ct aro16 gravação Per sempre tuo. H.G. sinal 30%, não pronto, segredo. Casaco vinho piada não comprado. Giulia ainda Henrico, Evo X não recuperado.
 

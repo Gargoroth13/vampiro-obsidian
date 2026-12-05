@@ -1,3 +1,10 @@
+# 29/11
+Aldo presenteou rosário ancestral sem contrapartida, prometeu assumir trabalho/pedido Beatrice e apoio Isa. Lorenzo aceitou instrução Isa como favor de amizade, sem cobrança. Ottavia recebeu partitura de presente, oferece tutela/proteção limitada/possível comparação manuscritos; não se presume dívida mágica, laço de submissão ou sociedade. Não alterar aposta Evo/Alfa nem demais compromissos anteriores.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Compromissos vigentes — 29/11 08h37
 - Emilio libertado sem pagamento. **Solicitar reunião Beatrice Valenti até segunda 30/11 ~20h22–23 (72h assinatura)**; encaminhar reivindicação e preservar documentos, não entregar/reconhecer propriedade nem vincular Aldo. Aldo prepara solicitação em nome Henrico se indisponível, verificar poderes e cumprimento. Não agressão até fim reunião, famílias e agentes sob ordens, sem garantia real.
 - Domingo 29/11 ~18h Aldo, 20h Ottavia. Henrico aceita condicionalmente, primeira alimentação/tutela/Isa/sono a discutir. Aldo assume trabalho e apoio Isa; cover apêndice se necessário. Roberto guarda segredo de que Isabella sabe.

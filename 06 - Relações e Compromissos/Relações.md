@@ -1,3 +1,10 @@
+# 29/11 — mudanças
+Henrico agora descendente efetivo de Ottavia, vínculo maternal e afetuoso, tratamento Donna Ottavia, sem laço de submissão imposto, preserva autonomia e divergências. Isa companheira, amor e confiança apesar de medo/erro de divulgação; não noivos oficialmente, não doadora/carniçal. Roberto respeita decisão, Cecília e Luísa afetuosas mas preocupadas, casamento Roberto/Cecília tenso pelo segredo. Lexie apoio e código privado, humor entre irmãos. Aldo afeto, apoio e responsabilidade temporária por trabalho; rosário ancestral como presente. Lorenzo amigo/sócio e auxílio Isa, não senhor. Valéria relação familiar/empresarial autônoma, não sabe vampiros. Ottavia interessada Liminalis sem sociedade. Preservar agência NPC e limites de informação.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Atualização 29/11
 Lorenzo e Henrico amizade sincera e sociedade verbal igualitária Liminalis, mentor e possível sócio, não hierarquia geracional societária. Aldo e Henrico expressão mútua amor tio/sobrinho, apoio Isa; Roberto guarda segredo Isa, não Aldo. Isa e Henrico amor e diálogo, ainda inseguranças, sem noivado. Chiara designer profissional com casal, não sabe vampiros. Elisabetta colaboradora artística autônoma, não servidora. Ver matriz prioritária.
 

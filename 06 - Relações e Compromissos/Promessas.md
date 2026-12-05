@@ -1,3 +1,17 @@
+# 29/11 — promessas vigentes e novas
+- Aldo: pedido formal Beatrice Valenti segunda 30/11 manhã em nome Henrico se necessário; prazo 20h22–23, sem reconhecer propriedade/reivindicação; ainda não enviado. Assume Pietro e trabalho. Apoio Isa com família, não agir contra Isa/Cecília/Luísa; pretende conversar Roberto.
+- Henrico: avisar Isa assim que possível, mesmo simples ok; mãe pede mensagem antes e ligação depois (antes não mostrado, não alegar enviado); manter contato família, visitar Aldo, permitir encontro Ottavia quando seguro. 
+- Luísa: amarelinha → afastar sem discutir/heroísmo; quer combinar com outros, ainda não feito. Apoio Isa e mãe, saídas/escuta, sem vigiar. Manter brincadeiras e tratar irmão normalmente.
+- Isa/Henrico: conversar sobrenatural pessoalmente em privacidade, não mensagens/telefone; Isa orientará Lexie pessoalmente.
+- Lorenzo: curso frenesi Isa, contato direto autorizado, local conforme conforto, sem prática, ajuda em emergência; visitar se Ottavia permitir, sondar imóveis Liminalis, recuperar Evo conforme aposta. Nenhum realizado.
+- Ottavia: ensinar alimentação, controle Besta e fisiologia; 2–4 semanas estimadas flexíveis, depois autonomia e treino agendado; contato e visitas supervisionadas quando pronto, não sozinho inicialmente; proteção limitada Isa, quer conhecê-la, sem carniçal/serviço imposto; sem laço de submissão/juramento; não anunciar Abraço até preparo. Reencontro futuro Domenico quando Henrico instruído; comparar manuscritos, prática musical La piccola rondine. 
+- Henrico oferece emprestar discos Sleep Token/playlist curada; pendente. Adaptação Il Ritorno e dedicatória ENTREGUES. Rosário recebido, promete cuidar. 
+- Cecília propõe jantares noturnos, adaptações após orientação; nenhum projeto iniciado. Valéria convida Isa almoço durante semana; compras com Lexie a combinar. Chiara proposta segunda, contrato pendente.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Compromissos vigentes — 29/11 08h37
 - Emilio libertado sem pagamento. **Solicitar reunião Beatrice Valenti até segunda 30/11 ~20h22–23 (72h assinatura)**; encaminhar reivindicação e preservar documentos, não entregar/reconhecer propriedade nem vincular Aldo. Aldo prepara solicitação em nome Henrico se indisponível, verificar poderes e cumprimento. Não agressão até fim reunião, famílias e agentes sob ordens, sem garantia real.
 - Domingo 29/11 ~18h Aldo, 20h Ottavia. Henrico aceita condicionalmente, primeira alimentação/tutela/Isa/sono a discutir. Aldo assume trabalho e apoio Isa; cover apêndice se necessário. Roberto guarda segredo de que Isabella sabe.

@@ -1,3 +1,10 @@
+# 29/11
+Henrico 6ª geração Hecata/Giovanni efetivamente Abraçado por Ottavia 5ª, descendente direta de Augustus quando 4ª. Não anúncio público ainda. Roberto revelou existência vampiros a Cecília/Luísa; Aldo agora sabe, Valéria/Chiara não. Não presumir que todos membros família sabem da nova linhagem ou que política reagiu sem descoberta plausível.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Família Giovanni
 
 Família extensa de Henrico, ligada à influência, negócios patrimoniais e tradições Hecata; **nem todo Giovanni é vampiro, criminoso, informado sobre o sobrenatural ou parte de operações da família**. Existem também carreiras civis, parentes com pouca convivência, casamentos, irmãos, primos, rixas, amizades e decisões sem participação do protagonista.

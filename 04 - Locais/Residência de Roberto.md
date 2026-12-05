@@ -1,3 +1,10 @@
+# 29/11
+Almoço família e revelação no escritório privativo, fotografia cinco no jardim 14h12. Orquídea presente aparador, proposta jantares à noite/adaptação após orientação, não executada. Cecília e Roberto tensão conjugal. Antônio apenas fotografou, não sabe revelação.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Residência de Roberto
 
 ## Registro
