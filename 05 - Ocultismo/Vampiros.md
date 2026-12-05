@@ -1,3 +1,8 @@
+# Estado jogado 29/11 22h01
+Henrico Hecata Giovanni 6ª PS3 Fome5, Abraço Ottavia 5ª, sem laço imposto. Lágrimas de sangue demonstradas; alimentação fresca, mordida dolorosa, controle aprendido; explicações em [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]. Regras detalhadas de disciplinas e ficha ainda não definidas.
+
+---
+
 # 28/11 — preparação do possível Abraço
 Geração 6ª se Ottavia 5ª, Lorenzo 9ª; diferenciar potência, experiência, maldição Hecata (mordida dolorosa) e restrição alimentação PS3 (animal/armazenado não sacia). Conversa Auspex/Fortitude/Oblívio e variante Giovanni Dominação, externas e vitae, Animalismo/Besta, frenesis fome/fúria/medo, diablerie/assimilação mesmo geração maior, carniçais/laço, sono diurno Humanidade e esforço, proteção solar. Conferir mecânicas oficiais antes adaptação d20, nenhuma mudança ficha humana. Primeira alimentação, tutela e segurança Isa a discutir Ottavia.
 

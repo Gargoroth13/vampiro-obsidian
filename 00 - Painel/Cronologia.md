@@ -1,3 +1,19 @@
+# 29/11/2026 — 08h38–22h01
+- 08h38–10h21: almoço combinado com Cecília; orchid branca/violeta comprada; antiquário Bela Vista, relógio de bolso prata c.1912 R$4800 para Roberto, caixa nogueira/cartão; chegada à casa familiar.
+- 12h08–17: em escritório, Henrico anuncia decisão a Roberto e Isa; entrega relógio e dedicação, abraço. Roberto decide revelar vampiros a esposa/filha após almoço. 12h20–13h42 refeição familiar.
+- 13h45–14h06: revelação a Cecília e Luísa, inclusive Abraço pretendido naquela noite, riscos Besta, irreversibilidade e Ottavia. Cecília magoada com Roberto; família mantém afeto. 14h12 fotos no jardim.
+- 14h14–35 caminhada Lexie: temor real/falha/frenesi, código amarelinha exclusivo entre irmãos, apoio Isa e promessa de contato, relato anônimo de espírito músico e brincadeiras. Promete continuar zoando irmão mesmo vampiro.
+- 15h02–17h21 tarde familiar; álbum, proposta jantares noturnos e adaptar casa, pedido de mensagem antes e contato depois. 17h53 cobertura, partitura original e roupa preta/colete/abotoaduras/lenço vermelho.
+- 18h16–19h14 residência Aldo: Isa revela inadvertidamente saber; Henrico confirma Roberto contou mãe/irmã; Aldo garante não agir contra elas, alerta Máscara. Confirma decisão e pedido Beatrice amanhã; assume Pietro, apoio Isa. Vinho com Valéria; assunto Chiara/reforma, discrição presencial. 18h54–55 Aldo presenteia rosário ancestral; abraço. 19h36–37 despedida Isa, perfume no lenço, promessa até simples ok.
+- 19h43–46 telefonema Lorenzo: curso frenesi para Isa, contato autorizado, visita condicionada a Ottavia.
+- 19h55–20h10 palacete, jantar veneziano, devolução Il Ritorno, perguntas alimentação/tutela/Isa; aceita proposta 20h10 e mesma noite 20h11.
+- 20h13–53 Elisabetta, culinária/sol, recado Domenico literal, piada poste, Liminalis; Ottavia apoia independência e ciência legítima, oferece comparação de manuscritos. 
+- 20h55–21h32 música: La carezza della buonanotte 18; Is It Really You? versão Sleep Token 14; Il Ritorno adaptado NAT20, lágrima de sangue, presente partitura autógrafa e dedicação; repetição; La piccola rondine de pai Ottavia, dueto 13.
+- 21h34–51 explica Abraço, revela 5ª geração e Augustus; Donna Ottavia tratamento, sem sexualidade, sem juramento; suíte, mão dada e consentimento.
+- 21h52–57 Abraço: morte mortal, vitae Ottavia; 22h01 despertar d20 19, 6ª geração PS3 Fome5, lucidez preservada, ainda não alimentado.
+
+---
+
 # Sessão — 27/11 20h37 a 29/11 08h37
 ## Sexta 27/11
 - ~20h40 Emilio entregue vivo ferido sem resgate; Henrico brinca com Marcelo sobre arma, usa código tio Raimundo por suspeita de soltura fácil, Aldo repreende. Pietro conduz clínica sem cauda percebida. Vittorio Salviati alega receptáculo com âncora retirada de morto, abertura daria caminho de volta a algo; três páginas faltantes Il Libro delle Sette Promesse indicariam autoridade para reverter pacto. Não comprovado. Cartão/contato, recado lembra Veneza; Aldo deve garrafa vinho, recado ainda não transmitido.

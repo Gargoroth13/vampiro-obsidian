@@ -1,3 +1,8 @@
+# Atualização OOC 29/11
+Descrições mais ricas de roupas, ambiente, luz, arquitetura e gestos (~60% Tolkien), sem excesso. Henrico agora vampiro; agência exclusiva do jogador, d20 do jogador, dificuldade secreta. Rolagem Abraço 19 não testou sobrevivência. Ficha a completar sem atribuir disciplinas automaticamente.
+
+---
+
 # Protocolo do Narrador — continuidade, agência e suspense
 
 ## Norma prioritária de gênero e foco — OOC 30/11/2026

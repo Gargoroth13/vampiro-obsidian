@@ -1,3 +1,8 @@
+# Save mais recente: [[Salve — 29-11-2026 22h01, O Abraço de Henrico]]
+[[Sessão — Último domingo mortal e o Abraço (29-11-2026)]] — 29/11 08h38–22h01.
+
+---
+
 # ESTADO ATUAL PRIORITÁRIO — 29/11/2026 08h37
 **Domingo 29/11/2026, 08h37, cobertura Paulista, sala de jantar. Henrico HUMANO, NÃO Abraçado.** Telefonema a Cecília avisando almoço e perguntando se leva algo; Isabella foi tomar banho e se arrumar. Cecília convida chegar cedo, Roberto no jardim, Lexie de pijama grita “EU OUVI!”, ossobuco com polenta cremosa, pergunta se Isa gosta tiramisù, não trazer nada. Última fala sem resposta: **“Aconteceu alguma coisa ou resolveu simplesmente matar a saudade da sua mãe?”** Retomar resposta do jogador. 
 Hoje almoço pais/Lexie, Henrico quer contar decisão à Isa junto do pai; mãe e irmã não sabem. Visita Aldo ~18h, jantar Ottavia 20h Higienópolis. Henrico explicitou a Lorenzo que aceitará se ela quiser; Aldo sabe que considera aceitar, Isa sabe que decidiu (inferiu). Ottavia ainda não recebeu resposta. Sem Abraço, laço, juramento ou poderes. Conversar com ela sobre primeira alimentação, frenesi, tutela e convivência Isa, sono diurno, possível Liminalis. 

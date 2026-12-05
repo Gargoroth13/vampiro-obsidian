@@ -1,3 +1,8 @@
+# Último checkpoint: [[Salve — 29-11-2026 22h01, O Abraço de Henrico]]
+Henrico Abraçado, 6ª geração, 22h01 29/11. Leia Estado Atual, ficha e sessão antes de narrar.
+
+---
+
 # Crônica Giovanni
 
 > Página inicial do vault. O estado atual é a referência para retomar a narrativa; a cronologia preserva os acontecimentos já registrados.
