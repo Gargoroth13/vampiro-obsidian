@@ -1,3 +1,10 @@
+# Atualização prioritária — 29/11/2026 22h01
+29/11 20h22 Henrico transmitiu a Ottavia sua resposta literal sobre sinos de San Michele Veneza. Ela riu, mantém divergência e deseja reencontro quando Henrico souber necromancia. Nenhum reencontro ou transmissão de resposta de volta ainda. Contenção anterior permanece, sem novos resultados.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # 28/11
 Lorenzo relata segunda camada concluída madrugada sábado em observação, restringe chamados livres, não garantia absoluta. Relíquia no necrotério com guarda. Não esteve capela nem conhece Liminalis. Resposta sobre sinos ainda não transmitida a Ottavia.
 

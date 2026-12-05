@@ -1,3 +1,10 @@
+# Atualização prioritária — 29/11/2026 22h01
+Recebeu orquídea branca/violeta do casal, aparador. 13h45–14h06 Roberto revelou vampiros Giovanni, sangue, sol, proposta irreversível, decisão HOJE; Isa testemunhou um vampiro frio sem pulso/respiração (não nomeou). Cecília magoada por décadas de segredo do marido, pediu reconsideração, mantém amor pelo filho, quer conhecer Ottavia e formar opinião própria; sabe nome e que ensinou música. Conhece Besta/frenesi em termos gerais. 14h12 foto família, quer imprimir. 16h37 propõe jantares noturnos e projetar adaptações após orientação, não quer que filho precise pedir permissão para voltar à casa. 17h21 pede mensagem antes e ligação depois; nenhuma mensagem mostrada. NÃO sabe consumação, geração/PS, código amarelinha, fertilidade, anel, necromancia específica. Não houve pacto explícito de confidencialidade nem reconciliação conjugal.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # 29/11 08h37 — cena atual
 Telefonema Henrico, convida casal cedo para almoço, ossobuco/polenta cremosa, pergunta se Isa gosta tiramisù, não levar nada. Roberto jardim, Lexie pijama grita EU OUVI. Última fala sem resposta: “Aconteceu alguma coisa ou resolveu simplesmente matar a saudade da sua mãe?” Não conhece oferta/decisão, vampiros, anel ou Liminalis. Ler ficha antes de continuar.
 

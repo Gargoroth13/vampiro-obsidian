@@ -1,3 +1,10 @@
+# Atualização prioritária — 29/11/2026 22h01
+29/11 18h52–53 Valéria soube de Henrico/Isa que pretendem contratar Chiara; proposta segunda 30/11, escopo nenhum excluído, nenhum contrato. Chiara ausente, trabalhando proposta. Não recebe automaticamente informações sobrenaturais ou noivado.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Atualização 28/11
 Humana ~30, filha Aldo/Valéria, designer produto/interiores dois sócios, segundo espaço não fechado. Almoçou 14h31–15h13 lasanha e petit gâteau, recebeu pedido valor integral e sem teto mas insiste orçamento responsável. Estilo contemporâneo íntimo natural, areia/cinza/oliva, luz quente, mogno/ébano/bétula; tapetes/cortinas/quadros, canto leitura/música acústico, automação, blackout completo rápido manual/vedado e claraboia retrátil. Justificativa amigo alergia solar, NÃO sabe vampiros, Abraço, anel, Liminalis. Casal participa igualmente, quer dois filhos futuramente, Henrico cogita empresa engenharia ou estúdio jogos; Lorenzo ausente. Layout e detalhes na sessão. Proposta segunda 30/11, levantamento técnico com sócio, ateliê materiais, sem contrato/pagamento. Convidou jantar domingo, Henrico indisponível, outro fim semana não marcado, Isa convidada e troca contato. Ouviu adaptação Il Ritorno, conhece compositora amiga sem nome. Mensagem Aldo elogia lasanha.
 

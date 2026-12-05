@@ -1,3 +1,10 @@
+# Atualização prioritária — 29/11/2026 22h01
+18h16–19h14 recebeu casal. Isa revelou inadvertidamente ciência sobrenatural; Henrico confirma ter contado em segredo e Roberto revelou mãe/irmã. Aldo promete não agir contra três mulheres, alerta Máscara, quer conversar Roberto depois. 18h21 recebe confirmação de decisão; Pietro responderá a ele, cuidará compromisso fundação; 18h22 promete pedido formal reunião Beatrice Valenti segunda 30/11 pela manhã em nome de Henrico se necessário, sem reconhecimento de direitos receptáculo (prazo 20h22–23; ainda NÃO enviado). Apoiar Isa via família. Relata dúvidas após recusar Abraço e nascimento Chiara. 18h54–55 oferece rosário ancestral avó, ônix/prata/brasão, sem poderes conhecidos, caixa ficou consigo; Henrico aceita, abraço e bênção. Despedida 19h14. Sabe intenção, não consumação, nem Liminalis ou código amarelinha. Não transferir conversa privada a Valéria.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Atualização 27–29/11
 Emilio libertado ~20h40 sem resgate, recebeu relato clínico de filiação Lívia/S-07/Teresa Bellini e chantagem, Henrico contou Enzo/Helena/Beatriz/Armando, mandou Pietro recuperar celular e investigar fundação/poderes Beatrice. Acordo recebido 21h21, pessoal Henrico, 72h assinatura ~20h22–23 segunda; sem entrega/propriedade, protege famílias/agentes sob ordens, autoridade incerta. Celular em posse sábado, mensagens e foto existem, Lívia marcou encontro Beatriz Valença terça, realização incerta. Emilio duas costelas fraturadas sem complicação relevante, protegido. Aldo fará pedido reunião segunda em nome Henrico se indisponível, sem má-fé, confirmar cumprimento. Henrico considera aceitar Abraço, pediu apoio Isa com Chiara/Valéria, cobertura apêndice, Aldo assume trabalho/Pietro, visita domingo ~18h. Pela primeira vez disse “Amo você, rapaz”, retribuído. **NÃO sabe Isa sabe vampiros**, decisão final a Lorenzo, Liminalis/Elisabetta. Conhece anel e intenção. Recado Vittorio deve vinho pendente.
 

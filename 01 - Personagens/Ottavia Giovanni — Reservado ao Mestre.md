@@ -1,3 +1,10 @@
+# Atualização prioritária — 29/11/2026 22h01
+EVENTO CONSUMADO 29/11 21h57: Abraço voluntário de Henrico, despertou 22h01 6ª geração PS3 Fome5 d20 19. Geração 5ª e descendência direta Augustus na época 4ª foram reveladas ao protagonista às 21h34; não são mais segredo perante ele, terceiros não sabem automaticamente. Sem laço de submissão imposto ou juramento mágico. Mantém autonomia e interesses, tutela intensiva estimada 2–4 semanas flexível; consequências políticas graduais, não anúncio ainda. Proteção limitada Isa, não obrigação de serviço. Próximo foco alimentação e adaptação. Ver sessão para diálogos e eventos.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Ottavia Giovanni — Reservado ao Mestre
 > **MESTRE — SPOILERS INTEGRAIS. NÃO INCLUIR EM ÍNDICES PÚBLICOS NEM NA MATRIZ DE CONHECIMENTO ATÉ INTRODUÇÃO EM JOGO.** Personagem **PLANEJADA**, não apareceu, não telefonou nem fez proposta. Fonte: [[Direção da Campanha — Reservado ao Mestre]] §§36–40.
 

@@ -1,3 +1,10 @@
+# Atualização prioritária — 29/11/2026 22h01
+12h08–17 Henrico e Isa anunciam decisão de aceitar Ottavia. Recebeu relógio de bolso prata c.1912 R$4800 e cartão afetuoso, colocou junto ao peito, chorou/abraçou; prefere filho humano mas respeita. Confirma nunca ter revelado vampiros a Cecília ou Luísa; decide contar após almoço. 13h45–14h06 revela literalmente vampiros, sangue, sol, proposta; confirma Ottavia conhecida Itália, decisão hoje, riscos. Cecília magoada com segredo conjugal, não presumir reconciliação. Propõe adaptar casa e manter família. Foto jardim 14h12. Despedida 17h21. Sabe intenção, NÃO consumação do Abraço, código amarelinha, conversa privada Lexie, detalhes de Ottavia no jantar. Aldo agora sabe revelação e pretende conversar com irmão, ainda não ocorreu.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Atualização 27–29/11
 Sexta 21h46–22h16 recebeu filho, risoto cogumelos, anel platina corte esmeralda em produção, proposta Florença; aconselhou descobrir lembranças Isa. Oferta Ottavia domingo 20h, autonomia sem juramento/laço, então indeciso; **Henrico revelou em segredo que Isa sabe vampiros e oferta, conheceu Lorenzo; Roberto prometeu não contar Aldo/Cecília/ninguém salvo perigo imediato.** Respeito autonomia Isa, orgulhoso, pede notícia decisão. Domingo 08h37 jardim, filho e Isa planejam visita almoço. Não sabe decisão posterior ou Liminalis, Elisabetta, discussões frenesi ou Beatrice.
 

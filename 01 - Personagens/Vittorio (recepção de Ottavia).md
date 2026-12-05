@@ -1,3 +1,10 @@
+# Atualização prioritária — 29/11/2026 22h01
+29/11 19h55 recebeu Henrico, serviu jantar, providenciou sala musical e suíte oeste às ordens de Ottavia. Ottavia pediu preparar o que combinaram, sem detalhes revelados em cena. Não testemunhou ato privado do Abraço. Não presumir conhecimento de todas conversas.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # Vittorio — recepção do palacete de Ottavia
 
 ## Primeira aparição

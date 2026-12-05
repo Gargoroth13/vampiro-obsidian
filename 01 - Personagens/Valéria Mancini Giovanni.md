@@ -1,3 +1,10 @@
+# Atualização prioritária — 29/11/2026 22h01
+18h24 serve Brunello di Montalcino 2010; comenta viagem Toscana próximo semestre, discussão Natal/casa. Sabe Henrico/Isa pretendem contratar Chiara para apartamento, proposta segunda, recomenda honorários profissionais. Convida Isa almoço durante semana. Não ouviu conversa privada Aldo/Henrico e NÃO recebeu notícia vampiros, Abraço, ciência Isa ou revelação familiar. Conhece noivado pretendido de antes, mantém segredo.
+
+[[Salve — 29-11-2026 22h01, O Abraço de Henrico]] · [[Sessão — Último domingo mortal e o Abraço (29-11-2026)]]
+
+---
+
 # 28/11
 Henrico pediu a Aldo apoio a Isa com Chiara e Valéria se ausente após possível Abraço; não há pedido diretamente transmitido a Valéria. Sabe intenção noivado anterior, não ciência vampiros de Isa.
 
