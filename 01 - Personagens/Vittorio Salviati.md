@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: cerca de 60 aparentes, cabelos grisalhos penteados, terno cinza-escuro sem gravata, pequena cicatriz no maxilar.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # 27/11
 Alega âncora e risco de abrir receptáculo, páginas faltantes e autoridade; não comprovado. Cartão com Henrico, recado Veneza; Aldo pediu retorno de que deve garrafa vinho (pendente).
 

@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: cerca de 40 aparentes, cabelos castanhos presos, roupas sóbrias.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Teresa — atendimento privado na Consolação
 
 ## Identidade observada

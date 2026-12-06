@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: adulta mais nova que Henrico, estilo gótico elegante, roupas pretas refinadas/renda. Complemento novo: cabelo escuro, olhar vivo; idade exata não fixada.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 29/11/2026 22h01
 13h45–14h06 recebeu revelação Roberto, sabe vampiros reais, sol/sangue, irreversibilidade, Besta e oferta Ottavia naquela noite. Cética inicialmente; Isa testemunhou vampiro mas não nomeou. Quer conhecer Ottavia e vampiro pessoalmente. 14h12 foto família no próprio telefone. 14h14–35 caminhada exclusiva com Henrico: ele admite medo de falha mortal e frenesi perto de família; ela não quer que aceite por pressão. **Código amarelinha** anotado no telefone, significa afastar-se imediatamente sem argumento/heroísmo; somente os irmãos combinaram, quer ensinar aos demais e ter contato de emergência ainda não feito. Henrico pediu suporte Isa, ela promete saídas/escuta e apoio mãe, não vigiar. Quer aprender sobrenatural; soube necromancia Giovanni, espírito mulher antiga que queria música filha, outros espíritos família (nenhum nome). Brincadeiras Lex Luthor, velhice, fantasmas; promete continuar zoando irmão e tratá-lo como pessoa normal. 17h21 combinar compras Isa. NÃO sabe efetivação Abraço, anel, fertilidade, nomes Elisabetta/Domenico ou detalhes rituais. Outros não sabem código/temores específicos ainda.
 

@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: homem corpulento de camisa azul e suspensórios; idade não registrada.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Toninho
 > Personagem falecido, fato de jogo confirmado no PDF de 30/11 (ficção 25/11 ~20h10).
 

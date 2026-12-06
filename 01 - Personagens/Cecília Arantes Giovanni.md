@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Idade estabelecida: cerca de 56 anos. Complemento novo: pele clara, cabelo castanho com mechas grisalhas, olhar expressivo.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 29/11/2026 22h01
 Recebeu orquídea branca/violeta do casal, aparador. 13h45–14h06 Roberto revelou vampiros Giovanni, sangue, sol, proposta irreversível, decisão HOJE; Isa testemunhou um vampiro frio sem pulso/respiração (não nomeou). Cecília magoada por décadas de segredo do marido, pediu reconsideração, mantém amor pelo filho, quer conhecer Ottavia e formar opinião própria; sabe nome e que ensinou música. Conhece Besta/frenesi em termos gerais. 14h12 foto família, quer imprimir. 16h37 propõe jantares noturnos e projetar adaptações após orientação, não quer que filho precise pedir permissão para voltar à casa. 17h21 pede mensagem antes e ligação depois; nenhuma mensagem mostrada. NÃO sabe consumação, geração/PS, código amarelinha, fertilidade, anel, necromancia específica. Não houve pacto explícito de confidencialidade nem reconciliação conjugal.
 

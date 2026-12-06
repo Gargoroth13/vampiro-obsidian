@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem de cerca de 40–45, cabelo preto curto, porte militar, olhar duro; condição atual incerta.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Marcelo Vieira
 ## Identificação
 Capitão ligado ao grupo de homens armados que perseguiram [[Henrico Giovanni]] e trabalhadores na [[San Michele]], conforme relatos e reconhecimento dos envolvidos. Subordinação e autorização efetiva não comprovadas; apresentou alegações de ordem de [[Aldo Giovanni]], que **negou autorizar a operação**. [[Roberto Giovanni]] encarregou Sérgio de apurar Vieira e contratos.

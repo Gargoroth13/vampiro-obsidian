@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem de 40 e poucos anos, pele morena, cabelo escuro curto, mãos marcadas pelo trabalho.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Cláudio Nascimento
 
 ## Identificação

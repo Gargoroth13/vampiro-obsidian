@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova (idade aparente, não cronológica): homem na casa dos 55–60, cabelos escuros grisalhos nas têmporas, rosto firme, vestuário sóbrio e elegante.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 29/11/2026 22h01
 18h16–19h14 recebeu casal. Isa revelou inadvertidamente ciência sobrenatural; Henrico confirma ter contado em segredo e Roberto revelou mãe/irmã. Aldo promete não agir contra três mulheres, alerta Máscara, quer conversar Roberto depois. 18h21 recebe confirmação de decisão; Pietro responderá a ele, cuidará compromisso fundação; 18h22 promete pedido formal reunião Beatrice Valenti segunda 30/11 pela manhã em nome de Henrico se necessário, sem reconhecimento de direitos receptáculo (prazo 20h22–23; ainda NÃO enviado). Apoiar Isa via família. Relata dúvidas após recusar Abraço e nascimento Chiara. 18h54–55 oferece rosário ancestral avó, ônix/prata/brasão, sem poderes conhecidos, caixa ficou consigo; Henrico aceita, abraço e bênção. Despedida 19h14. Sabe intenção, não consumação, nem Liminalis ou código amarelinha. Não transferir conversa privada a Valéria.
 

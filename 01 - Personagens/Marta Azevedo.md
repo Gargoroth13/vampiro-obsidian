@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova, ainda não vista: mulher de cerca de 50 anos, cabelos castanho-acinzentados curtos, óculos de armação escura.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Marta Azevedo
 
 ## Identificação

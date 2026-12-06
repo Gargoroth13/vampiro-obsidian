@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Retrato proposto, não visto: homem de aparência madura, cabelo escuro curto, rosto estreito; idade e estado atual desconhecidos.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Maurício Ferraz
 > Conhecido apenas por relatos interceptados na sessão de 25/11/2026, fonte PDF exportado em 30/11.
 

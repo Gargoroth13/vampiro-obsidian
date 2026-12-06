@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: manifestação sombria de antigo necromante, sem corpo sólido; complemento visual proposto: contorno de homem maduro em traje oitocentista.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 29/11/2026 22h01
 29/11 20h22 Henrico transmitiu a Ottavia sua resposta literal sobre sinos de San Michele Veneza. Ela riu, mantém divergência e deseja reencontro quando Henrico souber necromancia. Nenhum reencontro ou transmissão de resposta de volta ainda. Contenção anterior permanece, sem novos resultados.
 

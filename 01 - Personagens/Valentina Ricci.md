@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: mulher de cerca de 40 anos, cabelo castanho-claro preso, mãos cuidadas e roupas refinadas.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Valentina Ricci
 ## Identificação
 Consultora/joalheira da apresentação privada nos Jardins que recebeu [[Henrico Giovanni]] em 24/11/2026 ~15h24.

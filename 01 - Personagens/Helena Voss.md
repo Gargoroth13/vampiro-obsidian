@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Proposta visual de referência histórica: mulher adulta, cabelo escuro preso, feições marcadas; broche associado à foto de 1989 apenas como hipótese, não identidade confirmada.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Helena Voss
 ## Identidade histórica não confirmada
 Nome citado por [[Lorenzo]] e encontrado por [[Helena Duarte (biomédica)|Helena Duarte]] em material histórico ligado à **Tríade de Continuidade**, pesquisa sobre corpo, consciência e identidade relacionada ao [[Projeto Sepulcro]].

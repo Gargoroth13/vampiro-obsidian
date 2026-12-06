@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: cerca de 60 anos, cabelos brancos, óculos, postura formal.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Álvaro Bellini
 
 ## Identificação

@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: homem de cerca de 50 anos, terno escuro impecável, modos formais.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # 30/11 00h29
 Preparou taças, guarda-roupa e logística; 22h42 ouviu/recebeu ordem Ottavia de adiar visitante desconhecido para amanhã (Henrico ouviu trecho). Às 00h19–20 consultou Augusto sobre exercício, com direito de recusar sem prejuízo remuneração, confirmou disponibilidade. Ottavia pediu transporte ao final. Sabe Henrico descendente por instrução/serviço, não testemunhou Abraço nem todas as lições, geração não presumida. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

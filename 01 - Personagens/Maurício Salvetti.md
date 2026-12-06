@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: cerca de 52 anos, cabelo grisalho, terno azul-marinho, pasta profissional.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # 27/11 ~20h40
 Emilio libertado sem pagamento após acordo. Não atribuir informação posterior sobre Lívia, local dedo, Isa/Liminalis. Autoridade fundação sob verificação.
 

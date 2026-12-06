@@ -1,3 +1,8 @@
+# Agenda viva — complemento prioritário
+Consultar [[Calendário Vivo dos NPCs — Reservado ao Mestre]] ao trocar dia; antagonistas agem por objetivos, capacidade e conhecimento próprios. Não atribuir ódio ou evento por mera linha de intenção.
+
+---
+
 # Agenda de Antagonismos — Reservado ao Mestre
 
 > **MESTRE — SPOILERS, NÃO HÁ GATILHO DE VITÓRIA/DERROTA INEVITÁVEL.** Criada em 25/11/2026 em resposta a pedido expresso do jogador: história tinha pouca antipatia real, NPCs amistosos/neutros demais, praticamente nenhum personagem que odiasse Henrico. Não revelar motivação interna de personagens antes de ações/indícios. **Antagonistas com objetivos próprios, não adversários universais que só existem para perseguir protagonista.**

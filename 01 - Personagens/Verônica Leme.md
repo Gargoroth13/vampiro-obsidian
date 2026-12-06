@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova, ainda não vista: mulher de cerca de 35 anos, cabelos escuros curtos, óculos de armação fina.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Verônica Leme
 ## Identificação
 Jornalista investigativa do portal independente **Linha de Frente**, segundo [[Leandro Vasconcelos]]. Reportagem sobre irregularidades de empresas de segurança na Grande São Paulo publicada três semanas antes do encontro de 24/11.

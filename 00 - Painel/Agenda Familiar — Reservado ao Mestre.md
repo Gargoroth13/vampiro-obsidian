@@ -1,3 +1,8 @@
+# Agenda viva — complemento prioritário
+Consultar [[Calendário Vivo dos NPCs — Reservado ao Mestre]] a cada mudança de dia, registrar vida e ações familiares independentes e atualizar esta agenda conforme resultados. Isa sabe Abraço; outros familiares ainda sem confirmação recebida em cena.
+
+---
+
 # 29/11 22h01
 Família aguarda confirmação Abraço; Isa prefere apartamento, deseja visitas e mensagem ok; curso Lorenzo pendente, Lexie apoio e código exclusivo, Cecília quer conhecer Ottavia e está magoada com Roberto, Aldo pretende falar com ele. Valéria e Chiara não sabem. Proposta Chiara segunda, noivado/fertilidade pendentes. Preservar vida autônoma, não produzir reconciliação automática.
 

@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Igual à ficha pública: cerca de 37 anos, cabelo castanho-escuro bem penteado, olhos estreitos, vestuário executivo; complemento visual novo.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Dante Giovanni — Reservado ao Mestre
 
 > **MESTRE — SPOILERS.** Nada disso é informação atualmente conhecida por [[Henrico Giovanni]], nem eventos já sucedidos. A hostilidade de Dante é **estado psicológico do NPC**, não fato provado ao jogador nem garantia de vitória/derrota.

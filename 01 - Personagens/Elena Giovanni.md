@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Identidade ainda indefinida; proposta visual reservada, não observada: mulher adulta de cabelos castanhos escuros e olhos claros; idade e condição não definidas.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Elena Giovanni
 
 ## Identificação

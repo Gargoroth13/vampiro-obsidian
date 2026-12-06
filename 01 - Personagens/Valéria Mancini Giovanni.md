@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Idade estabelecida: cerca de 53 anos. Complemento novo: cabelos castanho-claros na altura dos ombros, olhos castanhos, vestuário elegante.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 29/11/2026 22h01
 18h24 serve Brunello di Montalcino 2010; comenta viagem Toscana próximo semestre, discussão Natal/casa. Sabe Henrico/Isa pretendem contratar Chiara para apartamento, proposta segunda, recomenda honorários profissionais. Convida Isa almoço durante semana. Não ouviu conversa privada Aldo/Henrico e NÃO recebeu notícia vampiros, Abraço, ciência Isa ou revelação familiar. Conhece noivado pretendido de antes, mantém segredo.
 

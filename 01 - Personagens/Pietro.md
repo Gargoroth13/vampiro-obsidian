@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova sujeita a referências anteriores: homem na faixa dos 45–50 aparentes, cabelo escuro curto com grisalho, porte atlético e olhar atento.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # 27–28/11
 Conduziu Henrico/Emilio à clínica sem cauda percebida. Aldo encarregou recuperação celular e investigação fundação/Beatriz Valença. Recuperou celular sem incidente sábado, comunicou 16h48, entregou Aldo. Não presume conteúdo privado não transmitido.
 

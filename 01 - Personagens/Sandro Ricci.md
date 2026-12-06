@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: homem mais jovem, magro, terno escuro impecável, discreto. Complemento novo: cerca de 30 anos aparentes, cabelo curto.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Sandro Ricci
 > Ficha observável, sessão ficcional 25/11/2026, PDF OOC 30/11.
 

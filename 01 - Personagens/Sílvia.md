@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: mulher de cerca de 45 anos, cabelos castanhos presos, postura profissional.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Sílvia
 
 ## Identificação

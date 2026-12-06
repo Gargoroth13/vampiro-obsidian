@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual histórica provisória, não estado atual: homem de feições austeras, cabelo escuro, vestes aristocráticas; idade aparente e aspecto presente desconhecidos.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Augustus Giovanni
 
 ## Identificação

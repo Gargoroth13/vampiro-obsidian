@@ -1,3 +1,8 @@
+# Regra obrigatória — calendário vivo dos NPCs (OOC 06/12/2026)
+Em toda troca de data ficcional (inclusive meia-noite no meio de cena) e ao despertar, consultar [[Calendário Vivo dos NPCs — Reservado ao Mestre]]. Criar linhas diárias de intenções/rotinas de cada NPC ativo, inclusive ausentes de cena; resolver conforme relógio, circunstâncias, conhecimento e autonomia; registrar resultados fora de cena. Mortos/desaparecidos/identidades indefinidas têm revisão de estado, não ações inventadas. Não narrar ações de Henrico nem obrigar encontros. Persistir calendário e alterações em cada salve; se passar vários dias, verificar todos, sem perder prazos. Descrições físicas padronizadas nas fichas, novas propostas não substituem cenas anteriores. Matteo primo corrigido por fonte. 
+
+---
+
 # Atualização OOC — primeira noite, 30/11 ficção
 Preferência explícita: mensagens podem ser maiores quando jogador está escutando, observando ou aguardando acontecimento, sem forçar concisão. Evitar empilhar vários assuntos, múltiplas perguntas e respostas autônomas do NPC seguidas de ações que tirem oportunidade de intervenção. Respeitar agência Henrico, não narrar suas escolhas. Estrangeirismos em itálico, cabeçalho local e legenda hora/data/clima. D20 jogador, CD secreta conforme orientação mais recente; d10 despertar Sangue, 6–10 sucesso. Não pedir dado trivial/impossível. Separação de conhecimento reforçada por correção Beatrice/Isabella; sem transferências automáticas. Após salve ler fichas antes primeira interpretação de cada NPC, estado antes de cada cena. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

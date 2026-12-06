@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: cerca de 50–55 anos aparentes, cabelo grisalho curto, mãos calejadas, rosto marcado pelo trabalho.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Armando Ferraz
 > Personagem **já encontrado em jogo**. Ficha consolidada no salve de 25/11/2026 ~14h12; não confundí-lo com outro Armando. O personagem é humano e **não está presente no Café Aroeira**.
 

@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: homem mais velho, bengala. Complemento visual novo: cerca de 70 aparentes, cabelo branco ralo, rosto vincado.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Alessandro Vescovi
 > Ficha observável: depoimento clandestinamente ouvido na sessão do PDF OOC 30/11.
 

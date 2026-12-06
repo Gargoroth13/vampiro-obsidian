@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual reservada, ainda não vista: aparência adulta, pele acinzentada irregular, orelhas assimétricas, olhos fundos; costuma cobrir-se discretamente.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Ariane Prado — Reservado ao Mestre
 > **MESTRE — SPOILERS INTEGRAIS.** Planejada, **ainda não apareceu**; nome, clã e geração desconhecidos de Henrico. Fonte: [[Direção da Campanha — Reservado ao Mestre]] §36.
 

@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: quarenta e poucos anos aparentes, alto, cabelo escuro penteado para trás, terno e sobretudo cinza, luvas de tecido.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Adriano Ferretti
 
 ## Identidade observável

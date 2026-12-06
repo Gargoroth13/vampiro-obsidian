@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem de cerca de 40 anos, cabeça raspada, rosto largo, barba curta.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Gino Caruso
 > Ficha observável, informação baseada em falas e escuta na sessão de 25/11/2026.
 

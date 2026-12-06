@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Retrato histórico proposto, não aspecto presente: homem de aparência madura, cabelo grisalho penteado, óculos retangulares; condição atual desconhecida.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Cesare Bellandi
 ## Identificação e registros
 Nome associado a autorizações de custódia Giovanni, conservação e transferência de acervos da [[San Michele]] e do [[Archivio Bellini]]. Segundo [[Lorenzo]], antigo administrador meticuloso de patrimônio da família; [[Matteo Giovanni]] o citou como gestor financeiro, último registro pessoal/administrativo anteriormente conhecido por volta de 2008. **Paradeiro, condição vital, geração e natureza sobrenatural não estabelecidos.**

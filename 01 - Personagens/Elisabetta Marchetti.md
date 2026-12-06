@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: italiana, espírito de professora de música com traje do início do século XX. Complemento proposto: cabelo escuro preso e mãos delicadas; idade aparente indefinida.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 29/11/2026 22h01
 29/11 20h13 Henrico contou a Ottavia sobre coautoria e nome, morte 1934. Ottavia não a conhecia, pede registro e preservar autoria. 20h57–21h01 Henrico tocou La carezza della buonanotte para Ottavia (18), emocionou-a. Elisabetta não presente/não informada. Gravação e entrega a descendentes continuam pendentes.
 

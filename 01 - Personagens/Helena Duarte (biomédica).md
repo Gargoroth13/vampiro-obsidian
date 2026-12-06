@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida pelo jogador: 34 anos, mulher negra de pele castanho-clara, cabelos escuros cacheados volumosos, olhos castanhos escuros; blusa branca e jaqueta verde-oliva no encontro.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Helena Duarte (biomédica)
 ## Identificação
 Mulher de 34 anos, segundo sua declaração, biomédica especializada em neurofisiologia. Investigava registros de atividade cerebral ligados ao Projeto Sepulcro com Dra. Beatriz Valença; resgatada por Henrico e Lorenzo de S-07 na San Michele após ser capturada, sedada e amarrada, conforme relatou.

@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova sujeita a referências anteriores: adulto próximo da faixa etária de Henrico, cabelo castanho curto, barba por fazer, mãos de mecânico; idade exata não fixada.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Rafael Moreira
 
 ## Identificação

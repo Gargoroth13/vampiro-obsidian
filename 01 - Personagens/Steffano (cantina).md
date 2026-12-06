@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem de cerca de 55 anos, cabelo grisalho, bigode curto e sorriso aberto.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Steffano — dono da cantina
 ## Identificação
 Proprietário da Cantina Steffano em Araçariguama, conhecido antigo de [[Henrico Giovanni]] e de [[Roberto Giovanni]], encontrado no almoço de 24/11/2026.

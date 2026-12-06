@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: mulher de porte aristocrático, cabelos presos impecavelmente ou soltos em privado, joias discretas, anel de pedra negra, vestidos elegantes. Idade aparente não fixada nas fichas consultadas.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 30/11/2026 00h29
 Primeira noite de tutela: quatro taças, ensinou Rubor, Besta e meditação, concedeu privacidade ligação Isabella, não ouviu conteúdo sem prova. Explicou clãs, seitas e Disciplinas Hecata. Câmara subterrânea própria, acervo veneziano, proteções em camadas. Ensinou Visão do Oblívio e cerimônias Dominar o Receptáculo/Convocar Espírito; presenteou chave de Adelaide. Presenciou contato sensorial extraordinário Beatrice e identificação de Caterina; reconhece aptidão, não concedeu poderes extras. Prometeu proteções elementares amanhã e caça futura supervisionada, apresentou ideia de rede de doadores. Sabe interesse dele em Animalismo; domina Animalismo suficiente para subjugar Besta temporariamente (declaração), força e experiência. Confessou morte acidental de criada conhecida nos primeiros anos e frenesis de ira/medo posteriores, sem nome/data. Primeira alimentação direta Augusto supervisionada, sem intervenção, Fome1. Elogiou cortesia, ensina conviver com fome.
 **Genealogia revelada 00h04–07:** três descendentes anteriores: [[Giuliano (descendente de Ottavia)]] primeiro, Morte Final antiga; [[Marcantonio Giovanni]] 6ª, Veneza, relação distante por divergências; [[Eleonora Giovanni]] 6ª, Abraço 1849, Florença, culta, hábil política, conservadora. Henrico quarto, 177 anos depois. Não pressupor que irmãos saibam do novo Abraço. [[Alessandro Benedetti]] antigo aprendiz, não cria, deixou 1961; última notícia ~2011 Turim. Critério de valor próprio não serviço, política e proteção. 

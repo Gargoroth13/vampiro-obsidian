@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual provisória: homem adulto, traços magros, aspecto pálido na aparição frigorífica; idade e aparência atual não confirmadas.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Dario Nascimento
 
 ## Identificação

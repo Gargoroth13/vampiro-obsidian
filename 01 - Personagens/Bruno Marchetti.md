@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: quarenta e poucos, robusto, grisalho nas têmporas, cicatriz na sobrancelha direita.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Bruno Marchetti
 > Ficha observável, sessão ficcional 25/11/2026, transcrição PDF OOC 30/11.
 

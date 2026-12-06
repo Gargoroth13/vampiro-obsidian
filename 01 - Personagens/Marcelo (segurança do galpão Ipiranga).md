@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem na faixa dos 35–40, cabelos escuros raspados nas laterais, maxilar quadrado; equipamento de comunicação discreto.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # 27/11 ~20h40
 Emilio entregue vivo sem pagamento, Henrico sai e brinca sobre arma. Não atribuir acesso aos fatos posteriores.
 

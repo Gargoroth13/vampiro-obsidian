@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: mulher adulta, cerca de 27–32 aparentes, cabelo preto ondulado, olhos castanhos.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Marina
 
 ## Identificação

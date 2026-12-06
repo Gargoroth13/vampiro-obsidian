@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Mesma aparência da ficha pública: manifestação em sombra, contorno de homem antigo; retrato visual proposto com cabelos escuros e traje de época, não confundir com forma estável.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Domenico Giovanni — Reservado ao Mestre
 > **APENAS MESTRE — SPOILERS, INFERÊNCIAS E PLANEJAMENTO CONDICIONAL.** Não indexar como conhecimento de Henrico. Base narrativa: [[Domenico]] · [[Sessão — A relíquia de Domenico e os Vescovi (25-11-2026)]] · [[Matriz de Conhecimento]]. Revisado em 01/12/2026 OOC, época ficcional atual 26/11 ~22h48. O objetivo é preservar a personalidade e agência própria sem declarar passado não revelado como fato consumado.
 

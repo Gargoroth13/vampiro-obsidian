@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Idade estabelecida: cerca de 30 anos. Complemento novo: cabelo castanho-claro na altura dos ombros, olhos castanhos, estilo contemporâneo.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 29/11/2026 22h01
 29/11 18h52–53 Valéria soube de Henrico/Isa que pretendem contratar Chiara; proposta segunda 30/11, escopo nenhum excluído, nenhum contrato. Chiara ausente, trabalhando proposta. Não recebe automaticamente informações sobrenaturais ou noivado.
 

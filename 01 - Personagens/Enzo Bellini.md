@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem de cerca de 45–50 anos, cabelos castanhos escurecidos, olheiras, expressão vigilante.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Conhecimento 29/11
 Emilio alegou Teresa Bellini irmã Enzo e mãe Lívia. NÃO confirmado nem comunicado a Enzo; não fazer reconhecer automaticamente.
 

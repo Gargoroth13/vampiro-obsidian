@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Retrato histórico proposto: mulher adulta, cabelos castanho-escuros presos, vestido oitocentista; não identificar automaticamente a manifestação como Vittoria.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Vittoria Giovanni
 
 ## Identificação

@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: mulher de cerca de 40 anos. Complemento novo: cabelo castanho na altura do queixo e óculos de leitura.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Patrícia (arquivo de Marta)
 ## Identificação
 Funcionária do escritório de preservação documental da Vila Mariana, associado a Marta Azevedo. Mulher de cerca de quarenta anos.

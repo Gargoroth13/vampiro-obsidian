@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Idade estabelecida: cerca de 37 anos. Complemento novo: cabelo castanho-escuro bem penteado, olhos estreitos, vestuário executivo.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Dante Giovanni
 
 > **Novo personagem definido no salve 25/11/2026 como antagonista familiar potencial, não apresentado a Henrico em cena.** Não antecipar ao jogador sua opinião íntima nem inserir aparição retroativa.

@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova sujeita a referência anterior: homem de aparência madura, cabelos castanhos grisalhos, olhos castanhos, porte elegante; idade exata não fixada.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 29/11/2026 22h01
 12h08–17 Henrico e Isa anunciam decisão de aceitar Ottavia. Recebeu relógio de bolso prata c.1912 R$4800 e cartão afetuoso, colocou junto ao peito, chorou/abraçou; prefere filho humano mas respeita. Confirma nunca ter revelado vampiros a Cecília ou Luísa; decide contar após almoço. 13h45–14h06 revela literalmente vampiros, sangue, sol, proposta; confirma Ottavia conhecida Itália, decisão hoje, riscos. Cecília magoada com segredo conjugal, não presumir reconciliação. Propõe adaptar casa e manter família. Foto jardim 14h12. Despedida 17h21. Sabe intenção, NÃO consumação do Abraço, código amarelinha, conversa privada Lexie, detalhes de Ottavia no jantar. Aldo agora sabe revelação e pretende conversar com irmão, ainda não ocorreu.
 

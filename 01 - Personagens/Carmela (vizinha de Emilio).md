@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: senhora na faixa dos 65–70, cabelos brancos ondulados, óculos de leitura.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Dona Carmela
 Vizinha de Emilio, chave reserva de sua casa segundo ele. Pietro recuperou celular sem incidente, não presumir conversa não narrada.
 

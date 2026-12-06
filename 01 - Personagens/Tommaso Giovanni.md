@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Retrato histórico proposto: homem de aparência madura, cabelos escuros e barba aparada, vestuário clássico; aspecto atual desconhecido.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Tommaso Giovanni
 
 ## Identificação

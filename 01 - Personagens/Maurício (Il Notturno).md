@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: terno escuro. Complemento novo: cerca de 40 anos aparentes, cabelo preto curto e constituição forte.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Maurício — porteiro do Il Notturno
 ## Identificação observada
 Homem de terno escuro que atua na recepção e segurança do [[Il Notturno]], bar na Bela Vista, São Paulo. **Condição sobrenatural, sobrenome, geração, clã, facção e empregador específico não estabelecidos**, embora pareça conhecer as regras do local.

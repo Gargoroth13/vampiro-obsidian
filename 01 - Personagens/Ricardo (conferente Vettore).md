@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem de cerca de 40 anos, cabelo preto curto, pele morena, expressão concentrada.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Ricardo — conferente logístico
 ## Identificação
 Profissional da conferência de transporte encontrado por [[Henrico Giovanni]] e [[Helena Duarte (biomédica)|Helena]] no posto de estrada da Castelo Branco durante o acompanhamento da carga da [[Vettore Logística]], 24/11/2026 ~11h54. Nome somente **Ricardo**, sobrenome não revelado.

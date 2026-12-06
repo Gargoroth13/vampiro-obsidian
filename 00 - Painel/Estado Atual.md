@@ -1,3 +1,8 @@
+# Nota OOC — calendário obrigatório
+Data já mudou para 30/11/2026, 00h29: antes de continuar, consultar [[Calendário Vivo dos NPCs — Reservado ao Mestre]], acompanhar ações independentes na janela apropriada; não tratar intenção como acontecido. Ponto de retomada permanece no salão menor. 
+
+---
+
 # PRIORIDADE — 30/11/2026 00h29 (ficção)
 Henrico Giovanni, Hecata/Giovanni, 6ª geração, Potência de Sangue 3, Abraçado por Donna Ottavia (5ª, descendente de Augustus quando 4ª) às 21h57 de 29/11, despertou 22h01. **Fome 1/5; Rubor da Vida ativo até o fim desta noite; sem frenesi, ferimentos ou laço de submissão imposto.** Disciplinas/ficha completa e Humanidade ainda não distribuídas; **Oblívio 1 — Visão do Oblívio**, cerimônias nível 1 **Dominar o Receptáculo** e **Convocar Espírito** aprendidas na adaptação narrativa V5/d20 (não apresentar como regras oficiais exatas). Auspex, Fortitude, Animalismo e outras ainda não aprendidas. Chave de ferro de Adelaide consagrada, presente de Ottavia, no bolso.
 **Ponto exato:** salão menor do palacete de Ottavia, Higienópolis, segunda 30/11, 00h29, 20°C céu parcialmente nublado. Henrico acabou de despedir-se do doador Augusto, que saiu bem. Ottavia acomodada na poltrona, lareira apagada, explicou que Fome zero normalmente exige tirar vida. Última fala: “Aprender a conviver com uma pequena parcela de fome será parte permanente de sua existência, *figlio mio*.” Aguarda ação/fala do jogador; nada depois ocorrido. Ainda há horas de noite. Henrico veste camisa limpa; não inventar demais peças. 

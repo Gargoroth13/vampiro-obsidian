@@ -1,0 +1,118 @@
+# Calendário Vivo dos NPCs — Reservado ao Mestre
+> Planejamento de bastidores; não é conhecimento de Henrico nem sequência garantida. Data inicial: segunda-feira 30/11/2026, 00h29, horário ficcional de São Paulo. Ações abaixo são planos, não acontecimentos já ocorridos.
+
+## Regras obrigatórias
+- Consultar este calendário ao mudar a data ficcional à meia-noite, inclusive durante cena, e ao despertar na noite seguinte. Como a data já virou, revisar imediatamente 30/11. Não confundir data real com ficcional.
+- No início de cada dia criar uma linha curta por personagem ativo, também os distantes da trama, com ação própria, janela temporal, condição e eventual consequência; agrupar por núcleo quando útil. Para mortos confirmados, desaparecidos e identidades indefinidas, registrar estado/revisão sem inventar ações impossíveis ou revelar solução. Espíritos e vampiros respeitam suas limitações.
+- Cada linha é uma intenção ou rotina plausível; resolver fora de cena quando chegar a janela, considerando ficha, conhecimento, recursos, deslocamento e interferência do jogador. Registrar concretamente acontecido/adiado/cancelado/sem confirmação; atualizar fichas, cronologia e matriz quando relevante. Não conceder conhecimento sem fonte nem narrar ações de Henrico. Contatos não exigem resposta; não forçar encontro. Ações relevantes podem mudar o mundo sem aparecer em jogo. Não criar todos os dias com base em Henrico: trabalho, lazer, família, amizades, projetos e objetivos próprios.
+- À mudança de dia, carregar pendências e criar o próximo dia; conferir se NPC recorrente ficou 2–3 dias sem ação/revisão e dar-lhe iniciativa plausível, não necessariamente contato. Consultar agendas familiar e antagonismos e ficha antes de interpretar. Planejamento não é fato; preservar segredos e evitar coincidências artificiais. O jogador pode interferir; revisar agenda em consequência. No salve, persistir calendário atualizado e consequências. Sem automação real fora do jogo.
+- Legenda: planos futuros em aberto; ações de 00h00–00h29 já ocorridas estão na sessão. Horários de vampiros predominantemente noturnos, salvo exceções estabelecidas; Itália respeita fuso e amanhecer local.
+
+## 30/11/2026 — segunda-feira (planejamento após 00h29)
+| Personagem | Intenção / situação |
+|---|---|
+| [[Adelaide (espírito da chave)]] | Espírito: mantém-se do outro lado do Manto após a despedida, sem nova convocação. |
+| [[Adriano Ferretti]] | Atende clientes de patrimônio e relações privadas; reserva a noite a seus próprios compromissos. |
+| [[Agnes]] | Espírito: não atravessa a contenção de Domenico; nenhuma manifestação nova confirmada. |
+| [[Aldo Giovanni]] | Pela manhã encaminha pedido formal de reunião a Beatrice Valenti antes do prazo de 20h22–23; conversa com Roberto em janela privada. |
+| [[Alessandro Benedetti]] | Paradeiro atual não verificado; última notícia de Turim há ~15 anos. Manter em revisão, sem atribuir atividade atual como fato. |
+| [[Alessandro Vescovi]] | Discute com os filhos o prejuízo da operação anterior, sem saber automaticamente quem recuperou a relíquia. |
+| [[Ariane Prado — Reservado ao Mestre]] | Noite: verifica contatos próprios e preserva a discrição de sua rede; não ganha informações por osmose. |
+| [[Armando Ferraz]] | Procura manter a família segura e decidir próximos passos profissionais; eventual contato com antigos colegas sem pressupor paradeiro. |
+| [[Artur Vescovi]] | Tenta reorganizar seus negócios e esclarecer com Clara as perdas do galpão. |
+| [[Augusto (doador de Ottavia)]] | Após a saída do palacete, descansa e passa tempo com a esposa; sem nova doação planejada hoje. |
+| [[Augustus Giovanni]] | Não atribuir rotina visível ou paradeiro; revisar apenas no âmbito reservado do mistério, conforme causalidade. |
+| [[Beatrice (espírito veneziano)]] | Espírito: permanece ligada ao medalhão, sem convocação prevista; mantém seus próprios anseios familiares. |
+| [[Beatrice Valenti]] | Recebe o pedido de reunião se Aldo conseguir enviá-lo; avalia datas e condições, sem resposta garantida. |
+| [[Beatriz Valença]] | Desaparecida; não fixar atividade/paradeiro sem resolver a continuidade. Helena mantém sua busca. |
+| [[Bruno Marchetti]] | Cuida de compromissos da equipe Giovanni e de sua vida pessoal, em disponibilidade conforme ordens de Aldo. |
+| [[Carmela (vizinha de Emilio)]] | Mantém sua rotina doméstica e decide se procurará notícias do vizinho, sem conhecer detalhes do sequestro. |
+| [[Caterina Bellucci]] | Espírito: recolhe-se ao seu percurso no Manto; não se manifesta por obrigação. |
+| [[Caterina Giovanni]] | Localização e condição não confirmadas; não agendar ação concreta sem base. |
+| [[Cecília Arantes Giovanni]] | Cuida do projeto de arquitetura e conversa com Roberto sobre a revelação, sem reconciliação automática. |
+| [[Cesare Bellandi]] | Paradeiro não confirmado; revisar o mistério sem atribuir atividade específica. |
+| [[Chiara Giovanni]] | Finaliza e envia proposta de reforma a Isabella/Henrico; trabalha com os sócios em outras encomendas. |
+| [[Clara Vescovi]] | Reorganiza seus interesses comerciais e discute com Artur perdas anteriores, sem conhecer culpado automaticamente. |
+| [[Cláudio Nascimento]] | Prioriza a segurança da esposa e filha; avalia se retoma contato com Armando ou Henrico quando seguro, sem fixar localização. |
+| [[Dante Giovanni]] | Conduz reuniões de portfólio comercial e disputa recursos da administradora familiar. |
+| [[Dario Nascimento]] | Desaparecido; preservar estado reservado e revisar causalidade, não inventar reaparição. |
+| [[Domenico]] | Permanece sob contenção no necrotério, podendo expressar vontade apenas em condições compatíveis com o pacto. |
+| [[Eduardo Sampaio]] | Prioriza recuperação e segurança familiar; pondera voltar ao trabalho e contatar colegas, sem presumir alta posterior ou hotel. |
+| [[Elena Giovanni]] | Nome em cadastro apenas; manter em revisão, não inventar rotina ou parentesco antes de concepção coerente. |
+| [[Eleonora Giovanni]] | Em Florença, cuida de relações e negócios próprios à noite; não sabe do novo descendente sem notícia. |
+| [[Elisabetta Marchetti]] | Permanece ligada às próprias lembranças; gravação e entrega de música dependem dos vivos, sem convocação automática. |
+| [[Emilio Conti]] | Repousa sob proteção, preocupa-se com Lívia e decide o que pode esclarecer, respeitando recuperação. |
+| [[Enzo Bellini]] | Cuida de compromissos profissionais e avalia a própria segurança; não recebe relato de Emilio automaticamente. |
+| [[Ernesto (espírito do palacete)]] | Repete seu percurso no palacete, sem presumir consciência plena ou diálogo. |
+| [[Gino Caruso]] | Prioriza seus interesses e segurança após a operação; negocia com seus contatos sem saber automaticamente autoria da recuperação. |
+| [[Giuliano (descendente de Ottavia)]] | Morte Final confirmada por relato de Ottavia; nenhuma atividade autônoma atual, sem presumir espírito. |
+| [[Helena Duarte (biomédica)]] | Retoma trabalho no laboratório e busca notícias de Beatriz; envia mensagem a Henrico para verificar como está e combinar eventual conversa sobre Armando, sem saber do Abraço. |
+| [[Helena Voss]] | Identidade e paradeiro incertos; nenhuma atividade presente atribuída sem resolver o mistério. |
+| [[Henrico Giovanni]] | Exclusivamente jogador: nenhum plano ou ação autônoma do protagonista é agendado. |
+| [[Isabella Moretti]] | Trabalha como advogada, avisa a família conforme prometido quando possível, recebe proposta Chiara e tenta falar com Henrico à noite. |
+| [[Joana Ferrugem Reis]] | À noite encontra contatos dos trabalhadores e verifica a pista das câmeras sem procurar Cláudio diretamente, respeitando acordo. |
+| [[Leandro Vasconcelos]] | À noite trata de assuntos territoriais da Camarilla e acompanha a questão da Máscara por fontes próprias. |
+| [[Lorenzo]] | À noite revisa contenção de Domenico, pesquisa imóveis Liminalis e tenta contato com Isa sobre instrução de frenesi; visita Henrico só se Ottavia autorizar. |
+| [[Ludovico Bellandi]] | Supostamente desaparecido há décadas; manter revisão do mistério sem ação presente definida. |
+| [[Luísa Giovanni]] | Trabalha em parecer ambiental e pensa em contato com o irmão depois de receber notícias, sem compartilhar código amarelinha automaticamente. |
+| [[Lívia Conti]] | Desaparecida; preservar condição desconhecida, sem inventar deslocamento ou contato. |
+| [[Marcantonio Giovanni]] | Em Veneza, cuida de relações e compromissos familiares à noite; não sabe do novo irmão. |
+| [[Marcelo (galpão Vescovi)]] | Reavalia o desaparecimento de Toninho conforme informações que de fato obtiver e cumpre seus compromissos de segurança. |
+| [[Marcelo (segurança do galpão Ipiranga)]] | Cumpre seu turno e aguarda instruções da própria cadeia de comando, sem saber da investigação posterior. |
+| [[Marcelo Vieira]] | Paradeiro/condição após confronto não confirmados; revisar a situação da segurança sem inventar recuperação ou vingança. |
+| [[Marina (Archivio Bellini)]] | Trabalha na catalogação e logística do Archivio, atende demandas independentes de Henrico. |
+| [[Marina]] | Cumpre compromissos pessoais e profissionais na Maison Belle, sem vínculo de doação permanente presumido. |
+| [[Marta Azevedo]] | Mantém contato cauteloso com Patrícia e avalia se há notícias de Beatriz, preservando seu próprio paradeiro. |
+| [[Matteo (chef de Ottavia)]] | Organiza compras e cardápio, trabalha com autonomia na cozinha; eventual apresentação a Henrico depende de encontro. |
+| [[Matteo Giovanni]] | Pesquisa Bellandi e a história do pai por iniciativa própria; tenta retomar contato com Henrico se pertinente, sem conhecer Abraço. |
+| [[Maurício (Il Notturno)]] | À noite faz recepção e segurança do Il Notturno. |
+| [[Maurício Ferraz]] | Morte alegada, não verificada; não agendar atos nem declarar falecimento confirmado. |
+| [[Maurício Salvetti]] | Acompanha a reivindicação da fundação e os compromissos do acordo, sem inventar poderes de representação ou conhecimento novo. |
+| [[Ottavia Giovanni]] | Após repouso diurno, trata dos próprios compromissos e do visitante adiado conforme circunstância; ensina proteções elementares a Henrico se disponível. |
+| [[Patrícia (arquivo de Marta)]] | Trabalha no escritório, respeita restrições e mantém eventual contato com Marta. |
+| [[Pietro]] | Responde a Aldo, acompanha proteção de Emilio e apuração de fundação/Beatriz, sem abandonar vida pessoal. |
+| [[Rafael Moreira]] | Abre a oficina com Diego, resolve clientes e tenta ligar a Henrico para saber se está bem e falar do Lancer ou da consulta pendente, sem saber de vampiros. |
+| [[Ricardo (conferente Vettore)]] | Cumpre conferências de carga e mantém atenção à divergência anterior conforme suas responsabilidades. |
+| [[Roberto Giovanni]] | Cuida de compromissos familiares e empresariais, procura conversar com Cecília e Aldo, aguarda notícia de Henrico; acompanha apuração de Sérgio. |
+| [[Sandro Ricci]] | Cuida do veículo e de escalas de segurança, tem períodos de descanso próprios. |
+| [[Silvano Rizzi]] | Cuida dos negócios no Brás e de suas relações comerciais antigas; não sabe automaticamente das mortes. |
+| [[Steffano (cantina)]] | Abre a cantina, recebe fornecedores e clientes, sem ligação obrigatória com a trama. |
+| [[Sílvia]] | Administra turnos e compromissos da Maison Belle e preserva segurança da equipe. |
+| [[Teresa (Consolação)]] | Organiza atendimentos privados, mantém confidencialidade e agenda noturna própria. |
+| [[Teresa Bellini]] | Desaparecimento alegado desde 1998; sem rotina ou retorno estabelecido. |
+| [[Tommaso Giovanni]] | Desaparecido há décadas; preservar mistério sem inventar atividade presente. |
+| [[Toninho]] | Morto em 25/11; não age. Consequências do desaparecimento podem ser percebidas por terceiros legitimamente. |
+| [[Valentina Ricci]] | Acompanha produção da joia encomendada e outros clientes; mantém sigilo do pedido. |
+| [[Valéria Mancini Giovanni]] | Trabalha com importação/distribuição, organiza encontro com Isa para a semana e conversa com Chiara sem presumir sobrenatural. |
+| [[Verônica Leme]] | Trabalha nas pautas jornalísticas e acompanha eventual perícia da gravação, sem publicação já determinada. |
+| [[Vicente]] | À noite organiza a Reserva da Casa, negocia com clientes habituais; sem retaliação automática. |
+| [[Vittoria Giovanni]] | Morte relatada; natureza e manifestação atuais incertas. Revisar mistério sem agendar atividade autônoma não sustentada. |
+| [[Vittorio (recepção de Ottavia)]] | Organiza repouso e necessidades da casa, agenda o visitante adiado conforme ordens da senhora e coordena equipe/doadores. |
+| [[Vittorio Mancini]] | Prioriza recuperação e eventual retorno ao trabalho conforme condição e ordens, sem presumir cura completa. |
+| [[Vittorio Salviati]] | Cuida de seus contatos independentes e acompanha situação do acordo apenas por informação disponível; recado de Aldo ainda não recebido. |
+| [[Álvaro Bellini]] | Administra Archivio e compromissos de conservação, sem saber automaticamente da entrada noturna. |
+| [[Tiago (manutenção San Michele)]] | Procura manter contato com a irmã e colegas e avaliar emprego/segurança, sem fixar localização. |
+| [[Diego (oficina de Rafael)]] | Atende clientes e organiza serviços com Rafael; tem compromissos pessoais. |
+| [[Camila (fisioterapeuta)]] | Trabalha com pacientes e mantém vida própria; eventual encontro com Rafael depende de situação da relação. |
+| [[Camila (clínica de fertilidade)]] | Atende rotinas do laboratório e da clínica, sem antecipar resultado da coleta. |
+| [[Dr. Marcelo (clínica de fertilidade)]] | Atende consultas e acompanha pendências da clínica; não presume resposta de Henrico ou Isa. |
+| [[Sérgio (contato de Roberto)]] | Verifica o que for possível sobre Vieira para Roberto, sem resultado garantido. |
+| [[André (portaria da cobertura)]] | Cumpre sua escala de portaria, controla acessos conforme regras do prédio. |
+| [[Vincenzo (segurança Giovanni)]] | Paradeiro/condição incertos; não confirmar deslocamento ou atividade sem fonte. |
+| [[Oliveira (equipe de Vieira)]] | Estado desconhecido; não agendar retorno nem declarar morte. |
+| [[Júlia (filha de Cláudio)]] | Rotina infantil e familiar protegida, sem usar como isca narrativa nem presumir localização. |
+
+## 01/12/2026 — terça-feira (horizonte provisório, revisar na virada)
+- Rafael: oficina e vida pessoal; se ligação anterior ficou sem resposta, não ligar repetidamente, decidir se envia mensagem breve ou deixa para outro dia.
+- Helena: laboratório e busca de Beatriz; avaliar retorno de Henrico e situação de contatos, sem aguardar passivamente pelo protagonista.
+- Armando, Tiago, Cláudio, Eduardo: verificar condição, segurança, trabalho e vínculos mútuos; reavaliar ajuda prometida por Aldo sem assumir que foi recebida.
+- Matteo: continuar a pesquisa própria, não tornar descoberta obrigatória.
+- Aldo, Beatrice e Pietro: atualizar solicitação, resposta e prazo segundo o que efetivamente acontecer em 30/11; não garantir reunião.
+- Isabella, Chiara, Valéria, Cecília, Roberto, Luísa: trabalho e família, próximos passos conforme conversas; não agendar encontro aceito por Henrico sem jogador.
+- Ottavia, Lorenzo, Vittorio, outros NPCs: continuar treinamento/compromissos próprios e preparar linha individual para TODOS os ativos ao chegar a data.
+
+## Modelo de dia seguinte
+Data ficcional: AAAA-MM-DD. Antes de narrar a primeira ação desse dia: (1) fechar dia anterior com estados feito/adiado/cancelado/sem confirmação; (2) consultar TODAS as fichas/últimas ações quando necessário; (3) criar uma linha individual para cada NPC ativo, preservar inativos por estado; (4) prever janelas dia/noite e contatos independentes; (5) aplicar ações no avanço do relógio com causalidade; (6) registrar mudanças de conhecimento e consequências; (7) salvar no GitHub no comando salve, sem confundir planejamento com cânone. Se pular vários dias, revisar cada dia atravessado, condensando rotinas sem ignorar prazos.
+
+## Índice de continuidade
+Todas as 84 fichas anteriores (incluindo quatro notas reservadas duplicadas e ficha do jogador) foram revisadas, mais 10 fichas de personagens antes apenas mencionados. Uma linha por identidade, inclusive Henrico sem agenda autônoma. Descrições físicas novas são definições de design do narrador, não provas de encontro nem alteração de referências explícitas; preferir descrição de cena original se surgir divergência. Para desaparecidos, retrato proposto é histórico/condicional, não aspecto atual confirmado.

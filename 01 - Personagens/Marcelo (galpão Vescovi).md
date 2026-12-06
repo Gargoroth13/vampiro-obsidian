@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: homem de jaqueta marrom. Complemento novo: cerca de 35–40 aparentes, cabelo curto castanho, constituição sólida.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Marcelo (segurança do galpão Vescovi)
 > Personagem identificado apenas por primeiro nome; PDF OOC 30/11, sessão 25/11.
 

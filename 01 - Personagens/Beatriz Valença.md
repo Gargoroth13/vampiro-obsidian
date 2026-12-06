@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual provisória para identificação futura, não vista: mulher na faixa dos 45, cabelos castanhos curtos, óculos finos.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # 28/11
 Celular Emilio aponta encontro marcado Lívia terça antes sumiço. Realização não confirmada, Pietro investiga; Beatriz não sabe da investigação por transmissão. Não confundir Beatrice Valenti.
 

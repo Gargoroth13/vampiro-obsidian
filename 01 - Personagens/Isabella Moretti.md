@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova sujeita a referência anterior do jogador: jovem adulta, cabelo castanho longo, olhos castanhos, feições suaves e estilo elegante; idade exata não fixada.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # 29/11 22h37 — ligação pós-Abraço
 Recebeu confirmação de Henrico, selfie sem camisa/espelho Rubor, explicações sobre presas, calor/pulso e ausência marca. Prefere cobertores a gasto de vitae, ele aceita evitar Rubor perto dela inicialmente. Reafirma amor e orgulho, quer conhecer Ottavia; conversa amanhã sobre proposta Chiara/blackout. Pediu-se que avisasse Roberto/Aldo, prometeu avisar família também, envio/recebimento não demonstrados. Não sabe lições posteriores, genealogia, chave, doador, anel ou segredos sem transmissão. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

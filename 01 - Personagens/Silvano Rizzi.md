@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem de cerca de 55–60 anos, cabelo grisalho penteado, rosto largo, vestuário clássico.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Silvano Rizzi
 > Personagem observado na sessão do PDF de 30/11/2026.
 

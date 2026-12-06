@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova sujeita a referências anteriores: homem de aparência adulta, cabelos escuros penteados, feições austeras e vestuário clássico; idade aparente não fixada.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Atualização prioritária — 29/11/2026 22h01
 19h43–46 telefonema Henrico em direção a Ottavia. Aceita dar curso a Isa durante tutela: reconhecer sinais, distinguir manifestações Besta/frenesi, afastar-se, não tentar deter, ligar para ele, sem demonstração prática. Henrico autoriza contato direto, local conforme conforto Isa. Promete visitar Henrico se Ottavia permitir, procurar imóveis Liminalis e mantém aposta Evo/Alfa. Nenhum contato/curso/visita ou imóvel comprado ainda. Sabe decisão pretendida e Isa conhece, NÃO sabe consumação do Abraço, revelação Cecília/Luísa/Aldo, rosário, adaptação do apartamento ou conversa jantar. Não supor informações novas.
 

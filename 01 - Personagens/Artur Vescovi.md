@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem na faixa dos 30–35, cabelo preto curto, barba aparada, rosto anguloso.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Artur Vescovi
 > Ficha observável, fonte sessão PDF OOC 30/11.
 

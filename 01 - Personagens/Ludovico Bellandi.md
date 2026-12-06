@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Retrato histórico proposto, não confirmado: homem de feições alongadas, cabelo escuro penteado, aparência madura; aspecto atual desconhecido.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Ludovico Bellandi
 > Nome histórico mencionado em depoimento não comprovado, na sessão 25/11/2026.
 

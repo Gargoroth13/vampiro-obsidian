@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Igual à ficha pública: aparência na casa dos 30, cabelo negro curto, jaqueta escura, olhar atento.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Joana "Ferrugem" Reis — Reservado ao Mestre
 > **MESTRE — SPOILERS INTEGRAIS.** **STATUS ATUALIZADO em 25/11/2026:** foi apresentada em jogo ~00h37 no Il Notturno. Esta ficha continua **MESTRE — SPOILERS**, distinta da ficha pública [[Joana Ferrugem Reis]], cujo conteúdo é somente o que foi observado. Nunca revelar sua geração 10ª ao jogador sem meio diegético. Fonte: [[Direção da Campanha — Reservado ao Mestre]] §36.
 

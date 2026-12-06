@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova, ainda não vista: mulher de aparência madura, cerca de 45 anos, cabelos negros presos e porte aristocrático; condição atual desconhecida.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Caterina Giovanni
 
 ## Informação disponível

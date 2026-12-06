@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: homem de cerca de 35–40 anos, cabelo castanho curto, barba por fazer; não confundir com visitante de luvas.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Eduardo Sampaio
 ## Identificação
 Prestador de serviço contratado separadamente para religar alimentação do setor subterrâneo da San Michele; esteve nos acontecimentos da fuga e recebeu atendimento clínico. Contratante real ainda não identificado.

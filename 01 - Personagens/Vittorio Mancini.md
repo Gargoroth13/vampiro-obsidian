@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: ferimentos de 25/11 (lábio cortado, hematoma no olho, dor nas costelas). Complemento novo: homem de cerca de 40–45, cabelo escuro curto, porte sólido.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Vittorio Mancini
 > Ficha factual inicial, fonte PDF OOC 30/11, ficção 25/11.
 

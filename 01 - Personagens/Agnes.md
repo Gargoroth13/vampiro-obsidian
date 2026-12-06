@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova, ainda não vista: mulher de cerca de 55 anos aparentes, cabelos grisalhos presos e vestido de governanta oitocentista; voz e canção já estabelecidas.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Agnes
 > Aparição sobrenatural observada, fonte PDF sessão 25/11/2026.
 

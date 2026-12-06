@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: funcionária jovem. Complemento novo: cerca de 25–30 aparentes, cabelo castanho preso, sorriso aberto.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Marina (Archivio Bellini)
 
 ## Identificação

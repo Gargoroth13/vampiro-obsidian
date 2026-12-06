@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova, ainda não vista: mulher na casa dos 45–50, cabelos castanho-escuros lisos, óculos discretos; voz com leve sotaque italiano estabelecida.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # 28/11
 Libertação cumprida, solicitação reunião ainda não enviada. Aldo investiga autenticidade assinatura e poderes. Não confundir Beatriz Valença. Não conhece local dedo/Isa/Liminalis por transmissão.
 

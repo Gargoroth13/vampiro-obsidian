@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova: mulher de 35–40 anos aparentes, cabelo preto liso, olhos escuros e postura incisiva.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Clara Vescovi
 > Ficha observável, fonte sessão PDF OOC 30/11.
 

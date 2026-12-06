@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: cerca de 40 aparentes, terno cinza discreto e caro, mãos frias, postura controlada.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Leandro Vasconcelos
 ## Identificação observável
 Homem de aparência de cerca de quarenta anos, terno cinza caro e discreto, mãos frias, postura muito controlada. **Vampiro do clã Ventrue**, segundo [[Lorenzo]], e emissário de interesses da **Camarilla em São Paulo**, segundo apresentação própria. **Não se apresentou como príncipe**, não declarou geração a [[Henrico Giovanni]].

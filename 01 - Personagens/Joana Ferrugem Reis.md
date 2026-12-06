@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Estabelecida: mulher na casa dos 30 aparentes, cabelos negros curtos, jaqueta escura, olhar atento.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Joana “Ferrugem” Reis
 
 > **FICHA DO PERSONAGEM APRESENTADO EM CENA.** Somente informações observadas/ditas em jogo; motivações secretas separadas em nota reservada de Joana (Mestre). Referência: [[Estado Atual]].

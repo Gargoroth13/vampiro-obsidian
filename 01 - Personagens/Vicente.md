@@ -1,3 +1,10 @@
+## Descrição física — referência visual
+Definição visual nova, ainda não visto: homem de aparência madura, cabelo escuro bem penteado, rosto estreito, vestuário discreto.
+
+Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
+
+---
+
 # Vicente — responsável pela Reserva da Casa do Il Notturno
 
 ## Condição e função observáveis

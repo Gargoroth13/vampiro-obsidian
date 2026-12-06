@@ -1,3 +1,8 @@
+# Último checkpoint: [[Salve — 30-11-2026 00h29, Primeira noite vampírica]]
+Fome 1, Rubor ativo, salão menor. **Mestre: consultar [[Calendário Vivo dos NPCs — Reservado ao Mestre]] a cada troca de dia.** Todas fichas revisadas; Matteo corrigido; agenda preserva vida independente.
+
+---
+
 # Último checkpoint: [[Salve — 29-11-2026 22h01, O Abraço de Henrico]]
 Henrico Abraçado, 6ª geração, 22h01 29/11. Leia Estado Atual, ficha e sessão antes de narrar.
 
