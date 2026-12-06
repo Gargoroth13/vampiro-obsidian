@@ -116,3 +116,17 @@ Data ficcional: AAAA-MM-DD. Antes de narrar a primeira ação desse dia: (1) fec
 
 ## Índice de continuidade
 Todas as 84 fichas anteriores (incluindo quatro notas reservadas duplicadas e ficha do jogador) foram revisadas, mais 10 fichas de personagens antes apenas mencionados. Uma linha por identidade, inclusive Henrico sem agenda autônoma. Descrições físicas novas são definições de design do narrador, não provas de encontro nem alteração de referências explícitas; preferir descrição de cena original se surgir divergência. Para desaparecidos, retrato proposto é histórico/condicional, não aspecto atual confirmado.
+
+
+## Eventos futuros — horizonte aberto (orientação do jogador, 06/12/2026 OOC)
+Além das linhas de atividade diária, manter uma agenda de compromissos e acontecimentos futuros em qualquer data ficcional plausível: dias, semanas, meses ou anos adiante. NPCs podem marcar reuniões, viagens, festas, entregas, vencimentos, operações, visitas, rituais, compromissos profissionais e pessoais, inclusive entre si e sem participação de Henrico. Quando uma data for definida em cena ou por decisão autônoma plausível, registrar imediatamente no calendário, com data/janela, participantes, origem, estado (planejado, confirmado, condicional, realizado, adiado ou cancelado) e limites de conhecimento. Não limitar o planejamento aos próximos dias nem executar antecipadamente. Na virada diária, conferir compromissos do dia, prazos próximos e preparativos necessários; manter os distantes até resolução, sem sobrescrever ou esquecer. Reagendar com causalidade e registrar a alteração. Se houver salto temporal, verificar eventos atravessados. Não comprometer Henrico sem decisão do jogador. O exemplo de Aldo marcar reunião daqui a sete dias é ilustrativo, NÃO uma data real acordada. O pedido de reunião a Beatrice Valenti continua devido em 30/11 às 20h22–23, mas a data do encontro ainda não foi definida.
+
+## Agenda de compromissos futuros — datas abertas
+| Data / janela ficcional | Evento | Estado |
+|---|---|---|
+| 30/11/2026, até 20h22–23 | Aldo encaminhar pedido formal de reunião a Beatrice Valenti | Prazo estabelecido; envio não confirmado |
+| A definir após contato | Reunião com Beatrice Valenti | Não marcada; não assumir aceite, data ou realização |
+| A definir, durante tutela | Visita de Lorenzo a Henrico, condicionada à autorização de Ottavia | Intenção |
+| A definir | Entrega da joia encomendada por Henrico | Em produção; data não confirmada |
+
+Adicionar eventos futuros quando surgirem, mesmo muito distantes; preservar sigilo, dependências e datas estabelecidas. Não inventar datas para preencher a tabela.
