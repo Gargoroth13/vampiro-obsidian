@@ -1,3 +1,8 @@
+# 30/11 00h29 — linhagem e novas relações
+Ottavia senhora de Henrico, vínculo afetuoso maternal e autoridade tutelar, sem laço imposto. Relato de irmã Eleonora (Florença), irmão Marcantonio (Veneza), falecido Giuliano; não sabem novo Abraço em cena. Beatrice amiga antiga Ottavia, contato amistoso Henrico; Adelaide civilizada, Caterina reservada; Augusto voluntário, gratidão mútua. Isa informada consumação, demais não confirmados. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # 29/11 — mudanças
 Henrico agora descendente efetivo de Ottavia, vínculo maternal e afetuoso, tratamento Donna Ottavia, sem laço de submissão imposto, preserva autonomia e divergências. Isa companheira, amor e confiança apesar de medo/erro de divulgação; não noivos oficialmente, não doadora/carniçal. Roberto respeita decisão, Cecília e Luísa afetuosas mas preocupadas, casamento Roberto/Cecília tenso pelo segredo. Lexie apoio e código privado, humor entre irmãos. Aldo afeto, apoio e responsabilidade temporária por trabalho; rosário ancestral como presente. Lorenzo amigo/sócio e auxílio Isa, não senhor. Valéria relação familiar/empresarial autônoma, não sabe vampiros. Ottavia interessada Liminalis sem sociedade. Preservar agência NPC e limites de informação.
 

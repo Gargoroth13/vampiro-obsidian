@@ -1,3 +1,15 @@
+# Atualização jogada — 30/11/2026 00h29
+**Fome 1/5; Rubor ativo até fim da noite; sem frenesi.** Quatro taças Fome5→1; Rubor Fome1→2 (falha na rolagem anterior, não converter retroativamente em d10); ritos d10 7 e 6 bem-sucedidos sem aumento; primeira alimentação direta Fome2→1, d20 12 autocontrole, interrompeu voluntariamente. 
+- **Oblívio 1 — Visão do Oblívio:** vê manifestações não corpóreas, âncoras e vestígios através do Manto; ativação livre nesta adaptação, fecha voluntariamente. D20 19/18/19 e encerramento 15. Sensibilidade experimental contato bidirecional com Beatrice NAT20/19, não materialização nem poder independente dominado.
+- **Dominar o Receptáculo, cerimônia nível 1:** identificar e consagrar âncora existente com vitae, d10 7, d20 17. Não dá autoridade sobre alma. Chave de Adelaide no bolso, consagrada.
+- **Convocar Espírito, cerimônia nível 1:** requer receptáculo consagrado, 1 despertar do Sangue, permite manifestação e comunicação temporária, encerra preservando vínculo natural. d10 6, d20 15, encerramento 6 falhou e 19+2=21 corrigiu sem custo novo; aprenderam ambas as cerimônias. Proteções elementares ainda não aprendidas; Ottavia pediu não convocar fora câmara sem supervisão até aula.
+- Rubor da Vida aprendido d20 12. Auspex, Fortitude, Animalismo, Proteanismo ainda não aprendidos; interesse em Animalismo, possível tutor futuro. Reflexos normais, presas retraíveis, mordida dolorosa Hecata, saliva sobrenatural fecha marca. Ressonância introduzida, não adquirida como poder.
+**Regras narrativas da mesa**, inspiradas V5, d20 jogador para testes difíceis, d10 despertar do Sangue (6–10 sucesso, 1–5 aumenta Fome). Não afirmar correspondência literal com livro oficial. Humanidade/atributos/pontos restantes pendentes. Fome zero normalmente exige morte; não assumir que Henrico matará. 
+[[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+
+---
+
 # Necromancia
 
 ## Contexto

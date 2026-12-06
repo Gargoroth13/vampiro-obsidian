@@ -1,3 +1,8 @@
+# 29–30/11 — experiência prática
+[[Beatrice (espírito veneziano)]] (medalhão, 1817), [[Caterina Bellucci]] (âncora desconhecida), [[Ernesto (espírito do palacete)]] (trajeto repetido), [[Adelaide (espírito da chave)]] (chave consagrada). Percepção do Manto e contato sensorial experimental, não confundir com materialização. Manifestações encerradas sem romper âncoras. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # 28/11
 Elisabetta Marchetti, rito capela por Lorenzo, Henrico humano colaborou musicalmente natural 20, não adquiriu poderes. Acordos voluntários com espíritos e pesquisa Liminalis discutidos, hipótese de corpo artificial e experiência sensorial não demonstrada. Ver ficha Elisabetta e sessão. Segunda camada Domenico restringe chamados livres, risco residual.
 

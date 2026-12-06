@@ -1,3 +1,20 @@
+# Matriz prioritária — 30/11/2026 00h29
+| Fato | Quem sabe | Limites |
+|---|---|---|
+| Abraço consumado e bem | Henrico, Ottavia, Isabella (ligação 22h29–37); Vittorio sabe condição de descendente por serviço, Augusto pela apresentação, Beatrice/Caterina/Adelaide por diálogo | Roberto/Aldo/Cecília/Luísa/Lorenzo sem confirmação recebida em cena; Isa prometeu avisar, não consumado; nenhum anúncio |
+| 6ª PS3 e 5ª Ottavia/Augustus | Henrico/Ottavia; Lorenzo sabia geração Ottavia anteriormente; Adelaide presente quando genealogia e 6ª dos irmãos foram ditas | não atribuir PS3 ou genealogia completa a Isa/Vittorio/Augusto/espíritos ausentes |
+| Rubor ativo, alimentação e autocontrole | Henrico/Ottavia; Isa sabe Rubor e taças conforme ligação, não lições posteriores; Augusto viu apenas sua sessão | Vittorio administrou preparativos, não viu toda sessão |
+| Poderes, ritos, chave | Henrico/Ottavia; Beatrice presenciou seu contato, Adelaide sua própria convocação e encerramento, Caterina viu percepção dela | não transferir ritos ou resultados a Isa/Lorenzo/família |
+| Beatrice e Isabella | Beatrice não conhecia Isa previamente (retcon), somente menção em analogia se ouvida; não sabe relacionamento/detalhes automaticamente | sem fofoca onisciente |
+| Eleonora/Marcantonio/Giuliano e Alessandro | Ottavia relatou a Henrico na presença Adelaide | irmãos não sabem do Abraço em cena; outros NPCs não receberam relato |
+| Morte de criada e frenesis de Ottavia | declaração confidencial a Henrico no salão/biblioteca | sem nome, data ou conhecimento por Augusto/Vittorio |
+| Doador Augusto | Ottavia/Vittorio/Augusto/Henrico sabem exercício, Augusto consentiu; Ottavia/Henrico/Augusto testemunharam resultado | não confundir Augustus Giovanni; identidade completa e rede não reveladas |
+| Isa conhece, família e sigilos | mantém matriz anterior, Ottavia/Lorenzo não sabem revelação mãe/irmã; Valéria/Chiara não sabem vampiros | código amarelinha só Lexie/Henrico, anel secreto de Isa |
+[[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+
+---
+
 # Matriz prioritária — 29/11 22h01
 | Fato | Quem sabe | Não transferir automaticamente |
 |---|---|---|

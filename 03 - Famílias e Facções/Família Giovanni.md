@@ -1,3 +1,8 @@
+# Genealogia relatada por Ottavia — 30/11 00h04–05
+Augustus (quando 4ª) → Ottavia (5ª) → Giuliano (Morte Final), Marcantonio (6ª, Veneza), Eleonora (6ª, Abraço 1849, Florença), Henrico (6ª, 29/11/2026). Outros descendentes de Augustus são irmãos de Sangue de Ottavia; filhos futuros de Henrico seriam 7ª. Informação de diálogo privado, Adelaide presente, não anúncio. Alessandro Benedetti foi aprendiz, não descendente dela. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # 29/11
 Henrico 6ª geração Hecata/Giovanni efetivamente Abraçado por Ottavia 5ª, descendente direta de Augustus quando 4ª. Não anúncio público ainda. Roberto revelou existência vampiros a Cecília/Luísa; Aldo agora sabe, Valéria/Chiara não. Não presumir que todos membros família sabem da nova linhagem ou que política reagiu sem descoberta plausível.
 

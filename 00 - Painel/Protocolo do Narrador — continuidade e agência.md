@@ -1,3 +1,8 @@
+# Atualização OOC — primeira noite, 30/11 ficção
+Preferência explícita: mensagens podem ser maiores quando jogador está escutando, observando ou aguardando acontecimento, sem forçar concisão. Evitar empilhar vários assuntos, múltiplas perguntas e respostas autônomas do NPC seguidas de ações que tirem oportunidade de intervenção. Respeitar agência Henrico, não narrar suas escolhas. Estrangeirismos em itálico, cabeçalho local e legenda hora/data/clima. D20 jogador, CD secreta conforme orientação mais recente; d10 despertar Sangue, 6–10 sucesso. Não pedir dado trivial/impossível. Separação de conhecimento reforçada por correção Beatrice/Isabella; sem transferências automáticas. Após salve ler fichas antes primeira interpretação de cada NPC, estado antes de cada cena. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # Atualização OOC 29/11
 Descrições mais ricas de roupas, ambiente, luz, arquitetura e gestos (~60% Tolkien), sem excesso. Henrico agora vampiro; agência exclusiva do jogador, d20 do jogador, dificuldade secreta. Rolagem Abraço 19 não testou sobrevivência. Ficha a completar sem atribuir disciplinas automaticamente.
 

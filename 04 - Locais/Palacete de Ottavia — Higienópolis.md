@@ -1,3 +1,8 @@
+# 30/11 00h29 — novas dependências
+Suíte oeste cama madeira entalhada/linho branco, lareira, duas poltronas, escrivaninha, biblioteca pequena, banho, veludo/blackout e guarda-roupa. Biblioteca escrivaninha nogueira, óculos/tablet, poltrona couro. Escada pedra/corrimão ferro, porta carvalho chave bronze, câmara subterrânea abobadada, mesa mármore negro, armários reliquários, velas e inscrições latinas no chão em torno mosaico romã; proteções em camadas de Ottavia, técnicas não ensinadas ainda. Salão menor madeira e luz baixa, poltronas couro e lareira apagada; ponto atual, primeira alimentação supervisionada. Espíritos Beatrice, Caterina, Ernesto e Adelaide com fichas próprias; não presumir presença permanente de todos. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # 29/11 segunda visita e residência temporária
 Sala jantar marfim/molduras douradas/paisagens venezianas, mesa nogueira, lustre cristal, castiçais prata. Sala música Bösendorfer Imperial 97 teclas, cortinas bordô, painéis acústicos madeira, lareira, estantes e toca-discos moderno; armário vidro guarda original Il Ritorno e adaptação Henrico. Ala oeste residencial verde acinzentado/arandelas bronze, pinturas; suíte Henrico cama madeira escura cabeceira entalhada/linho branco, escrivaninha, pequena biblioteca, duas poltronas/lareira, banheiro privativo, cortinas veludo e painéis bloqueio luz, água/toalhas/campainha. Abraço privado 21h57, despertar 22h01, posição atual. Vittorio providenciou preparação; alimento ainda não servido. Matteo chef mencionado, não encontrado pessoalmente. Sem inventar planta exata.
 

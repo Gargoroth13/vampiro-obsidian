@@ -1,3 +1,8 @@
+# 30/11 00h29 — compromissos vivos
+Ottavia promete proteções elementares na próxima noite e ensinar caça (ainda não realizada), pede não convocar fora câmara sem supervisão; oferece futura ajuda rede doadores. Henrico aceitou futuro abraço a Beatrice, valsa desejo dela sem compromisso confirmado. Isa prometeu comunicar pai/tio/família, não confirmado; telefonema amanhã sobre Chiara. Permanecem prazo Beatrice Valenti 30/11 20h22–23 e envio Aldo pendente, visita Lorenzo condicional. Não tratar promessas como realizadas. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # 29/11 — promessas vigentes e novas
 - Aldo: pedido formal Beatrice Valenti segunda 30/11 manhã em nome Henrico se necessário; prazo 20h22–23, sem reconhecer propriedade/reivindicação; ainda não enviado. Assume Pietro e trabalho. Apoio Isa com família, não agir contra Isa/Cecília/Luísa; pretende conversar Roberto.
 - Henrico: avisar Isa assim que possível, mesmo simples ok; mãe pede mensagem antes e ligação depois (antes não mostrado, não alegar enviado); manter contato família, visitar Aldo, permitir encontro Ottavia quando seguro. 

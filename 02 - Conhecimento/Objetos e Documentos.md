@@ -1,3 +1,8 @@
+# 30/11 00h29 — chave da Adelaide
+Chave de ferro de antiga despensa, âncora de [[Adelaide (espírito da chave)]], consagrada por Henrico e presenteada por Ottavia, guardada no bolso 00h12. Medalhão Beatrice permanece com Ottavia; anel prata/anel negro, caixas e manuscrito vermelho são dela, não presentes. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # 29/11 — novos objetos/transferências
 - Orquídea branca detalhes violeta: presente Cecília, aparador residência Roberto.
 - Relógio bolso prata maciça c.1912 mecanismo suíço restaurado, corrente prata, inscrição “Il tempo passa, ciò che amiamo rimane.” R$4800 pagos, caixa nogueira/veludo marinho/cartão manuscrito, entregue Roberto 12h11 (texto exato na sessão), usa junto ao peito. Não confundir relógio de Henrico dos 18 anos.
