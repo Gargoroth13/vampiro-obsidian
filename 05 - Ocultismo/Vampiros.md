@@ -1,3 +1,14 @@
+# Atualização jogada — 30/11 02h20
+- Auspício 1 Sentidos Aguçados: gratuito; intensifica cinco sentidos, foco seletivo exige prática, sobrecarga possível; +2 leitura corporal situacional em combate, não bônus universal. Aura/Toque do Espírito/Telepatia apenas explicados.
+- Fortitude 1 Resiliência: passiva +2 resistência física nesta adaptação. Não imunidade ou nível adicional.
+- Surto de Sangue: PS3 +3 em teste físico na adaptação, Rouse d10 (6–10 Fome inalterada, 1–5 +1); 01h48 d10 6, não aumento.
+- Regeneração: 02h11 d10 1, Fome1→2, curou dano superficial 1; Rouse falho não falha efeito. 
+- Animalismo fora clã: ingestão direta pequena vitae Ottavia 02h19, d20 16 controle, afinidade mas nenhum poder. Laço estágio 1/3 consensual, não repetir até desaparecer completamente. Duração exata não definida. 
+- Carniçais, diablerie, laço e auras explicados por Ottavia; distinguir relato e adaptação V5/d20 de regra literal oficial. 
+[[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # Atualização jogada — 30/11/2026 00h29
 **Fome 1/5; Rubor ativo até fim da noite; sem frenesi.** Quatro taças Fome5→1; Rubor Fome1→2 (falha na rolagem anterior, não converter retroativamente em d10); ritos d10 7 e 6 bem-sucedidos sem aumento; primeira alimentação direta Fome2→1, d20 12 autocontrole, interrompeu voluntariamente. 
 - **Oblívio 1 — Visão do Oblívio:** vê manifestações não corpóreas, âncoras e vestígios através do Manto; ativação livre nesta adaptação, fecha voluntariamente. D20 19/18/19 e encerramento 15. Sensibilidade experimental contato bidirecional com Beatrice NAT20/19, não materialização nem poder independente dominado.

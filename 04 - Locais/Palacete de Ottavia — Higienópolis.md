@@ -1,3 +1,8 @@
+# 30/11 02h20 — sala de treinamento
+Pavimento inferior, corredor, porta dupla madeira escura, sala ampla sem janelas, assoalho madeira maciça, paredes pedra, suportes espadas/sabres e equipamento moderno, mesa lateral. Treino e luta Ottavia/Henrico; nenhuma avaria confirmada. Atual ponto narrativo. Salão menor relógio, escultura mármore/pedestal, abajures, mesa lateral. Vozes cozinha ouvidas por Auspício, quatro batimentos, outros passos não identificados. Suíte de hóspedes planejada para Lorenzo/visitantes, ainda não preparada. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # 30/11 00h29 — novas dependências
 Suíte oeste cama madeira entalhada/linho branco, lareira, duas poltronas, escrivaninha, biblioteca pequena, banho, veludo/blackout e guarda-roupa. Biblioteca escrivaninha nogueira, óculos/tablet, poltrona couro. Escada pedra/corrimão ferro, porta carvalho chave bronze, câmara subterrânea abobadada, mesa mármore negro, armários reliquários, velas e inscrições latinas no chão em torno mosaico romã; proteções em camadas de Ottavia, técnicas não ensinadas ainda. Salão menor madeira e luz baixa, poltronas couro e lareira apagada; ponto atual, primeira alimentação supervisionada. Espíritos Beatrice, Caterina, Ernesto e Adelaide com fichas próprias; não presumir presença permanente de todos. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

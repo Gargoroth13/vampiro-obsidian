@@ -1,3 +1,8 @@
+# Continuidade prioritária — 30/11 02h20
+Leia [[Sessão — Primeira noite vampírica (29–30-11-2026)]] e ficha pública. Agora sabe o conjunto de informações do resumo Sepulcro transmitido 01h17–36, não a verdade reservada. Interesse autônomo renovado por Augustus e Domenico, pretende sondar contatos italianos discretamente sem expor Henrico; não conhece todos os segredos, não ler mente sem adjudicar. Pretende escrever aos filhos e convidar Lorenzo após repouso, visita/relíquia dependem consentimento, não consumadas. Nenhuma revelação sobre Isa para terceiros. Vínculo 1/3 consensual, palavra explícita de não oferecer vitae enquanto qualquer efeito persistir; não usar como coerção ou romance, respeitar agência. Conhece desejo de casamento e ambições, relação maternal. Repertório fixado c4b87f0 permanece; não expandir por conveniência. Animalismo ensino iniciado, sem aquisição ainda. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 ## Repertório fixado OOC — 30/11 02h16 (ficção)
 Definição de limites para consistência antes de novas aplicações, não conhecimento automático do jogador. Anciã de 5ª geração, formação necromântica e aristocrática; especialidades Oblívio, Auspício e Fortitude. 
 - Oblívio: até nível 5, especialidade de longa data; comprovados Visão do Oblívio, Dominar o Receptáculo, Convocar Espírito, proteções e invocação/contato. Cerimônias adicionais NÃO automaticamente conhecidas; fixar repertório específico a partir de tradição e pesquisa antes de uso, sem improvisação por interesse do jogador.

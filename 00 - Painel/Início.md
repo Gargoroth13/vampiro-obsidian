@@ -1,3 +1,8 @@
+# Último checkpoint: [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+02h20, sala de treinamento, Fome 2, Rubor ativo, sem lesão, Laço inicial Ottavia 1/3 consensual, Animalismo afinidade apenas. Consultar [[Estado Atual]], [[Calendário Vivo dos NPCs — Reservado ao Mestre]], [[Henrico Giovanni]] e fichas antes de interpretar após salve.
+
+---
+
 # Último checkpoint: [[Salve — 30-11-2026 00h29, Primeira noite vampírica]]
 Fome 1, Rubor ativo, salão menor. **Mestre: consultar [[Calendário Vivo dos NPCs — Reservado ao Mestre]] a cada troca de dia.** Todas fichas revisadas; Matteo corrigido; agenda preserva vida independente.
 

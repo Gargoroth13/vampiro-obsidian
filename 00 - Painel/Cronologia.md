@@ -1,3 +1,14 @@
+# 30/11/2026 00h30–02h20
+- 00h30–45 escolha do Abraço, Giuliano 1647, irmãos, viagem Itália, casamento secreto Isa, interesse todas Disciplinas.
+- 00h46–01h07 Auspício 1 Sentidos Aguçados, treino audição/visão/tato; aura/Toque/Telepatia apenas conhecimento.
+- 01h08–40 Augustus, política Giovanni, reunificação, relato integral do resumo Sepulcro a Ottavia; convite Lorenzo, sondagem Itália e cartas irmãos planejados.
+- 01h41–02h04 treino luta, Surto de Sangue d10 6 NAT20+6; combate livre Henrico vence sob limites, não golpeia adversária derrotada.
+- 02h06–12 Fortitude 1 Resiliência, dano superficial 1 curado d10 1 Fome 2; regeneração aprendida.
+- 02h13–20 carniçais e Animalismo, consentimento vitae e condição não repetir até laço sumir, d20 16 interrompe, Laço inicial 1/3; começa orientação da Besta, aguarda jogador.
+[[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # 29/11 22h02 — 30/11 00h29
 ## 22h02–22h46 — despertar, alimentação, Rubor, Isabella
 - Quatro taças de sangue humano fresco Fome5→1; d20 16 primeiro controle Besta, natural20 desviar audição do coração de Vittorio (aptidão, NÃO Auspex adquirido). Reflexo visível, presas retraíveis, exame de corpo sem camisa/colete; barba rala já existente. Perguntou se cabelo/barba cresceriam, sobre aspecto de ancião aos 100, lesão pré-Abraço; brincou com hipótese de quebrar braço, não o fez. Vittorio saiu.

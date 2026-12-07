@@ -1,3 +1,12 @@
+# 30/11 02h20 — compromissos acrescidos
+- Ottavia dá palavra de não oferecer vitae novamente até passar completamente efeito Laço inicial 1/3; Henrico consentiu sob esta condição. Pede comunicar mudanças relevantes, sem obrigação sobrenatural de obediência.
+- Ottavia promete convite Lorenzo na próxima noite após repouso (sem confirmação/aceite), preparar suíte hóspede via Vittorio, possível participação em treino; Domenico na câmara somente se Lorenzo concordar. Sondar contatos Itália discretamente, escrever a Marcantonio/Eleonora nos próximos dias. Viagem Itália, apresentações, esgrima e teste tiro quando preparado futuros sem data.
+- Segredo pedido a Isabella em Florença: Ottavia promete discrição. Henrico considera falar com pais (Roberto em especial) sobre nascimento, sem compromisso agendado.
+- Mantêm-se prazos Aldo/Beatrice Valenti 30/11, Chiara, Isa, Liminalis e proteções, sem presumir realização.
+[[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # 30/11 00h29 — compromissos vivos
 Ottavia promete proteções elementares na próxima noite e ensinar caça (ainda não realizada), pede não convocar fora câmara sem supervisão; oferece futura ajuda rede doadores. Henrico aceitou futuro abraço a Beatrice, valsa desejo dela sem compromisso confirmado. Isa prometeu comunicar pai/tio/família, não confirmado; telefonema amanhã sobre Chiara. Permanecem prazo Beatrice Valenti 30/11 20h22–23 e envio Aldo pendente, visita Lorenzo condicional. Não tratar promessas como realizadas. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

@@ -1,3 +1,18 @@
+# Matriz prioritária — 30/11 02h20
+| Informação | Quem sabe | Limite |
+|---|---|---|
+| Auspício 1, Fortitude 1, Surto, regeneração, treino e dano curado | Henrico/Ottavia | Outros não testemunharam; não atribuir poderes por boato |
+| Laço inicial 1/3, consentimento/condição, afinidade Animalismo | Henrico/Ottavia | Nenhum terceiro sabe; não laço completo, não poder aprendido |
+| Casamento planejado Florença, anel 6ct platina corte esmeralda inscrição e caráter/temores Isa | Henrico/Ottavia; demais conforme matriz antiga | Isa não sabe pedido; Ottavia não recebeu todos detalhes encomenda, nem revelação mãe/irmã |
+| Sepulcro, 32 procedimentos, Dario, Custode, S-07, foto 1989, Helena Voss, Cesare, Domenico, Fondazione e hipóteses | Ottavia recebeu relato integral do resumo 01h17–36, além de conhecimento anterior; Henrico | Não fato comprovado nem todos os documentos; não sabe segredo Mestre, lugar dedo ou outros relatos não transmitidos |
+| Giuliano 1647, Marcantonio/Eleonora, Augustus, hierarquia, Claudius/Ambrogino, Mihail | Relatos Ottavia a Henrico | não validar automaticamente condição atual de terceiros; não transferir |
+| Visita Lorenzo, contatos Itália, cartas irmãos | intenção Ottavia dita a Henrico | ainda não enviada mensagem ou conhecimento de destinatário |
+| Conversas funcionários cozinha, batimentos e passos | Henrico ouviu, contou a Ottavia parte | identidades não confirmadas, ausência batimento não prova sobrenatural |
+| Abraço consumado | matriz anterior | família/Lorenzo ainda sem confirmação demonstrada além Isa |
+[[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
+
+---
+
 # Matriz prioritária — 30/11/2026 00h29
 | Fato | Quem sabe | Limites |
 |---|---|---|
