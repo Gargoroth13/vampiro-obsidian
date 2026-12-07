@@ -1,3 +1,14 @@
+## Disciplinas — conhecimento revelado até 30/11 02h16
+- Oblívio: necromante experiente; ensinou Visão do Oblívio, Dominar o Receptáculo e Convocar Espírito; demonstrou proteções e contato com mortos.
+- Auspício: Sentidos Aguçados; declarou poder ler auras e explicou Toque do Espírito e Telepatia. Não presumir leitura mental em cena sem uso adjudicado.
+- Fortitude: resistência física demonstrada no treino; ensinou Resiliência.
+- Potência: empregou força sobrenatural em golpes controlados de treinamento, por declaração e demonstração.
+- Animalismo: declarou ser capaz de subjugar temporariamente a Besta; relatou aprendizado com Mihail, Gangrel na Transilvânia, século XVII, em troca de serviços necromânticos, motivado pelo autocontrole e não por interesse em animais. Paradeiro/condição atual de Mihail desconhecidos. Outros poderes não confirmados.
+- Ofereceu ensinar Animalismo com sua vitae; Henrico manifestou interesse condicional e perguntou origem, sem ingestão nesta cena. Não presumir ausência de risco de Laço.
+Nota OOC: repertório público parcial, limites reservados; não implica domínio de toda disciplina citada ou novos poderes por conveniência.
+
+---
+
 ## Descrição física — referência visual
 Estabelecida: mulher de porte aristocrático, cabelos presos impecavelmente ou soltos em privado, joias discretas, anel de pedra negra, vestidos elegantes. Idade aparente não fixada nas fichas consultadas.
 

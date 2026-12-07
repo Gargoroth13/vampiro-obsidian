@@ -1,3 +1,14 @@
+## Disciplinas e capacidades — atualização parcial em jogo, 30/11 02h16
+Não substitui checkpoint narrativo completo. Fome 2/5, Rubor ativo, dano superficial 1 curado às 02h11 (d10=1); sem ferimentos atuais.
+- Oblívio 1: Visão do Oblívio, Dominar o Receptáculo e Convocar Espírito (cerimônias 1).
+- Auspício 1: Sentidos Aguçados adquirido às 00h53, sem custo; treinou audição, visão e tato; concentração seletiva, risco de sobrecarga. Bônus de leitura corporal +2 foi situacional em combate, não permanente.
+- Fortitude 1: Resiliência adquirida 02h07, passiva +2 resistência física na adaptação d20. Não adquiriu nível 2.
+- Capacidades inerentes: Surto de Sangue (+3 neste sistema, PS3, Rouse d10), Regeneração Vampírica (Rouse d10). Experiência marcial +3.
+- Animalismo: oferecido por Ottavia, ainda NÃO aprendido, não bebeu vitae para esse fim. Outras disciplinas não adquiridas.
+- Ficha completa/atributos/Humanidade ainda por definir; histórico anterior preservado.
+
+---
+
 ## Descrição física — referência visual
 Jogador controla a aparência: barba italiana aparada/rala já estabelecida, relógio presente de Roberto aos 18; idade, pele, cabelo, olhos e altura não fixados nesta revisão sem autorização específica.
 

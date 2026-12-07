@@ -1,3 +1,16 @@
+## Repertório fixado OOC — 30/11 02h16 (ficção)
+Definição de limites para consistência antes de novas aplicações, não conhecimento automático do jogador. Anciã de 5ª geração, formação necromântica e aristocrática; especialidades Oblívio, Auspício e Fortitude. 
+- Oblívio: até nível 5, especialidade de longa data; comprovados Visão do Oblívio, Dominar o Receptáculo, Convocar Espírito, proteções e invocação/contato. Cerimônias adicionais NÃO automaticamente conhecidas; fixar repertório específico a partir de tradição e pesquisa antes de uso, sem improvisação por interesse do jogador.
+- Auspício: até nível 5; Sentidos Aguçados, leitura de auras, Toque do Espírito, Telepatia (repertório fixado agora). Não equivale a ler pensamentos passivamente ou conhecimento onisciente; respeitar custo e oposição. 
+- Fortitude: até nível 4; Resiliência, resistência física elevada e proteção contra dano; demais escolhas específicas não definidas, não conceder automaticamente.
+- Potência: até nível 3, força sobrenatural demonstrada; formação marcial e sobrevivência através dos séculos; não presumir domínio de todos os poderes.
+- Animalismo: nível 3, foco em subjugar a Besta (Quell the Beast); aprendizado com Mihail, Gangrel na Transilvânia no século XVII por serviços necromânticos, motivação de autocontrole após experiências de frenesi. Fundamentos de percepção/comunicação animal necessários à formação podem ser rudimentares; não presumir possessão, transferência de Besta nem domínio geral. Não transformar conveniência para Henrico em repertório. 
+- Outras Disciplinas: não confirmadas, não disponíveis para uso/ensino por conveniência; qualquer futura definição deve ter motivação biográfica independente e ser registrada antes de uso. Nenhuma atribuição implícita por geração.
+- Oferta de vitae para iniciar Animalismo feita 02h15; explicar risco de vínculo antes de beber; jogador ainda não ingeriu. Não retroagir laço já estabelecido sem adjudicação.
+Nota: níveis acima são decisões OOC novas de teto para manter coerência, não revelações anteriores nem ficha completa V5. Não substituir salve narrativo.
+
+---
+
 ## Descrição física — referência visual
 Igual à ficha pública: mulher de porte aristocrático, cabelos presos ou soltos em privado, joias discretas e anel de pedra negra; traje verde-escuro com ouro na primeira noite; idade aparente não fixada.
 

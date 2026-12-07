@@ -1,3 +1,10 @@
+## Disciplinas — repertório confirmado parcial
+- Oblívio/necromancia: demonstrou invocação de espíritos, contenção em camadas e contato com mortos; explicou Rastro Sepulcral. Níveis exatos e repertório integral ainda não definidos.
+- Outras Disciplinas: não presumir aprendidas por afinidade Hecata, idade ou interesse de Henrico. Capacidades e limites a fixar por trajetória própria antes de novo uso ou oferta de ensino; conhecimento oculto em nota reservada.
+- Não interpretar força física ou recuperação vampírica ordinária como prova de Potência/Fortitude sem evidência.
+
+---
+
 ## Descrição física — referência visual
 Definição visual nova sujeita a referências anteriores: homem de aparência adulta, cabelos escuros penteados, feições austeras e vestuário clássico; idade aparente não fixada.
 
