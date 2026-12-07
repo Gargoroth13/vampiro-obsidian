@@ -52,7 +52,7 @@
 | [[Isabella Moretti]] | Trabalha como advogada, avisa a família conforme prometido quando possível, recebe proposta Chiara e tenta falar com Henrico à noite. |
 | [[Joana Ferrugem Reis]] | À noite encontra contatos dos trabalhadores e verifica a pista das câmeras sem procurar Cláudio diretamente, respeitando acordo. |
 | [[Leandro Vasconcelos]] | À noite trata de assuntos territoriais da Camarilla e acompanha a questão da Máscara por fontes próprias. |
-| [[Lorenzo]] | À noite revisa contenção de Domenico, pesquisa imóveis Liminalis e tenta contato com Isa sobre instrução de frenesi; visita Henrico só se Ottavia autorizar. |
+| [[Lorenzo]] | À noite revisa contenção de Domenico, pesquisa imóveis Liminalis e tenta contato com Isa sobre instrução de frenesi; Ottavia pretende convidá-lo após repouso, convite/aceite pendentes; transporte Domenico depende de consentimento e segurança. |
 | [[Ludovico Bellandi]] | Supostamente desaparecido há décadas; manter revisão do mistério sem ação presente definida. |
 | [[Luísa Giovanni]] | Trabalha em parecer ambiental e pensa em contato com o irmão depois de receber notícias, sem compartilhar código amarelinha automaticamente. |
 | [[Lívia Conti]] | Desaparecida; preservar condição desconhecida, sem inventar deslocamento ou contato. |
@@ -68,7 +68,7 @@
 | [[Maurício (Il Notturno)]] | À noite faz recepção e segurança do Il Notturno. |
 | [[Maurício Ferraz]] | Morte alegada, não verificada; não agendar atos nem declarar falecimento confirmado. |
 | [[Maurício Salvetti]] | Acompanha a reivindicação da fundação e os compromissos do acordo, sem inventar poderes de representação ou conhecimento novo. |
-| [[Ottavia Giovanni]] | Após repouso diurno, trata dos próprios compromissos e do visitante adiado conforme circunstância; ensina proteções elementares a Henrico se disponível. |
+| [[Ottavia Giovanni]] | 00h29–02h20 treinou Henrico, conversou política, recebeu resumo Sepulcro e ofereceu vitae sob condição. Após repouso, compromissos próprios/visitante adiado, convidar Lorenzo se possível, proteções elementares, sondagem contatos italianos na janela adequada; sem resultado ainda. |
 | [[Patrícia (arquivo de Marta)]] | Trabalha no escritório, respeita restrições e mantém eventual contato com Marta. |
 | [[Pietro]] | Responde a Aldo, acompanha proteção de Emilio e apuração de fundação/Beatriz, sem abandonar vida pessoal. |
 | [[Rafael Moreira]] | Abre a oficina com Diego, resolve clientes e tenta ligar a Henrico para saber se está bem e falar do Lancer ou da consulta pendente, sem saber de vampiros. |
@@ -87,7 +87,7 @@
 | [[Verônica Leme]] | Trabalha nas pautas jornalísticas e acompanha eventual perícia da gravação, sem publicação já determinada. |
 | [[Vicente]] | À noite organiza a Reserva da Casa, negocia com clientes habituais; sem retaliação automática. |
 | [[Vittoria Giovanni]] | Morte relatada; natureza e manifestação atuais incertas. Revisar mistério sem agendar atividade autônoma não sustentada. |
-| [[Vittorio (recepção de Ottavia)]] | Organiza repouso e necessidades da casa, agenda o visitante adiado conforme ordens da senhora e coordena equipe/doadores. |
+| [[Vittorio (recepção de Ottavia)]] | Organiza repouso/necessidades, visitante adiado, equipe/doadores. Ottavia pretende pedir suíte de hóspedes, ordem ainda não dada. Funcionária cozinha disse que tem consulta filha 9h e Vittorio autorizou saída cedo (ouvido 00h51); identidade não confirmada. |
 | [[Vittorio Mancini]] | Prioriza recuperação e eventual retorno ao trabalho conforme condição e ordens, sem presumir cura completa. |
 | [[Vittorio Salviati]] | Cuida de seus contatos independentes e acompanha situação do acordo apenas por informação disponível; recado de Aldo ainda não recebido. |
 | [[Álvaro Bellini]] | Administra Archivio e compromissos de conservação, sem saber automaticamente da entrada noturna. |
@@ -101,6 +101,10 @@
 | [[Vincenzo (segurança Giovanni)]] | Paradeiro/condição incertos; não confirmar deslocamento ou atividade sem fonte. |
 | [[Oliveira (equipe de Vieira)]] | Estado desconhecido; não agendar retorno nem declarar morte. |
 | [[Júlia (filha de Cláudio)]] | Rotina infantil e familiar protegida, sem usar como isca narrativa nem presumir localização. |
+
+| [[Mihail (Gangrel)]] | Mencionado por Ottavia às 02h16; última referência séc XVII. Condição/paradeiro desconhecidos, sem atividade atual inventada. |
+| [[Claudius Giovanni]] | Mencionado como figura influente; condição/paradeiro atual não verificados. Revisão somente, sem rotina inventada. |
+| [[Ambrogino Giovanni]] | Mencionado como figura influente; condição/paradeiro atual não verificados. Revisão somente, sem rotina inventada. |
 
 ## 01/12/2026 — terça-feira (horizonte provisório, revisar na virada)
 - Rafael: oficina e vida pessoal; se ligação anterior ficou sem resposta, não ligar repetidamente, decidir se envia mensagem breve ou deixa para outro dia.
@@ -130,3 +134,14 @@ Além das linhas de atividade diária, manter uma agenda de compromissos e acont
 | A definir | Entrega da joia encomendada por Henrico | Em produção; data não confirmada |
 
 Adicionar eventos futuros quando surgirem, mesmo muito distantes; preservar sigilo, dependências e datas estabelecidas. Não inventar datas para preencher a tabela.
+
+
+## Compromissos futuros acrescidos às 02h20 — ainda não realizados
+| Janela | Participantes | Intenção/condição |
+|---|---|---|
+| Próxima noite após repouso 30/11 (fala “amanhã” informal; verificar agenda) | Ottavia, Lorenzo, Vittorio | Enviar convite, preparar suíte se ordenado, encontro só se aceito; Domenico somente com concordância e proteção. |
+| Próximos dias | Ottavia, Marcantonio, Eleonora | Escrever cartas sobre novo descendente; destinatários ainda não informados. |
+| Próximas janelas noturnas Itália | Ottavia, contatos independentes | Sondar Cesare e época antiga sem nome ou descobertas Henrico. |
+| Sem data | Ottavia, Henrico | Esgrima, viagem Itália/apresentações e eventual teste tiro seguro quando preparado; nenhuma ação Henrico agendada. |
+| Até dissolução completa do vínculo | Ottavia, Henrico | Não repetir ingestão direta vitae; prazo exato não definido, monitorar em jogo sem inventar data fixa. |
+[[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]

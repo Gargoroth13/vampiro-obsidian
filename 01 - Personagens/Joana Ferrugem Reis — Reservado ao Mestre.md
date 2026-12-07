@@ -1,3 +1,8 @@
+## Disciplinas — controle OOC
+Poderes específicos não demonstrados/estabelecidos até aqui. Antes de uso, fixar repertório limitado coerente com sua história de resistência, trabalho e redes anarquistas, não com desejo de Henrico de aprender. Não atribuir todas afinidades Brujah automaticamente. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 ## Descrição física — referência visual
 Igual à ficha pública: aparência na casa dos 30, cabelo negro curto, jaqueta escura, olhar atento.
 

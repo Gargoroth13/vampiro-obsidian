@@ -1,3 +1,8 @@
+## Disciplinas — controle OOC
+Poderes específicos ainda não estabelecidos; antes de aparecer, fixar repertório limitado coerente com vida Nosferatu de informação/contatos e riscos, sem onisciência ou novos poderes em função de Henrico. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 ## Descrição física — referência visual
 Definição visual reservada, ainda não vista: aparência adulta, pele acinzentada irregular, orelhas assimétricas, olhos fundos; costuma cobrir-se discretamente.
 

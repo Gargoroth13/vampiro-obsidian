@@ -1,3 +1,8 @@
+## Disciplinas
+Nenhum poder específico demonstrado a Henrico. Afinidades Ventrue não equivalem a repertório aprendido; manter decisões ocultas em nota reservada antes do uso e baseadas no papel político próprio, nunca em conveniência do jogador. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 ## Descrição física — referência visual
 Estabelecida: cerca de 40 aparentes, terno cinza discreto e caro, mãos frias, postura controlada.
 

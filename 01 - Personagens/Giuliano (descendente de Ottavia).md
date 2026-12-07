@@ -1,3 +1,8 @@
+# 30/11 00h33 — circunstâncias reveladas
+Segundo Ottavia, morto definitivamente em Veneza, 1647: envolvido disputa Giovanni/Camarilla, capturado e exposto ao sol; ela chegou tarde e encontrou responsáveis depois. Orgulhoso e impetuoso, não poupava facilmente adversário derrotado. **Disciplinas:** nenhuma específica estabelecida; não inferir pelo Sangue. Sem atividade atual ou espírito presumido. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 ## Descrição física — referência visual
 Retrato histórico proposto, não confirmado em cena: homem de aparência jovem-adulta, cabelos castanho-escuros, nariz aquilino.
 

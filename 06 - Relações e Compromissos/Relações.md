@@ -1,3 +1,8 @@
+# 30/11 02h20 — vínculo senhora/descendente
+Henrico e Ottavia reafirmaram lealdade voluntária, respeito com liberdade de discordar, afeto maternal e responsabilidade recíproca. Confiança cresceu com relato do casamento e investigação, treinamento e luta amistosa. Laço inicial 1/3 voluntário após pequeno gole 02h19 com condição de não repetir até passar; não confundir afeição anterior com efeito sobrenatural, não coagir. Ottavia deseja conhecer Isabella e facilitar visitas Lorenzo; não anunciar novo descendente antes de preparo. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 # 30/11 00h29 — linhagem e novas relações
 Ottavia senhora de Henrico, vínculo afetuoso maternal e autoridade tutelar, sem laço imposto. Relato de irmã Eleonora (Florença), irmão Marcantonio (Veneza), falecido Giuliano; não sabem novo Abraço em cena. Beatrice amiga antiga Ottavia, contato amistoso Henrico; Adelaide civilizada, Caterina reservada; Augusto voluntário, gratidão mútua. Isa informada consumação, demais não confirmados. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

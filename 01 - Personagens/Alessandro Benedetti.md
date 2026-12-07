@@ -1,3 +1,8 @@
+## Disciplinas
+Necromancia/Oblívio: aluno de Ottavia, convocação Adelaide em 1958 segundo a própria; poderes/níveis exatos e repertório atual não confirmados. Não inferir outros poderes ou disponibilidade atual. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 ## Descrição física — referência visual
 Definição visual nova, ainda não vista: homem aparentando 35–40 anos, cabelos castanhos ondulados e sobrancelhas espessas; idade real não definida.
 

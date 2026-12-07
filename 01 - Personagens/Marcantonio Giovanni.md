@@ -1,3 +1,8 @@
+# 30/11 00h34 — atualização
+Ottavia descreveu bom negociador, conhecedor tradições venezianas e talento extraordinário para Dominação. **Disciplina confirmada por relato: Dominação, nível/poderes específicos indefinidos**; demais não presumidas. Divergências são condução interesses familiares; relação dele com Henrico não prevista. Ottavia pretende escrever nos próximos dias, não enviado. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 ## Descrição física — referência visual
 Definição visual nova, ainda não vista: homem de cerca de 45 anos aparentes, cabelos negros com têmporas prateadas, nariz aquilino, vestuário clássico.
 

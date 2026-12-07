@@ -1,3 +1,8 @@
+# 30/11 02h20 — política relatada por Ottavia
+Augustus foi patriarca; sua ausência fragmentou autoridade em círculo de anciões. Ottavia mencionou Claudius e Ambrogino como influentes, sem estabelecer condição/paradeiro atual independentemente. Distingue geração/cargo/poder; Aldo autoridade local, subordinações específicas não reveladas. Ottavia considera reunificação possível sob governo que proteja interesses comuns sem repetir obsessões de Augustus; Henrico concorda e aceitaria outro líder. Não é aliança política formal, candidatura ou plano garantido. Giuliano destruído em Veneza em 1647 (relato Ottavia); Marcantonio negociador e talento Dominação, Eleonora residência colinas Florença; cartas futuras ainda não enviadas. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 # Genealogia relatada por Ottavia — 30/11 00h04–05
 Augustus (quando 4ª) → Ottavia (5ª) → Giuliano (Morte Final), Marcantonio (6ª, Veneza), Eleonora (6ª, Abraço 1849, Florença), Henrico (6ª, 29/11/2026). Outros descendentes de Augustus são irmãos de Sangue de Ottavia; filhos futuros de Henrico seriam 7ª. Informação de diálogo privado, Adelaide presente, não anúncio. Alessandro Benedetti foi aprendiz, não descendente dela. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

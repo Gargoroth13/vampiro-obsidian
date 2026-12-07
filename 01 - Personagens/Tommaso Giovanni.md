@@ -1,3 +1,8 @@
+## Disciplinas
+Necromancia/Oblívio: estudava tradições necromânticas e deixou acervo, mas níveis/poderes específicos não comprovados. Não assumir condição atual, outros poderes ou disponibilidade. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 ## Descrição física — referência visual
 Retrato histórico proposto: homem de aparência madura, cabelos escuros e barba aparada, vestuário clássico; aspecto atual desconhecido.
 

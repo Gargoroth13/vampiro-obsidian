@@ -1,0 +1,2 @@
+# Ambrogino Giovanni
+Mencionado por Ottavia às 01h11 como membro de primeiras gerações e figura influente Giovanni. Declaração em cena, não confirmação independente de condição, cargo, geração exata ou localização contemporânea. **Disciplinas:** não estabelecidas nesta crônica. Não presumir cânone externo nem aparição sem preparação. Descrição física ainda não estabelecida. Agenda [[Calendário Vivo dos NPCs — Reservado ao Mestre]]. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]

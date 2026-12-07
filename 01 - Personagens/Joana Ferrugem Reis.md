@@ -1,3 +1,8 @@
+## Disciplinas
+Nenhum poder específico confirmado a Henrico. Afinidades Brujah não provam aprendizado; consultar repertório reservado antes de eventual uso. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 ## Descrição física — referência visual
 Estabelecida: mulher na casa dos 30 aparentes, cabelos negros curtos, jaqueta escura, olhar atento.
 

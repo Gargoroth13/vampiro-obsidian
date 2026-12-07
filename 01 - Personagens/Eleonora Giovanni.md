@@ -1,3 +1,8 @@
+# 30/11 00h34–35 — atualização
+Ottavia diz que reside nas colinas ao redor de Florença e é sociável, programa muitos compromissos. Pretende escrever-lhe nos próximos dias; não sabe novo irmão até mensagem. **Disciplinas:** ainda não demonstradas ou reveladas, afinidades de clã não equivalem a poderes; fixar repertório reservado antes de eventual uso, por trajetória própria. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+---
+
 ## Descrição física — referência visual
 Definição visual nova, ainda não vista: mulher de cerca de 35 anos aparentes, cabelos castanho-escuros presos, olhos verdes, porte refinado.
 
