@@ -1,3 +1,8 @@
+# Último checkpoint: [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+19h50, salão leste, Fome1, Rubor inativo, Animalismo1. Consultar Estado Atual, calendário reservado e fichas antes de interpretar. 
+
+---
+
 # Último checkpoint: [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
 02h20, sala de treinamento, Fome 2, Rubor ativo, sem lesão, Laço inicial Ottavia 1/3 consensual, Animalismo afinidade apenas. Consultar [[Estado Atual]], [[Calendário Vivo dos NPCs — Reservado ao Mestre]], [[Henrico Giovanni]] e fichas antes de interpretar após salve.
 

@@ -1,3 +1,20 @@
+# Matriz prioritária — 30/11 19h50
+| Informação | Quem sabe | Limites |
+|---|---|---|
+| Animalismo 1 e frenesi induzido, golpe, subjugação, promessa nunca repetir | Henrico/Ottavia | Isa sabe apenas frenesi induzido sem golpe; Vittorio sabe ordem limpar adega, não detalhes; pais não sabem |
+| Abraço confirmado | Isa, Roberto, Aldo, Cecília, Luísa, Henrico/Ottavia e anteriores | Rafael/Helena recebem cobertura saúde, Chiara desconhece vampiros; Lorenzo confirmação não demonstrada |
+| Fortitude, Auspício, Rubor, irmãos e relação maternal | Henrico contou Isa 19h14–33 | não vínculo sangue, poderes precisos ou segredos |
+| Confidência pessoal madrugada | somente Henrico/Ottavia | sigilo absoluto, não inferir demais familiares sabem detalhes |
+| Visitante, conversa e documentos | Ottavia/visitante; Henrico escutou sem ser percebido | Vittorio sabe recepção/saída, não conversa; Henrico não viu nomes nem sabe identidade; Ottavia não sabe escuta; visitante sabe novo filho sem identidade por fala |
+| Pedido Beatrice | Aldo/Henrico, destinatário se recebido | sem resposta/aceite/data conhecidos |
+| Reforma, honorários e grupo | Henrico/Isa/Chiara | Chiara conhece necessidade técnica, não causa vampírica |
+| Jantar Isa proposto 04/12 | Henrico/Ottavia, Vittorio reserva sala | Isa não avisada; aceite/segurança pendentes |
+| Convite Lorenzo | Ottavia/Henrico, Vittorio recebeu envelope | entrega e aceite pendentes |
+| Pais desejam visita | Henrico, pais, Ottavia por relato | não data; resposta ainda não transmitida |
+[[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 # Matriz prioritária — 30/11 02h20
 | Informação | Quem sabe | Limite |
 |---|---|---|

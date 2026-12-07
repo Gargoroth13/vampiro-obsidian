@@ -1,3 +1,8 @@
+# Continuidade 30/11 19h50
+Ensinou Animalismo1, subjugou frenesi induzido, prometeu nunca repetir; afeto maternal, confidência preservada. Recebe visitante veneziano antigo, papéis trancados, não sabe escuta Henrico. Propôs jantar Isa 04/12 e aceitou participar, pais futuro; convite Lorenzo escrito 19h50 para 01/12, entrega pendente. Ensinar proteção, doador, Animalismo, esgrima se possível. Traje vinho/coque. Repertório prévio intacto; nenhum poder novo por conveniência. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 # Atualização jogada — 30/11 02h20
 
 ### 00h30–45 — Escolhas, família e Isabella

@@ -1,3 +1,32 @@
+# Atualização operacional — 30/11/2026 19h50 (RESERVADO)
+Regra OOC reiterada: atualização contínua, não apenas viradas; incluir **eventos desconhecidos do jogador, decisões autônomas, respostas, investigações, encontros e planos futuros** em qualquer horizonte plausível. Separar estado (intenção, confirmado, realizado, adiado, cancelado) e conhecimento. Manter sigilo, sem revelar bastidores no resumo ao jogador. Não executar automaticamente fora do relógio ficcional. 
+## Resultados confirmados até 19h50
+- Ottavia/Henrico treino Animalismo e frenesi 02h27–44, música/repouso, recepção visitante 19h–39, documentos guardados; Vittorio evacuou adega e preparou sangue. Detalhes sessão. Visitante saiu 19h39–41, compromisso silêncio.
+- Isa comunicou Abraço à família; Cecília/Roberto/Luísa sabem, Aldo sabe. Roberto/Aldo almoçaram, jantar quinta; Cecília foto e pesquisa vedação; Isa trabalhou e combinou compromissos; Rafael contactou; Helena voltou lab e contatou Armando (sem detalhes); Chiara proposta e aprovação. 
+- Aldo pedido Beatrice enviado 10h36, prazo cumprido. Resposta ainda não conhecida; verificar janela adiante. Lorenzo ainda não contatou Isa até 19h16. Vittorio recebeu carta às 19h50, entrega pendente.
+- Demais linhas do dia abaixo continuam intenções/rotinas sem confirmação específica; não declarar realizadas por mero avanço de tempo.
+## Agenda futura vigente (substitui entradas conflitantes anteriores)
+| Janela | Evento | Estado |
+|---|---|---|
+| 30/11 restante noite | Vittorio entrega convite Lorenzo; Ottavia proteção, alimentação, Animalismo, esgrima opcional | Ordem dada, entrega/treino pendentes; Henrico age por jogador |
+| 30/11–02/12 | Lorenzo contato Isabella para orientação frenesi | Pendente; Isa permite passar número, não presumir que foi passado |
+| 01/12 manhã | Chiara reunião fornecedor vedação | Confirmado por ela |
+| 01/12 noite | Lorenzo convidado palacete; suíte se aceitar; Domenico só consentimento/proteção | Convite escrito; entrega/aceite pendentes |
+| 02/12 | Isabella audiência | Compromisso dela |
+| 03/12 | Roberto e Aldo jantar privado; Isabella jantar amiga escritório | Confirmados por respectivos relatos, horários não fixados |
+| 04/12 | Chiara levantamento técnico | Reservado por Chiara, contrato pendente |
+| 04/12 noite | Isa jantar com Henrico/Ottavia, sala reservada | Proposta de Ottavia, Isa não avisada, condicionado aceite e treino |
+| Próximos dias | Cartas a Marcantonio/Eleonora, contatos Itália sobre Cesare | Intenção, sem envio |
+| Sem data | Visita pais, viagem casal e irmãos, caça supervisionada, esgrima, teste tiro, versão piano Alone, mostrar jogo | Intenções, não impor a Henrico |
+## Planejamento autônomo reservado (novas decisões do mestre, não fatos)
+- 30/11 21h–23h: Beatrice Valenti pretende revisar pedido com seu interlocutor jurídico e avaliar resposta sem reconhecimento de propriedade; se precisar consultar mandante, adiar resposta até 01/12. Não pressupor aceite nem revelar mandato. 01/12 tarde: janela de encaminhar proposta de reunião a Aldo, sujeita ao resultado; uma contraproposta pode ocorrer. 
+- 01/12 noite local Veneza: visitante pretende conferir por canal independente dois nomes de sua lista antes de voltar a contatar Ottavia. 02/12–03/12: Ottavia pretende comparar papéis com correspondência antiga, sem envolver Henrico sem conversa. Os casos não são automaticamente Sepulcro; definir causalidade sem coincidências. Identidade reservada ainda não fixada; manter designação estável visitante veneziano até estabelecer ficha e nome.
+- 05/12: Chiara pretende revisar medidas e orçamentos após levantamento, se realizado; 07/12 semana: reunião interna de fornecedores, sem depender de presença Henrico. 
+- 06/12: Rafael pretende rever um carro de cliente e organizar fim de semana com amigos, independentemente de Henrico. 08/12: Cecília pretende revisar uma entrega de projeto de arquitetura, não vincular a vampiros. Janelas são planos autônomos, não fatos ou convites.
+- Guillermo: desaparecido do contato familiar, sem agenda ativa nem trama automática; confidência não autoriza investigação.
+
+---
+
 # Calendário Vivo dos NPCs — Reservado ao Mestre
 > Planejamento de bastidores; não é conhecimento de Henrico nem sequência garantida. Data inicial: segunda-feira 30/11/2026, 00h29, horário ficcional de São Paulo. Ações abaixo são planos, não acontecimentos já ocorridos.
 
