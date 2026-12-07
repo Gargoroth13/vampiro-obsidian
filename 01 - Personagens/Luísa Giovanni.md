@@ -1,3 +1,8 @@
+# Atualização 30/11
+Sabe Abraço concluído via Isa, 12h18 mensagem Bela Adormecida, 18h58 piada Superman sem sol, pensou no irmão. Código amarelinha continua somente entre ambos. Não sabe frenesi, vínculo ou confidência. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Descrição física — referência visual
 Estabelecida: adulta mais nova que Henrico, estilo gótico elegante, roupas pretas refinadas/renda. Complemento novo: cabelo escuro, olhar vivo; idade exata não fixada.
 

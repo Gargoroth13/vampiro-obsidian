@@ -1,3 +1,8 @@
+# Atualização 30/11
+14h37 retornou laboratório, perguntou Armando/Beatriz; Henrico disse mesma doença genética Lorenzo (história de cobertura, não verdade), ligará depois. 19h04 informou ter contatado Armando hoje, conteúdo não revelado. Não sabe vampiros. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Descrição física — referência visual
 Estabelecida pelo jogador: 34 anos, mulher negra de pele castanho-clara, cabelos escuros cacheados volumosos, olhos castanhos escuros; blusa branca e jaqueta verde-oliva no encontro.
 

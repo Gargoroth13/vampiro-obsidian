@@ -1,3 +1,8 @@
+# Aprendizado 30/11
+Animalismo1 Sentir a Besta: 02h27 Henrico aprende gratuito, percepção predatória/hostilidade/medo/proximidade frenesi, não mente/controle; Subjugar Besta apenas Ottavia, exige estudo futuro. Frenesi ira induzido 02h43–44 com consciência mas perda de controle corporal, subjugação e testes recuperam, promessa jamais repetir. Repouso diurno compulsório, corpo pesado e pensamento lento, não sono mortal; Henrico resistiu até 05h19 após nascer 05h11, Fortitude só não remove limitação. Sentidos Aguçados gratuito conforme adaptação, seletividade e risco sobrecarga; fala de Henrico a Isa sobre vitae não altera mecânica. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 # Atualização jogada — 30/11 02h20
 - Auspício 1 Sentidos Aguçados: gratuito; intensifica cinco sentidos, foco seletivo exige prática, sobrecarga possível; +2 leitura corporal situacional em combate, não bônus universal. Aura/Toque do Espírito/Telepatia apenas explicados.
 - Fortitude 1 Resiliência: passiva +2 resistência física nesta adaptação. Não imunidade ou nível adicional.

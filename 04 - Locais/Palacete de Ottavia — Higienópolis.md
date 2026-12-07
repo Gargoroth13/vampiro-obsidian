@@ -1,3 +1,8 @@
+# Atualização 30/11
+Antiga adega abaixo ala leste: escada estreita pedra, sala retangular abobadada, teto baixo, nichos antigos, duas lâmpadas amarelas, porta pesada única, sem ligação direta funcionários. Treino frenesi 02h43, jamais repetir. Salão leste térreo: mesa nogueira, abajur, poltronas, escrivaninha/gaveta trancável, pasta visitante guardada ali 19h50. Suíte oeste permanece quarto Henrico, livre acesso casa exceto câmara ritual/quartos particulares; sala jantar reservada 04/12 noite. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 # 30/11 02h20 — sala de treinamento
 Pavimento inferior, corredor, porta dupla madeira escura, sala ampla sem janelas, assoalho madeira maciça, paredes pedra, suportes espadas/sabres e equipamento moderno, mesa lateral. Treino e luta Ottavia/Henrico; nenhuma avaria confirmada. Atual ponto narrativo. Salão menor relógio, escultura mármore/pedestal, abajures, mesa lateral. Vozes cozinha ouvidas por Auspício, quatro batimentos, outros passos não identificados. Suíte de hóspedes planejada para Lorenzo/visitantes, ainda não preparada. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

@@ -1,3 +1,8 @@
+# Atualização 30/11
+15h48 PDF proposta ambos, 19h08 reunião fornecedor 01/12 manhã e levantamento 04/12 possível. 19h26 Isa cria grupo Nossa casa, ambos aprovam conceito/honorários R$160 mil (obra e compras separadas), ressalvas vedação manual/claraboia. 19h28 Chiara prepara contrato e reserva levantamento sexta, sem assinatura/pagamento. Estilo areia/cinza/oliva/mogno/ébano, iluminação indireta, piano/biblioteca, suíte, escritórios, espaços filhos. Prazo preliminar estudo3 semanas, executivo5–7, execução4–6 meses. Não sabe vampiros, causa solar é cobertura. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Descrição física — referência visual
 Idade estabelecida: cerca de 30 anos. Complemento novo: cabelo castanho-claro na altura dos ombros, olhos castanhos, estilo contemporâneo.
 

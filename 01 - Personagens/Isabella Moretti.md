@@ -1,5 +1,10 @@
+# Atualização 30/11 19h33
+**Descrição física canônica:** loira, olhos cor café com leite, boca de traços suaves, elegante; prevalece sobre descrição genérica anterior. Trabalhou escritório, colega notou distração almoço; informou pais/Aldo Abraço pela manhã, saudades, veste camisa antiga Henrico. 19h14–33 chamada: sabe frenesi induzido, não golpe, Fortitude, Auspício, Rubor, relação maternal e irmãos; não sabe laço/segredos pessoais. Lorenzo ainda não contatou, permite passar número. Audiência quarta 02/12, jantar amiga escritório quinta 03/12. Viagem hipotética Itália aceita visitas sociais irmãos, quer Florença casal/avó/padaria e Veneza, sem trabalho. Rotina adapta ambos, não exige Rubor, cobertores. Aprova proposta Chiara R$160 mil e conceito, criou grupo Nossa casa 19h26, quer segurança manual, claraboia, acústica, duas poltronas. Pede mensagem ao deitar e visita. Não sabe proposta jantar sexta de Ottavia, nem noivado secreto. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Descrição física — referência visual
-Definição visual nova sujeita a referência anterior do jogador: jovem adulta, cabelo castanho longo, olhos castanhos, feições suaves e estilo elegante; idade exata não fixada.
+Loira, olhos cor café com leite, boca de traços suaves, elegante (descrição estabelecida pelo jogador).
 
 Agenda: [[Calendário Vivo dos NPCs — Reservado ao Mestre]].
 

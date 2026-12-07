@@ -1,3 +1,8 @@
+# Atualização 30/11
+09h12 pediu ligação, 19h02–05 conversou com filho. Trabalhou, falou Roberto sobre segredo, ainda magoada, não resolução automática. Imprimiu foto família junto orquídeas, pesquisou proteção janelas, quer conhecer Ottavia/receber filho, casa continua dele. Jantar filé molho pimenta e batatas assadas (não risoto), cogita bolo para visita. Pede ligação amanhã. Sabe Abraço, cuidado Ottavia; não frenesi/laço/confidência. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Descrição física — referência visual
 Idade estabelecida: cerca de 56 anos. Complemento novo: pele clara, cabelo castanho com mechas grisalhas, olhar expressivo.
 

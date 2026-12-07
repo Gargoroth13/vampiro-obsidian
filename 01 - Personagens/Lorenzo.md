@@ -1,3 +1,8 @@
+# Atualização 30/11 19h50
+Não contatou Isabella até 19h16 conforme ela; Henrico solicitou orientação frenesi anteriormente, Isa permite passar número, não presumir envio. Ottavia escreveu convite para 01/12 noite, Vittorio recebeu envelope para entrega, recebimento/aceite ainda não estabelecidos. Suíte se aceitar; Domenico só com consentimento e segurança. Não ganhou informações do treino, visitante ou confidência. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Disciplinas — repertório confirmado parcial
 - Oblívio/necromancia: demonstrou invocação de espíritos, contenção em camadas e contato com mortos; explicou Rastro Sepulcral. Níveis exatos e repertório integral ainda não definidos.
 - Outras Disciplinas: não presumir aprendidas por afinidade Hecata, idade ou interesse de Henrico. Capacidades e limites a fixar por trajetória própria antes de novo uso ou oferta de ensino; conhecimento oculto em nota reservada.

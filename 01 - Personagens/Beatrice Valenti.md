@@ -1,3 +1,8 @@
+# Atualização 30/11
+Aldo confirmou envio pedido reunião às 10h36, prazo cumprido. Recebimento direto e resposta ainda não demonstrados em cena; consultar calendário reservado. Sem reunião marcada ou reconhecimento de propriedade. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Descrição física — referência visual
 Definição visual nova, ainda não vista: mulher na casa dos 45–50, cabelos castanho-escuros lisos, óculos discretos; voz com leve sotaque italiano estabelecida.
 

@@ -1,3 +1,8 @@
+# Atualização 30/11
+10h49 chamada perdida, 10h52 mensagem saúde/Lancer. Henrico disse problemas saúde, piada adesivo macaco de boné dedo, detalhes depois; 19h00 Rafael brinca e oferece ajuda. Não sabe vampiros. Evo X/Giulia aposta e pendências anteriores preservadas. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Descrição física — referência visual
 Definição visual nova sujeita a referências anteriores: adulto próximo da faixa etária de Henrico, cabelo castanho curto, barba por fazer, mãos de mecânico; idade exata não fixada.
 

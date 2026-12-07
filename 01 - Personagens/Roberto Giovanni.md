@@ -1,3 +1,8 @@
+# Atualização 30/11
+Isa confirmou Abraço de manhã, almoço Aldo, jantar privado quinta 03/12. 19h05–10 chamada: sabe relato espírito, piano, luta (nenhuma fratura real), sentidos, alimentação consentida direta sem frenesi de fome; não frenesi de ira/laço/segredos. Quer agradecer Ottavia e visita familiar, Henrico promete perguntar/transmitir. Cozinha filé molho pimenta e batatas assadas. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Descrição física — referência visual
 Definição visual nova sujeita a referência anterior: homem de aparência madura, cabelos castanhos grisalhos, olhos castanhos, porte elegante; idade exata não fixada.
 

@@ -1,3 +1,13 @@
+# Atualização 30/11 19h50
+- Ottavia promete jamais repetir indução de frenesi; confidência pessoal absolutamente privada, sem investigação. Vínculo 1/3 sem repetição até dissipação.
+- Aldo pedido Beatrice enviado 10h36, prazo cumprido, resposta pendente.
+- Roberto/Aldo jantar 03/12. Henrico promete pedir visita pais e transmitir; Ottavia aceita futuramente sob condições, ainda não informou pais.
+- Isabella permite contato Lorenzo; audiência 02/12, jantar amiga 03/12. Pede msg ao deitar, não compromisso explícito aceito. Jantar 04/12 proposto Ottavia, aceite Isa e segurança pendentes. 
+- Chiara conceito/honorários aprovados, contrato pendente, fornecedor 01/12, levantamento reservado 04/12, sem assinatura/pagamento.
+- Vittorio entrega convite Lorenzo hoje, 01/12 visita condicional. Cartas irmãos e viagem social Itália sem data. Caça supervisionada, esgrima e resistência diurna futuras, música Alone versão piano e videogame futuros. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 # 30/11 02h20 — compromissos acrescidos
 - Ottavia dá palavra de não oferecer vitae novamente até passar completamente efeito Laço inicial 1/3; Henrico consentiu sob esta condição. Pede comunicar mudanças relevantes, sem obrigação sobrenatural de obediência.
 - Ottavia promete convite Lorenzo na próxima noite após repouso (sem confirmação/aceite), preparar suíte hóspede via Vittorio, possível participação em treino; Domenico na câmara somente se Lorenzo concordar. Sondar contatos Itália discretamente, escrever a Marcantonio/Eleonora nos próximos dias. Viagem Itália, apresentações, esgrima e teste tiro quando preparado futuros sem data.

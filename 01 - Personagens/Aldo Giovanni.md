@@ -1,3 +1,8 @@
+# Atualização 30/11
+10h36 confirmou por mensagem a Henrico envio do pedido de reunião Beatrice Valenti conforme acordo pessoal, prazo cumprido; resposta/data não confirmadas. Sabe Abraço por Isa. Almoçou Roberto, aconselhou espaço e marcou jantar privado quinta 03/12. Não sabe confidência pessoal, frenesi, laço ou conversa visitante. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
+
+---
+
 ## Descrição física — referência visual
 Definição visual nova (idade aparente, não cronológica): homem na casa dos 55–60, cabelos escuros grisalhos nas têmporas, rosto firme, vestuário sóbrio e elegante.
 
