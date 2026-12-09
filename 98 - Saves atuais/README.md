@@ -1,3 +1,5 @@
+> **NOVO CHAT / NARRADOR:** ler primeiro [[Guia de Retomada — Manual do Narrador]] para ordem de leitura, mapa de arquivos, regras OOC, calendário vivo e procedimento de salve. Depois consultar o checkpoint vigente abaixo.
+
 # CHECKPOINT VIGENTE
 # PRIORIDADE — 30/11/2026 19h50 (ficção)
 Henrico Giovanni, Hecata/Giovanni 6ª geração, PS3, **Fome 1/5, Rubor inativo, Auspício não ativo, sem ferimentos, sem frenesi atual, Laço Ottavia 1/3** desde 02h19. Não repetir vitae direta até completa dissipação; nenhum prazo exato. Disciplinas: Oblívio 1 Visão do Oblívio, cerimônias 1 Dominar o Receptáculo e Convocar Espírito; Auspício 1 Sentidos Aguçados gratuito +2 situacional; Fortitude 1 Resiliência passiva +2; **Animalismo 1 Sentir a Besta aprendido às 02h27**, gratuito, percepção de natureza predatória/estado da Besta, não leitura mental ou controle. Surto +3 PS3 e regeneração Rouse d10, 6–10 sucesso, 1–5 Fome+1. Marcial/piano +3. Ficha completa e Humanidade pendentes. Chave consagrada Adelaide no bolso, cartão de Ottavia no bolso do paletó (último local confirmado). 

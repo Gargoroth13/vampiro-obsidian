@@ -1,3 +1,5 @@
+> **NOVO CHAT / NARRADOR:** ler primeiro [[Guia de Retomada — Manual do Narrador]] para ordem de leitura, mapa de arquivos, regras OOC, calendário vivo e procedimento de salve. Depois consultar o checkpoint vigente abaixo.
+
 # Último checkpoint: [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
 19h50, salão leste, Fome1, Rubor inativo, Animalismo1. Consultar Estado Atual, calendário reservado e fichas antes de interpretar. 
 
