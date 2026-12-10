@@ -1,3 +1,8 @@
+# Bastidores 30/11 21h45 — reservado ao mestre
+20h12 encaminhou envelope por mensageiro de confiança; 20h55 entrega pessoal Lorenzo confirmada por retorno. Ottavia/Henrico ainda não informados em cena; nenhuma resposta ou aceite recebido. Doador previsto não usado até agora, verificar disponibilidade. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
+
+---
+
 # Atualização 30/11
 02h30 por ordem limpa antiga adega, funcionários distantes, dispensa resto noite; não viu frenesi. 18h44–51 oferece sangue, entrega quatro taças/jarra 18h49; doador previsto ~19h15, não usado ainda. Autoriza casa salvo câmara ritual/quartos privados conforme ordem; preserva sigilo visitante. 19h39 acompanha visitante até carro. 19h50 recebe envelope Lorenzo para entrega hoje, suíte se aceitar, sala jantar sexta 04/12 reservada por ordem. Não presume saber conteúdo conversa ou identidade convidada do jantar. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
 

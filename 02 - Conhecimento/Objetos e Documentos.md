@@ -1,3 +1,8 @@
+# Atualização 30/11 21h45
+Chave Adelaide: consagrada + Sigillum Vinculi ativo 20h20, teste limitado Ottavia e convocação/despedida confirmam; devolvida 20h30. Grimório Henrico volume I recebido 20h30, preenchido 20h32–21h38, devolvido após leitura autorizada 21h44; [[Grimório de Henrico Giovanni — Volume I]]. Primeiro grimório sobrevivente de Ottavia 1438, italiano/latim/veneziano, notas Augustus, empréstimo oferecido durante tutela, NÃO entregue ainda. Cartão Ottavia anterior no paletó, não transferido. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
+
+---
+
 # 30/11 00h29 — chave da Adelaide
 Chave de ferro de antiga despensa, âncora de [[Adelaide (espírito da chave)]], consagrada por Henrico e presenteada por Ottavia, guardada no bolso 00h12. Medalhão Beatrice permanece com Ottavia; anel prata/anel negro, caixas e manuscrito vermelho são dela, não presentes. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

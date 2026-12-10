@@ -1,3 +1,8 @@
+# Atualização 30/11 20h30
+Convocada 20h23, agradece selo contra uso indevido, confirma manifestação livre, não sente diferença; sabe Henrico cuida e sente falta comida, promete não convocar trivialmente. Conta Marcantonio desjejum três semanas; Ottavia já vampira quando se conheceram, corrige confusão pães. Sente falta pão, rotina cozinha, humor seco. Despedida 20h30, retorno ao Manto sem dificuldade, selo íntegro. Chave em posse Henrico. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
+
+---
+
 ## Descrição física — referência visual
 Estabelecida: aparência de 60 anos, cabelos grisalhos em coque, vestido escuro austero e crucifixo.
 

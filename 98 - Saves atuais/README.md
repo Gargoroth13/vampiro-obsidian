@@ -1,3 +1,13 @@
+# CHECKPOINT VIGENTE
+# PRIORIDADE — 30/11/2026 21h45 (ficção)
+**Henrico Giovanni: Hecata/Giovanni 6ª, PS3, Fome 2/5, Rubor inativo, Auspício inativo, Visão do Oblívio último estado ativo (não encerrou explicitamente), sem ferimento relevante ou frenesi atual, Laço Ottavia 1/3 desde 02h19**, não repetir vitae direta até completa dissipação. Oblívio 1 Visão do Oblívio; quatro cerimônias nível 1: Dominar o Receptáculo, Convocar Espírito, **Proteção contra Espíritos e Sigillum Vinculi (Selo do Vínculo)**. Auspício 1 Sentidos Aguçados, Fortitude 1 Resiliência, Animalismo 1 Sentir a Besta; Surto +3 PS3, regeneração Rouse, marcial/piano +3. Manipulação experimental de falhas de proteções sob orientação, não poder separado ou garantia de sucesso. Ficha completa/Humanidade pendentes.
+**Retomada:** segunda 30/11 21h45, câmara ritualística palacete Higienópolis, 23°C parcialmente nublado. Ottavia camisa vinho, calça escura, coque baixo, apagou velas, abriu porta, aguarda Henrico; última fala “Traga seu grimório, querido. Podemos guardá-lo na biblioteca por enquanto.” Henrico ainda não a seguiu; grimório devolvido às 21h44; chave Adelaide devolvida 20h30, localização exata após isso não declarada (em sua posse). Adelaide despedida, selo ativo e testado. Não antecipar nova ação.
+**Novos compromissos:** projeto conjunto Vestigium Intrusi, pesquisa de Ottavia próxima semana (07–13/12), ainda ideia, sem poder adquirido; revisão semanal das notas oferecida, acesso de Ottavia autorizado às notas apresentadas, não permissão irrestrita a terceiros; armário particular oferecido, não encomendado. Ottavia oferece empréstimo de seu primeiro grimório sobrevivente de 1438 durante tutela; ainda não retirado da biblioteca. 
+**Pendências anteriores:** convite Lorenzo 01/12, resposta e ciência de Henrico ainda não estabelecidas em cena; ver calendário reservado para bastidores. Jantar Isa 04/12 proposto e sala reservada, Isa não avisada, segurança/aceite pendentes. Aldo enviou pedido Beatrice 10h36, prazo cumprido, sem resposta conhecida por Henrico. Alimentação direta, Animalismo, esgrima opcional e música ainda pendentes hoje. Reforma Chiara aprovada R$160 mil honorários, contrato pendente, fornecedor 01/12, levantamento 04/12. Demais compromissos e segredos mantidos.
+[[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]] · [[Sessão — Segunda noite vampírica (30-11-2026)]] · [[Grimório de Henrico Giovanni — Volume I]]
+
+---
+
 > **NOVO CHAT / NARRADOR:** ler primeiro [[Guia de Retomada — Manual do Narrador]] para ordem de leitura, mapa de arquivos, regras OOC, calendário vivo e procedimento de salve. Depois consultar o checkpoint vigente abaixo.
 
 # CHECKPOINT VIGENTE

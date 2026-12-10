@@ -1,3 +1,21 @@
+# Revisão operacional — 30/11/2026 21h45 (RESERVADO)
+- 19h53–20h31 Ottavia/Henrico proteção, selo, convocação Adelaide (encerrada); 20h32–21h38 anotações; 21h40–45 revisão e proposta empréstimo. Alimentação/Animalismo/esgrima seguem pendentes. Adelaide volta ao Manto. 
+- **Resolução autônoma, não revelada a Henrico:** Vittorio encaminhou envelope por mensageiro de confiança às 20h12; 20h55 entregue a Lorenzo no necrotério, recebido pessoalmente. Lorenzo leu convite, pretende verificar agenda e condições de contenção antes de responder; resposta ainda não enviada às 21h45. Não pressupor aceite, não levar Domenico sem consentimento. Vittorio sabe entrega por retorno do mensageiro, Ottavia ainda não recebeu atualização em cena. Lorenzo sabe que é convidado, não detalhes das lições. 
+- **Resolução reservada:** 21h20 Beatrice Valenti recebeu confirmação interna do pedido de Aldo e iniciou revisão com interlocutor jurídico; aguarda esclarecimento de autorização/condições antes de redigir resposta. Janela 01/12 tarde mantida como intenção; nada enviado a Aldo ainda, nenhum aceite/data. Não inventar conhecimento de Henrico.
+- Outras rotinas ainda sem confirmação específica: avaliar nas janelas respectivas, não declarar completadas indiscriminadamente. Doador previsto ~19h15 não foi utilizado; não inferir presença atual; Vittorio deve confirmar disponibilidade antes de exercício.
+## Novas agendas futuras
+| Janela | Evento | Estado |
+|---|---|---|
+| Hoje, após 21h45 | Ottavia pretende buscar primeiro grimório sobrevivente 1438 e emprestar durante tutela | oferta feita, entrega pendente |
+| 30/11 restante noite | Alimentação doador, Animalismo, esgrima opcional | planejados, dependem de disponibilidade e escolha |
+| Semanal, primeira janela fim da semana 05–06/12 | Ottavia/Henrico revisão de anotações, tinta distinta | proposta de hábito; horário e adesão não fixados |
+| 07–13/12 | Ottavia consultar manuscritos de vinculação para Vestigium Intrusi | intenção dela, pesquisa conjunta aceita; nenhuma descoberta ainda |
+| Sem data | Armário exclusivo grimórios | oferecido, não autorizado/encomendado |
+| Sem data | Reproduzir contato tátil Beatrice em estudo futuro | interesse expresso, não convocação programada |
+Preservar demais eventos da agenda anterior, inclusive os autônomos distantes. Nenhum relógio avançado pelo salve.
+
+---
+
 # Atualização operacional — 30/11/2026 19h50 (RESERVADO)
 Regra OOC reiterada: atualização contínua, não apenas viradas; incluir **eventos desconhecidos do jogador, decisões autônomas, respostas, investigações, encontros e planos futuros** em qualquer horizonte plausível. Separar estado (intenção, confirmado, realizado, adiado, cancelado) e conhecimento. Manter sigilo, sem revelar bastidores no resumo ao jogador. Não executar automaticamente fora do relógio ficcional. 
 ## Resultados confirmados até 19h50

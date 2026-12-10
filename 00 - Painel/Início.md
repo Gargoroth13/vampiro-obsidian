@@ -1,3 +1,8 @@
+# Último checkpoint: [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
+21h45 câmara ritualística, Fome2, quatro cerimônias, grimório próprio. Consultar [[Guia de Retomada — Manual do Narrador]], Estado Atual, calendário e fichas.
+
+---
+
 > **NOVO CHAT / NARRADOR:** ler primeiro [[Guia de Retomada — Manual do Narrador]] para ordem de leitura, mapa de arquivos, regras OOC, calendário vivo e procedimento de salve. Depois consultar o checkpoint vigente abaixo.
 
 # Último checkpoint: [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]

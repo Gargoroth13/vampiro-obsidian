@@ -1,3 +1,12 @@
+# Matriz prioritária — 30/11 21h45
+- Henrico/Ottavia: duas cerimônias novas, exercícios, falha, selo, Vestigium Intrusi, grimório e sua leitura autorizada. Adelaide sabe apenas proteção de sua chave, liberdade preservada, conversa da convocação e adapt. tranquila/falta comida; não sabe detalhes de técnicas, vínculo sangue ou novas pesquisas salvo o que ouviu. Não transferir para Lorenzo, Isa, família.
+- Henrico sabe relatos de Ottavia sobre Tremere, Lupinos, fadas/múmias/entidades/dragões com seus graus de certeza; não conhecimento universal nem encontro pessoal dele.
+- Marcantonio desjejuns: relato Adelaide confirmado verbalmente Ottavia, só presentes.
+- Primeiro grimório sobrevivente 1438 e notas Augustus, empréstimo oferecido, conteúdo ainda não lido. Grimório Henrico: Ottavia leu por autorização; não acesso automático de terceiros, nem supor texto literal das reflexões.
+- Convite/Beatrice: conferir calendário reservado para bastidores; Henrico ainda não recebeu informação nova. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
+
+---
+
 # Matriz prioritária — 30/11 19h50
 | Informação | Quem sabe | Limites |
 |---|---|---|

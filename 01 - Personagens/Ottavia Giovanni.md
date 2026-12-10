@@ -1,3 +1,8 @@
+# Continuidade 30/11 21h45
+Ensinou Proteção contra Espíritos e Sigillum Vinculi nível1, análise/manipulação de falhas, tradições Veneza, confirma selo chave Adelaide, convocação e despedida. Não domina Feitiçaria de Sangue; relatos Garou, fadas, múmias, dragões com limites (sessão). Aceita Vestigium Intrusi, pretende manuscritos próxima semana, sem rito conhecido. Presenteou grimório florentino, leu com permissão, propôs revisão semanal, armário particular oferecido. Ofereceu empréstimo primeiro sobrevivente 1438, notas Augustus, ainda não entregue. Última fala e estado em checkpoint. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
+
+---
+
 # Continuidade 30/11 19h50
 Ensinou Animalismo1, subjugou frenesi induzido, prometeu nunca repetir; afeto maternal, confidência preservada. Recebe visitante veneziano antigo, papéis trancados, não sabe escuta Henrico. Propôs jantar Isa 04/12 e aceitou participar, pais futuro; convite Lorenzo escrito 19h50 para 01/12, entrega pendente. Ensinar proteção, doador, Animalismo, esgrima se possível. Traje vinho/coque. Repertório prévio intacto; nenhum poder novo por conveniência. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
 

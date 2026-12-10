@@ -1,3 +1,8 @@
+# Atualização 30/11 21h45
+Henrico promete cuidado nas convocações Adelaide, não evitar boa conversa. Projeto Vestigium Intrusi aceito em conjunto, Ottavia pretende consultar manuscritos próxima semana; revisão semanal grimório proposta, horário não definido; leitura atual autorizada. Empréstimo grimório 1438 oferecido, Henrico promete não julgar escrita, cuidado pedido; ainda não entregue. Armário oferecido sem aceitação. Demais compromissos anteriores mantidos. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
+
+---
+
 # Atualização 30/11 19h50
 - Ottavia promete jamais repetir indução de frenesi; confidência pessoal absolutamente privada, sem investigação. Vínculo 1/3 sem repetição até dissipação.
 - Aldo pedido Beatrice enviado 10h36, prazo cumprido, resposta pendente.

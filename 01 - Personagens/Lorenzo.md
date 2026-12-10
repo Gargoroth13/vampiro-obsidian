@@ -1,3 +1,8 @@
+# Bastidores 30/11 21h45 — reservado ao mestre
+20h55 recebeu pessoalmente convite Ottavia para 01/12 noite via mensageiro. Pretende verificar agenda/contenção antes de responder, ainda não enviou aceite. Henrico não sabe recebimento. Não transferir conteúdo de lições ou assumir transporte Domenico. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
+
+---
+
 # Atualização 30/11 19h50
 Não contatou Isabella até 19h16 conforme ela; Henrico solicitou orientação frenesi anteriormente, Isa permite passar número, não presumir envio. Ottavia escreveu convite para 01/12 noite, Vittorio recebeu envelope para entrega, recebimento/aceite ainda não estabelecidos. Suíte se aceitar; Domenico só com consentimento e segurança. Não ganhou informações do treino, visitante ou confidência. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
 

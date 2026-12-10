@@ -1,3 +1,12 @@
+# Atualização 30/11 21h45 — proteções aprendidas (adaptação da mesa)
+- **Proteção contra Espíritos, cerimônia Oblívio nível 1:** círculo de material funerário preparado, vitae e vontade; um Rouse, teste d20 contextual. Protege objeto/pequeno limiar contra passagem/influência espiritual, resistível por espíritos fortes, não barra corpo mortal/vampírico; não prisão nem rompe vínculo natural. Espaços maiores precisam estudo/preparação. 20h05 15+2=17, Rouse6. Duração exata não definida, círculos de exercício desfeitos por Ottavia 20h32–21h02.
+- **Sigillum Vinculi, cerimônia Oblívio nível 1:** proteção da consagração existente, não vínculo original do espírito, referência seda negra, vitae do consagrador, Rouse + d20 contextual. Dificulta alterações/uso indevido por outro necromante, não imunidade, não roubo ou destruição física; preserva manifestação/encerramento. Preparação 14 parcial, 16 corrigido; 20h20 Rouse8 e 20 sucesso. Chave Adelaide selada, confirmada por teste limitado Ottavia, convocação e despedida. Duração exata indefinida, selo segue ativo. Não confundir com círculo já desfeito.
+- Análise e manipulação localizada de abertura existente: Visão do Oblívio identifica camadas e lacunas; interferência com vitae Rouse10, d20 18, abre temporariamente sob orientação, deixa vestígios detectáveis. Não nova cerimônia/poder adquirido, não atravessa qualquer proteção arbitrariamente, oposição varia. Toque do Espírito de Ottavia pode examinar vestígios, Henrico não aprendeu.
+- Vestigium Intrusi: projeto conjunto de rito marcador de intruso, apenas conceitual, pesquisa futura, nenhum efeito/repertório novo. 
+- Convocar Adelaide 20h23 NAT20+2, Rouse1 Fome1→2; encerra 20h30 NAT20+2 sem custo, selo íntegro. Quatro cerimônias nível1 no total, Oblívio continua 1. Regras da crônica, não alegar equivalência literal oficial V5. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
+
+---
+
 # Necromancia Vivida — Ritos e Consequências — Reservado ao Mestre
 > **MESTRE.** Planejamento de 30/11/2026: elevar a necromancia Giovanni da teoria/livro para **experiência sensorial, social e moral de mesa**, sem dar poderes gratuitos ao personagem humano. [[Nova Fase — O Sangue e a Rua]] · [[Necromancia]] · [[Espíritos]].
 
