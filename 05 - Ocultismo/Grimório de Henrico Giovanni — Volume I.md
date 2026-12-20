@@ -1,3 +1,8 @@
+# 21h49
+Grimório de Ottavia 1438 emprestado, separado do volume I de Henrico; não presumir transcrição ou anotações novas. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
+
+---
+
 # Grimório de Henrico Giovanni — Volume I
 **Objeto em jogo, não transcrição literal:** iniciado 30/11/2026 20h32–21h38, palacete Ottavia. Presente de Ottavia às 20h30: couro castanho florentino, bordas ornamentadas, folhas marfim espessas, fecho bronze, marcador seda bordô, sem título/brasão físico. Henrico escreveu por decisão própria, não atribuir pensamentos inéditos ou frases exatas.
 ## Índice registrado

@@ -1,3 +1,9 @@
+# Checkpoint vigente [[Salve — 30-11-2026 21h49, Grimório de 1438]]
+21h49 biblioteca particular, empréstimo grimório 1438. Consultar guia de retomada e Estado Atual.
+
+
+---
+
 # Último checkpoint: [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
 21h45 câmara ritualística, Fome2, quatro cerimônias, grimório próprio. Consultar [[Guia de Retomada — Manual do Narrador]], Estado Atual, calendário e fichas.
 

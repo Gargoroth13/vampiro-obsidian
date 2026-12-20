@@ -1,3 +1,8 @@
+# 30/11 21h49 — revisão
+Empréstimo grimório 1438 entregue em biblioteca; Ottavia/Henrico em leitura, demais janelas e pendências mantidas. Sem novo evento autônomo resolvido neste intervalo. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
+
+---
+
 # Revisão operacional — 30/11/2026 21h45 (RESERVADO)
 - 19h53–20h31 Ottavia/Henrico proteção, selo, convocação Adelaide (encerrada); 20h32–21h38 anotações; 21h40–45 revisão e proposta empréstimo. Alimentação/Animalismo/esgrima seguem pendentes. Adelaide volta ao Manto. 
 - **Resolução autônoma, não revelada a Henrico:** Vittorio encaminhou envelope por mensageiro de confiança às 20h12; 20h55 entregue a Lorenzo no necrotério, recebido pessoalmente. Lorenzo leu convite, pretende verificar agenda e condições de contenção antes de responder; resposta ainda não enviada às 21h45. Não pressupor aceite, não levar Domenico sem consentimento. Vittorio sabe entrega por retorno do mensageiro, Ottavia ainda não recebeu atualização em cena. Lorenzo sabe que é convidado, não detalhes das lições. 
