@@ -174,215 +174,57 @@ A organização não deve funcionar como um inimigo único e homogêneo. Seus in
 
 ---
 
-# PARTE III — PLANEJAMENTO TEMPORAL DA CAMPANHA
+# PARTE III — SANGUE, RUA E O PREÇO DO ERRO
 
-## 11. Futuro próximo — Consequências da San Michele
+**Revisão de mesa sobre o salve de 30/11/2026, 21h49.** A audiência, o Abraço de 29/11 e o início da tutela já ocorreram. Tratar previsões anteriores desses marcos como históricas, inclusive nos adendos. Aplicar os §§29–34. Cada evento abaixo é uma possibilidade jogável. A numeração organiza assuntos, sem fixar a ordem.
 
-Este arco deve começar imediatamente após o ponto atual da crônica.
+## Relógios de rua
 
+O [[Calendário Vivo dos NPCs — Reservado ao Mestre]] concentra estados, janelas e limites de virada. Conferir a [[Agenda de Antagonismos — Reservado ao Mestre]] para meios e motivações.
 
-SUGESTÕES --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+- **Exposição da San Michele** — quem consegue ligar imagens, carga e testemunhas a uma violação da Máscara?
+- **Cerco a Enzo** — quem alcança a testemunha antes do próximo contato e o que ela pode negociar?
+- **Risco ao círculo civil** — quem conhece uma rotina vulnerável e tem meios para interferir?
+- **Disputa Giovanni/Hecata** — qual ramo controla custódia, território e proteção?
+- **Leilão do Sepulcro** — quem pode oferecer acesso real ao material ligado ao Lote 18 e à sala 19?
 
-# a fazer: Isabella irá ser morta por algum antagonista central. Isso serve para mostrar que mesmo com os poderes e influencia que tem, Henrico não pode salvar todos e criar situações de impotencia para ele, aumentando o conflito na historia e as consequencias, assim como tornar a história mais sombria
+**Antes de abrir uma cena**, escolher a pressão que alcançou os presentes, identificar quem cobra o quê, o recurso em jogo e uma saída que pode se fechar. Se a prova já existe, jogar a disputa pelo seu uso. Um adversário preparado pode agir primeiro e vencer. Mostrar o efeito e preservar caminhos de resposta. Aplicar a Fome atual, condições de caça, território, consentimento, testemunhas e contenção conforme as regras de mesa. Intercalar essas cobranças com vida familiar e momentos de descanso.
 
-Falta de fricção de clã e fome: os eventos citam pouco o custo cotidiano de viver entre predadores (caça, contenção de testemunhas, território, rivalidade interna entre ramos Hecata/Giovanni e pressão da Camarilla/Anarquistas).
-Excesso de "investigação limpa": vários eventos da Parte III ainda pressupõem que a próxima resposta vem de um documento ou pista. Em VtM, o horror aperta quando a pista já existe, mas cobrar o resultado custa sangue, Boons, Máscara ou lealdade.
+**Verdades reservadas.** Manter a Parte II como referência para Dario, Augusto, Vittoria e o Círculo. Conferir §§18–28, fichas e matriz antes de cada revelação. Distinguir o que uma facção afirma, o que pode demonstrar e o que pretende obter. Nenhum gancho concede informação ou cria retrospectivamente um cúmplice.
 
-A única regra de ouro para a morte não parecer gratuita ou "roteiro forçado" é fazer ela nascer de um risco real da própria crônica: o rastro da San Michele, uma retaliação calculada, uma violação da Máscara cobrada em sangue, ou um recado de um antagonista que percebeu onde Henrico sangra mais rápido. Assim, o jogador sente o soco no estômago e pensa "fomos nós que abrimos essa porta", não "o Mestre matou ela porque quis".
+## 11. Curto prazo — Sangue, rua e o preço do erro
 
-11. Curto prazo — Sangue, Rua e o Preço do Erro (próximas 24–72h)
-Evento 1 — Enzo é encontrado, mas não por você primeiro: a tentativa de contato de Aldo vaza. Enzo não é só uma testemunha assustada — ele é um alvo marcado para silenciar a San Michele. Quando Henrico o alcança, Enzo já pode estar sob custódia de terceiros, quebrado ou prestes a ser descartado. A cena exige escolha suja: pagar um preço alto demais para salvá-lo, extrair o que precisa à força antes que ele morra, ou deixá-lo cair para não expor a família.
-Evento 2 — O nome de Augusto acende os predadores de São Paulo: a movimentação de Aldo não traz respostas fáceis; traz inimigos velhos e curiosos perigosos. O rumor de que alguém está revirando o passado de Augusto chega aos ouvidos da Camarilla (Leandro Vasconcelos) e de redes independentes. Em poucos dias, Henrico deixa de ser "um humano bem conectado" e vira uma peça marcada no tabuleiro da cidade.
-Evento 3 — O rastro sujo de Dario: a pista sobre Dario não vem num papel — vem num corpo, num desaparecimento recente ou em um sobrevivente mutilado pelas consequências do projeto. Fica claro que quem encostou naquele procedimento deixou gente sofrendo do lado de cá, e que o tempo está correndo antes que mais vítimas apareçam.
-Evento 4 — Fissura aberta e guerra fria familiar: Roberto tenta proteger Henrico da pior forma (escondendo coisas e cortando acessos). Aldo negocia favores com predadores piores do que admite. Lorenzo avança em pesquisas de risco sem pedir licença. Do lado de fora, Dante Giovanni e Álvaro Bellini param de "avisar" e começam a sabotar: bloqueio de carga, pressão sobre funcionários, vazamento de nomes.
-Evento 5 — O Baque: A Morte de Isabella (Ruptura de Tom): um antagonista central (um enviado frio da Camarilla para punir a exposição, um rival interno como Dante/ramo Hecata, ou uma execução ligada ao acobertamento da San Michele) atinge Isabella de forma cirúrgica para quebrar o controle de Henrico e mandar um recado. Não há tempo para heroísmo limpo nem resgate de última hora: ela morre como resultado direto da colisão entre o mundo humano de Henrico e os predadores que ele resolveu investigar.
-Impacto imediato: o luto vira o motor emocional da crônica. Henrico perde sua principal âncora humana justamente quando a oferta de Ottavia Giovanni (e a sedução de poder do Sangue/necromancia para vingança ou controle) se torna mais próxima. A pergunta deixa de ser "quero ser vampiro?" e passa a ser "o que eu aceito me tornar para nunca mais ser impotente assim?".
-Evento 5B — O primeiro choque de seitas na rua: Leandro Vasconcelos (Camarilla) cobra reparação brutal pela Máscara — quer cabeças, silêncio e submissão territorial. Em paralelo, Joana "Ferrugem" Reis (Anarquistas) pressiona pelos trabalhadores e desaparecidos, deixando claro que se os Giovanni e a Camarilla varrerem a sujeira para debaixo do tapete, ela vai devolver na mesma moeda. Ariane Prado (Nosferatu) entra como corretora de sombras: vende provas de quem mandou matar ou encobrir, mas cobra favores futuros que amarram Henrico.
+Revisar nas próximas 24–72 horas e nas janelas específicas do calendário. Sem prazo automático para uma tragédia.
 
-12. Médio prazo — O Sangue Cobra Juros, Necromancia e Clãs em Guerra
-Evento 6 — A assinatura L. Giov... e o cadáver político: os registros da San Michele mostram quem lucrou com as transferências e quem usou o nome da família para enterrar erros. O jogo aqui não é mais descobrir um nome — é decidir se você expõe um traidor (destruindo a cobertura da família), usa a prova como chantagem ou executa a vingança no escuro.
-Evento 7 — O Círculo da Soleira como mercado de almas: o Círculo não aparece como vilão de capa; aparece como credores elegantes. Eles sabem da morte de Isabella, sabem do envolvimento de Henrico e oferecem exatamente o que um homem devastado mais quer: informação, punição contra os culpados ou acesso à negação da morte — sempre em troca de uma coleira.
-Evento 8 — Tommaso, Lorenzo e a necromancia sem verniz: Lorenzo para de teorizar e mostra o preço real do clã da morte: rituais sujos, violação de cadáveres, espíritos ressentidos que cobram carne, memória ou sangue. O passado de Tommaso revela que Lorenzo também já atravessou linhas que não têm volta — e que ele não vai recuar agora.
-Evento 9 — A mentira confortável sobre Vittoria: a investigação mostra que o Custode não guarda uma "alma presa esperando resgate". Guarda um eco fragmentado, faminto e deformado. E para Henrico, depois de perder Isabella, isso é um soco duplo: ele encara o espelho do que Augusto virou — alguém disposto a queimar o mundo inteiro tentando colar os cacos de alguém que talvez nem exista mais.
-Evento 10 — A audiência com Ottavia e a sombra de Augusto: Ottavia Giovanni entra com força total. Não como mentora boazinha, mas como uma predadora de 5ª geração que cheira sangue e luto. Ela vê em Henrico um ativo perigoso e ferido — exatamente o tipo de cria moldável (ou perigosa) que ela precisa para a guerra silenciosa contra Augusto e os rivais do clã.
-O dilema do Abraço: se a oferta vier aqui, ela vem com preço de sangue, juramento e inimigos imediatos (outros Hecata e anciões da Camarilla não gostam de ver uma cria de 6ª geração nascendo no quintal deles).
+| Gancho | Gatilho verificável | Pressão e ação possível | Custo provável |
+|---|---|---|---|
+| 1. Cerco a Enzo | Uma pista da sondagem de Aldo chega a quem quer apagar a trilha | Depois do Café Aroeira, terceiros podem chegar primeiro, comprar o silêncio de Enzo ou removê-lo. Ele pode fugir ou exigir proteção para falar sobre Dario e a porta secundária | Abrigo exposto, favor caro, risco à testemunha ou perda de acesso |
+| 2. O nome de Augusto | Um intermediário identifica a origem de uma pergunta de Aldo | Redes independentes ou Leandro tentam descobrir quem procura Augusto. Um corretor oferece discrição em troca de um nome | Entregar uma fonte, contrair dívida ou deixar o rival investigar |
+| 3. O rastro de Dario | Um desaparecimento, corpo ou sobrevivente apresenta ligação demonstrável com o procedimento | Uma testemunha precisa de retirada enquanto a equipe de contenção se aproxima. Conferir o que ela viu e se existe outra vítima em risco | Socorro pode custar a perseguição ou expor a rota. Preservar o paradeiro de Dario |
+| 4. Guerra fria familiar | Divergência sobre um acesso, carga ou proteção | Roberto pode cortar acessos, Aldo negociar um favor e Lorenzo pesquisar em segredo. Dante pode explorar a brecha com Álvaro se ambos ganharem com isso | Carga retida, funcionários pressionados, nomes vazados ou confiança perdida |
+| 5. Ruptura do círculo civil | Um agente rastreia Isabella e obtém acesso ou uma falha concreta de segurança cruza sua rotina | Uma retaliação para calar testemunhas ou atingir os Giovanni pode alcançar Isabella. Resolver a iniciativa dela, proteção disponível e oportunidade do agressor | Afastamento, chantagem, lesão ou morte conforme o alcance real da ameaça |
+| 5B. Choque de seitas | Há uma testemunha que a Camarilla quer silenciar e a rua quer proteger | Leandro cobra reparação territorial, Joana mobiliza trabalhadores e Ariane pode vender a prova da ordem de encobrimento | Ceder território, enfrentar risco físico ou dever um favor a uma Nosferatu |
 
-13. Longo prazo — A Guerra das Sombras e a Última Porta
-Evento 11 — Leilão de monstros (Hecata × Camarilla × Anarquistas): com a crise da San Michele exposta, o Sepulcro vira uma arma geopolítica. Cada facção quer usar, roubar ou enterrar a estrutura. Henrico não escolhe o "lado certo" — escolhe qual tirania ele consegue suportar ou manipular.
-Evento 12 — O espelho da podridão (Dario e Vittoria): a crônica prova na prática que segurar alguém depois da morte é tortura. Dario vive como cicatriz ambulante do projeto; a manifestação de Vittoria expõe a crueldade de Augusto em toda a sua dimensão.
-Evento 13 — A Besta e o que sobrou de Henrico: seja humano quebrado ou cria de 6ª geração recém-abraçada, Henrico enfrenta a conta final da perda de Isabella: a solidão predadora, o risco constante de perder a própria Humanidade, a reação ambígua de Lorenzo (que vê o aprendiz com sangue mais antigo que o dele) e o fato de que a família Giovanni não ama — ela possui.
-Evento 14 — A ignição da Última Porta: a abertura final não é um "ritual planejado no laboratório"; é um cerco. Facções se chocando no escuro, traições internas estourando ao mesmo tempo, e Henrico no meio da encruzilhada — com a dor da morte de Isabella pesando na balança quando decidir se fecha a porta para sempre, toma controle da máquina ou tenta o impossível.
+**Ruptura e luto.** Para uma ação letal, estabelecer motivo, autoria, informação, meios e oportunidade. Considerar encobrimento da San Michele, disputa de ramo ou cobrança pela Máscara somente quando houver nexo. Resolver defesas e intervenções possíveis. Uma falha pode ter consequência irreversível, sem resgate providencial. Se a ameaça for contida, respeitar a vitória. Isabella conhece o Abraço, tem trabalho, família, critérios e capacidade de agir. Se morrer, acompanhar o impacto sobre a vida que mantinha, a investigação e as relações dos sobreviventes. Sonhos, lembranças e ofertas de contato necromântico podem ecoar o erro de Augusto. Distinguir memória, fraude, eco e espírito. Só o jogador define a reação de Henrico, inclusive culpa, luto, vingança ou recusa.
 
-Troque "deverá/terá de" por "pressão/gatilho": em várias linhas da Parte III, o documento soa como roteiro que o Mestre precisa empurrar. Escrever Gatilho, Pressão de facção e Custo provável reforça o §30 sem perder direção.   
-Crie "Relógios de Rua" no topo da Parte III: 3 marcadores curtos (ex.: Exposição da Máscara, Pressão sobre o círculo civil de Henrico, Disputa interna Giovanni/Hecata) ajudam a avançar o mundo fora de cena sem depender de dossiês.   
-Separe "gancho de sessão" de "verdade reservada": mantenha no texto da Parte III o que o Mestre precisa cobrar naquela noite (quem exige o quê, qual recurso queima, qual ponte fecha).
+## 12. Médio prazo — O Sangue cobra juros
 
-3 ajustes rápidos para manter esse clima sombrio nas mesas
-Faça os antagonistas vencerem às vezes: não deixe Henrico antecipar tudo. Se um NPC poderoso (Leandro, Dante, Ottavia, um agente do Círculo) quer algo, ele age antes da cena começar e obriga Henrico a correr atrás do prejuízo.
+| Gancho | Gatilho | Pressão de facção ou de personagem | Custo provável |
+|---|---|---|---|
+| 6. A assinatura “L. Giov...” | Duas transferências expõem uso compartilhado ou manipulado dos registros | Um beneficiário tenta comprar o silêncio de quem pode demonstrar o lucro. Separar signatário, operador e beneficiário antes de acusar Lorenzo ou outro familiar | Expor a fraude compromete a cobertura. Guardar a prova como alavanca dá tempo ao responsável |
+| 7. Mercado de almas | Um intermediário identifica o que Henrico sabe ou uma perda que possa explorar | Alas rivais do Círculo oferecem proteção, informação, punição ou acesso a um morto. Identificar quem vende e o que de fato pode entregar | Serviço futuro, exclusividade ou acesso a um vínculo íntimo |
+| 8. Tommaso e Lorenzo | Um vestígio liga a pesquisa antiga a uma prática ainda usada | Lorenzo pode insistir num rito que perturbe um cadáver ou enfrentar um espírito que exija memória, sangue ou reparação. Confrontar os limites que já atravessou com evidências, sem decretar a morte de Tommaso | Quebra de confiança, violação funerária ou dívida com o morto |
+| 9. A promessa de Vittoria | Uma lembrança autêntica se mistura a uma resposta deformada do Custode | Uma presença fragmentária pode pedir algo incompatível com outra manifestação. Augusto pode reconhecer apenas o que confirma sua esperança | Alimentar o mecanismo pode prolongar sofrimento. Interromper pode custar contato genuíno |
+| 10. Ottavia e a sombra de Augusto | Um rival confirma a linhagem ou Augusto estabelece contato por um meio comprovado | Ottavia defende sua cria e seus interesses de 5ª geração. Anciões podem exigir vigilância, juramento ou serviço. Augusto, alterado pelos acontecimentos ligados a Cappadocius e ao Sepulcro, pode negociar com verdades parciais | Proteção pode criar obrigação política. Recusar pode fechar acesso. Preservar o afeto e os termos de tutela já jogados |
 
-Dê um rosto e um preço a cada clã: Ventrue cobram em dívidas e controle de território; Nosferatu cobram em segredos e alavancagem; Brujah/Anarquistas cobram em ação direta e risco físico; Hecata cobram em sangue, luto e obediência familiar.
+## 13. Longo prazo — A guerra das sombras e a Última Porta
 
-Transforme a morte de Isabella em fantasma temático: mesmo após o evento, ela continua assombrando a crônica — nos sonhos, na culpa, na tentação de usar necromancia para tentar falar com ela (um gancho fortíssimo para aproximar Henrico do erro de Augusto).
-
-FIM DAS SUGESTÕES E AVALIAÇÃO --------------------------------------------------------------------------------------------------------------------------------------
-
-
-### Evento 1 — A tentativa de contato com Enzo
-
-A ligação de Aldo deve produzir uma consequência concreta.
-
-Enzo não deve aceitar automaticamente comparecer. Seu medo e sua situação devem influenciar sua resposta.
-
-A tentativa de contato deve permitir que o Mestre desenvolva:
-- O que Enzo sabe sobre Dario.
-- Sua participação na abertura da porta secundária.
-- O que ele teme que aconteça se colaborar.
-- Sua relação com os responsáveis pela San Michele.
-
-Enzo poderá aceitar conversar sob condições, recusar o encontro ou propor outra forma de contato.
-
-### Evento 2 — A investigação de Aldo
-
-Aldo começa a mobilizar contatos para localizar Augusto.
-
-Essa investigação não deve ser instantânea. Seus intermediários podem trazer informações incompletas, cobrar favores ou exigir que Aldo explique por que está procurando alguém tão antigo e perigoso.
-
-O resultado inicial deve indicar que o nome de Augusto ainda possui peso em determinados círculos, mas que sua localização não é conhecida de maneira aberta.
-
-### Evento 3 — O primeiro vestígio de Dario
-
-A investigação de Dario deverá produzir uma pista independente da San Michele.
-
-Essa pista poderá surgir por meio de registros, testemunhas ou contatos ligados aos procedimentos.
-
-O objetivo é mostrar que Dario não desapareceu simplesmente sem deixar rastros.
-
-A pista não deverá revelar imediatamente onde ele está.
-
-### Evento 4 — A primeira divergência familiar
-
-Roberto, Aldo e Lorenzo devem começar a demonstrar diferenças reais sobre a maneira de conduzir a investigação.
-
-Roberto pode priorizar a segurança de Henrico e da família.
-
-Aldo pode considerar que a investigação exige movimentação política e contatos perigosos.
-
-Lorenzo pode priorizar o conhecimento e a compreensão do Sepulcro.
-
-Essas diferenças não devem ser resolvidas automaticamente por Henrico.
-
-### Evento 5 — Isabella e as consequências do segredo
-
-A relação com Isabella deve continuar avançando.
-
-O encontro recente não pode ser tratado como uma pausa isolada da campanha.
-
-As escolhas de Henrico sobre o quanto revelar, o futuro da família e a possibilidade de deixar o Brasil terão consequências para Isabella.
-
-Ela não deve ser informada de tudo automaticamente, nem permanecer indefinidamente sem perceber que há questões importantes sendo escondidas.
-
----
-
-## 12. Futuro intermediário — A rede por trás do Sepulcro
-
-Depois que as primeiras investigações avançarem, a campanha deve ampliar sua escala.
-
-### Evento 6 — O nome incompleto nos registros
-
-A referência “L. Giov...” deverá ganhar significado.
-
-A investigação deverá demonstrar que os registros administrativos da San Michele foram manipulados ou utilizados por mais de uma pessoa ao longo do tempo.
-
-Não assumir que Lorenzo é o responsável indicado. A identidade deve ser estabelecida por evidências.
-
-### Evento 7 — O Círculo da Soleira
-
-Henrico deverá descobrir gradualmente a existência de uma rede de interesses Hecata ligada ao projeto.
-
-O primeiro contato não precisa ser uma reunião formal.
-
-Pode ocorrer por meio de um intermediário, de uma exigência, de uma ameaça velada ou de uma tentativa de negociação.
-
-O Círculo deve perceber que Henrico possui informações que outras pessoas desejam.
-
-### Evento 8 — O passado de Lorenzo
-
-O desaparecimento de Tommaso deverá se tornar parte ativa da campanha.
-
-A investigação poderá revelar que o desaparecimento não foi necessariamente um evento isolado e que existem conexões entre antigas pesquisas necromânticas e o trabalho de Augusto.
-
-Lorenzo deverá ter objetivos próprios nessa investigação.
-
-Ele poderá discordar de Henrico sobre o risco de continuar, e pode decidir agir sem esperar autorização.
-
-### Evento 9 — A verdade parcial sobre Vittoria
-
-A campanha deverá revelar que a manifestação do Custode continha elementos reais de Vittoria, mas não uma consciência integral.
-
-Henrico deverá ter acesso a indícios que permitam questionar se recuperar essa presença significa realmente recuperar a pessoa que Augusto amava.
-
-A revelação deve ser gradual e emocionalmente significativa.
-
-### Evento 10 — A condição de Augusto
-
-A investigação deverá revelar que Augusto não está simplesmente desaparecido.
-
-Há evidências de que continua ativo, mas sua condição foi alterada pelos acontecimentos ligados a Cappadocius e ao Sepulcro.
-
-O primeiro encontro ou contato com Augusto deve ser um acontecimento importante, não uma conversa casual.
-
-Ele não precisa atacar Henrico. Pode oferecer conhecimento, negociar, tentar convencê-lo ou revelar informações verdadeiras com omissões calculadas.
-
----
-
-## 13. Futuro distante — A disputa pela passagem
-
-A campanha deve crescer além da investigação original.
-
-### Evento 11 — A disputa pelo controle
-
-A existência do Sepulcro e de seus resultados deverá provocar disputas entre interesses Hecata.
-
-A estrutura não será importante apenas por Vittoria. O conhecimento obtido pode alterar o equilíbrio de poder entre pessoas e grupos interessados na necromancia.
-
-A disputa deverá envolver:
-- Controle dos registros e das instalações.
-- Acesso ao conhecimento de Augusto.
-- A possibilidade de preservar ou recuperar consciências.
-- O risco de permitir que a passagem seja utilizada.
-- A posição que Henrico poderá ocupar nesse conflito.
-
-### Evento 12 — O custo de uma consciência preservada
-
-A campanha deverá mostrar que preservar alguém não garante sua integridade.
-
-Uma consciência pode retornar incompleta, alterada ou incapaz de reconhecer sua própria existência.
-
-Esse princípio deve ser apresentado por meio de personagens e acontecimentos concretos, não apenas por explicações.
-
-A questão de Vittoria deverá ser o exemplo central.
-
-### Evento 13 — O futuro de Henrico
-
-Ao longo da campanha, Henrico poderá conquistar conhecimento, influência e responsabilidades.
-
-Não decidir antecipadamente se ele será Abraçado, se permanecerá humano, se aceitará uma posição na família ou se romperá com suas estruturas.
-
-O que deve ser planejado é que essas possibilidades terão consequências reais.
-
-A família e os Hecata poderão apresentar oportunidades e exigências que não são compatíveis entre si.
-
-Henrico deverá ter de decidir que tipo de legado deseja construir.
-
-### Evento 14 — A última abertura
-
-Em algum momento da campanha, o Sepulcro deverá voltar a ser relevante como uma ameaça concreta.
-
-A abertura inicial da San Michele não terá sido o fim do problema.
-
-A estrutura, ou algo derivado dela, poderá alcançar uma condição em que uma decisão definitiva será necessária.
-
-Esse acontecimento deve funcionar como a transição para o arco final.
+| Gancho | Gatilho | Pressão | Custo provável |
+|---|---|---|---|
+| 11. Leilão de monstros | Alguém demonstra controle sobre parte do Sepulcro | Ramos Hecata disputam seu uso, a Camarilla exige contenção e Anarquistas podem tentar retirar pessoas do alcance da estrutura | Aliar-se protege um interesse e entrega poder a outro grupo |
+| 12. Dario e Vittoria | Um contato permite comparar consciência funcional e manifestação fragmentária | Dar voz às vontades e sofrimentos distintos dos envolvidos. Confrontar Augusto com o que a preservação custa a quem é preservado | Manter contato pode impor sofrimento. Rompê-lo pode eliminar uma via de comunicação |
+| 13. Besta, família e Humanidade | A Fome ou um dever do clã entra em choque com uma relação humana | Lorenzo pode reagir à antiguidade do sangue de seu aprendiz. Um ramo pode reivindicar obediência em nome da proteção. Uma perda anterior pode tornar uma oferta necromântica mais concreta | Independência, vínculos e Humanidade em risco conforme ações e regras, sem alteração automática |
+| 14. Ignição da Última Porta | A estrutura ou um derivado alcança condição de abertura e rivais conseguem chegar até ela | Um cerco pode juntar disputas externas e rupturas internas. Determinar quem controla acesso, tempo e retirada. Se a preparação impedir o cerco, manter seus efeitos | Fechar, controlar ou tentar o retorno envolve perdas distintas. Admitir alternativas conquistadas em jogo e consultar a Parte IV |
 
 ---
 

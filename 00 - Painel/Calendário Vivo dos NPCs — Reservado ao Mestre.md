@@ -1,5 +1,39 @@
 # 30/11 21h49 — revisão
-Empréstimo grimório 1438 entregue em biblioteca; Ottavia/Henrico em leitura, demais janelas e pendências mantidas. Sem novo evento autônomo resolvido neste intervalo. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
+Empréstimo grimório 1438 entregue em biblioteca; livro aberto à disposição de Henrico, sem leitura adicional presumida, demais janelas e pendências mantidas. Sem novo evento autônomo resolvido neste intervalo. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
+
+## Relógios de rua e pressões de bastidores
+
+Base de planejamento em 30/11 às 21h49. Nenhum resultado novo. Ver [[Direção da Campanha — Reservado ao Mestre]] e [[Agenda de Antagonismos — Reservado ao Mestre]].
+
+| Relógio | Estado | O que o faz avançar | Risco no limite | O que pode conter |
+|---|---|---|---|---|
+| Exposição da San Michele | Aberto | Imagens recuperáveis ligadas a uma carga, testemunha ou rota | Cobrança da Camarilla, polícia ou imprensa no perímetro | Desvincular a rota, proteger testemunhas, negociar território |
+| Cerco a Enzo | Planejado | Rastro verificável da sondagem de Aldo ou de novo contato chega a terceiros | Custódia hostil, silêncio forçado ou troca | Contravigilância, abrigo ou iniciativa do próprio Enzo |
+| Risco ao círculo civil | Condicional | Um adversário identifica vínculo e oportunidade, ou a caça expõe uma rotina civil | Chantagem, ruptura, ferimento ou morte | Alterar rotina, recusar encontro, conter exposição ou impedir o acesso |
+| Leilão do Sepulcro | Aberto | Um intermediário liga Augusto aos lotes 18/19 e encontra comprador | Disputa por testemunhas e acervo entre Círculo, Ottavia e rivais | Isolar o canal ou dividir os compradores |
+| Disputa Giovanni/Hecata | Latente | Conflito por recursos, custódia ou precedência chega a quem controla acessos | Bloqueio, vazamento de nomes ou dívida entre ramos | Aliança interna, acordo de competência ou perda de apoio do rival |
+
+**Virada diária.** Conferir cada janela. Mover, recuar ou encerrar um relógio conforme meios, informação, oportunidade e resistência. Registrar hora, agente, ação, fonte, resultado, quem soube e próxima janela. Entre esses relógios, atribuir na virada no máximo **um avanço útil ao grupo e um custo colateral**. Ambos podem ser zero. Não adiar prazos concretos, anular vitórias, duplicar efeitos de cena ou suspender as rotinas individuais.
+
+### Janelas futuras e iniciativas independentes
+
+Cada linha indica uma intenção sujeita a execução. Incorporar à agenda individual ao abrir o dia correspondente. O início da janela não comprova contato, vazamento ou sucesso.
+
+| Janela | Agente e iniciativa | Condição e estado |
+|---|---|---|
+| 30/11 após 21h49 | Vittorio verifica disponibilidade para exercício de alimentação | Pendente. Confirmar doador e condições antes de qualquer prática |
+| 30/11–01/12 | Lorenzo avalia o convite recebido e a contenção de Domenico. Considera ensaio menor em sigilo | Pendente. Verificar rito conhecido e segurança. Consentimento de Domenico para deslocamento continua indispensável |
+| 30/11–01/12 | Terceiros tentam localizar Enzo antes de novo contato. Aldo avalia o preço do sigilo | Planejado se houver fonte de vazamento. Preservar o encontro de 25/11 |
+| 01–02/12 | Redes de rua verificam desaparecimento ou sobrevivente ligado aos procedimentos de Dario | Condicional. Conferir a ligação e manter paradeiro de Dario reservado |
+| 01–03/12 | Roberto e Aldo tentam combinar uma frente defensiva. Aldo considera gastar um favor antigo para sondar a posição de Ottavia | Planejado. Identificar credor e acesso antes da cobrança. Preservar o jantar de 03/12 |
+| 01–03/12 | Dante testa acessos e prazos. Álvaro avalia a custódia diante de eventual proposta. Lorenzo protege a própria pesquisa | Planejado. Coordenação exige contato e interesse comum, sabotagem ainda sem confirmação |
+| 02–04/12 | Leandro cruza relatórios privados com o incidente e seleciona testemunhas para compra ou silenciamento | Em aberto, conforme acesso aos relatórios e custo para a Máscara |
+| 02–04/12 | Joana tenta cobrir dois funcionários das rotas e espalhar rumores contra o abafamento | Em aberto, conforme confiança dos trabalhadores e sem procurar Cláudio diretamente |
+| 02–04/12 | Ariane testa um contato menor com um fragmento de câmera ou metadado e procura o financiador da limpeza | Em aberto, exige fonte real. Prova negociável apenas se obtida |
+| 03–05/12 | Reavaliar risco a Isabella por retaliação dirigida ou colisão de rotas | Condicional. Conferir agenda real, conhecimento do agressor, acesso, defesas e escolhas dela. Jantar proposto não confirma presença |
+| 04–07/12 | Um intermediário pode trazer a Ottavia cobranças sobre tutela, vigilância ou precedência | Condicional à circulação da notícia do Abraço já consumado. Identificar fonte e interesse do ramo |
+| 07–13/12 | Círculo da Soleira testa intermediários dos lotes 18/19 | Planejado se houver pista acessível. Independente da pesquisa de Ottavia sobre *Vestigium Intrusi* já agendada |
+
 
 ---
 
@@ -11,7 +45,7 @@ Empréstimo grimório 1438 entregue em biblioteca; Ottavia/Henrico em leitura, d
 ## Novas agendas futuras
 | Janela | Evento | Estado |
 |---|---|---|
-| Hoje, após 21h45 | Ottavia pretende buscar primeiro grimório sobrevivente 1438 e emprestar durante tutela | oferta feita, entrega pendente |
+| 30/11, 21h49 | Ottavia empresta o grimório de 1438 durante a tutela | Entregue |
 | 30/11 restante noite | Alimentação doador, Animalismo, esgrima opcional | planejados, dependem de disponibilidade e escolha |
 | Semanal, primeira janela fim da semana 05–06/12 | Ottavia/Henrico revisão de anotações, tinta distinta | proposta de hábito; horário e adesão não fixados |
 | 07–13/12 | Ottavia consultar manuscritos de vinculação para Vestigium Intrusi | intenção dela, pesquisa conjunta aceita; nenhuma descoberta ainda |
@@ -34,7 +68,7 @@ Regra OOC reiterada: atualização contínua, não apenas viradas; incluir **eve
 | 30/11 restante noite | Vittorio entrega convite Lorenzo; Ottavia proteção, alimentação, Animalismo, esgrima opcional | Ordem dada, entrega/treino pendentes; Henrico age por jogador |
 | 30/11–02/12 | Lorenzo contato Isabella para orientação frenesi | Pendente; Isa permite passar número, não presumir que foi passado |
 | 01/12 manhã | Chiara reunião fornecedor vedação | Confirmado por ela |
-| 01/12 noite | Lorenzo convidado palacete; suíte se aceitar; Domenico só consentimento/proteção | Convite escrito; entrega/aceite pendentes |
+| 01/12 noite | Lorenzo convidado palacete; suíte se aceitar; Domenico só consentimento/proteção | Entregue 30/11 às 20h55, aceite pendente |
 | 02/12 | Isabella audiência | Compromisso dela |
 | 03/12 | Roberto e Aldo jantar privado; Isabella jantar amiga escritório | Confirmados por respectivos relatos, horários não fixados |
 | 04/12 | Chiara levantamento técnico | Reservado por Chiara, contrato pendente |
@@ -197,50 +231,3 @@ Adicionar eventos futuros quando surgirem, mesmo muito distantes; preservar sigi
 | Sem data | Ottavia, Henrico | Esgrima, viagem Itália/apresentações e eventual teste tiro seguro quando preparado; nenhuma ação Henrico agendada. |
 | Até dissolução completa do vínculo | Ottavia, Henrico | Não repetir ingestão direta vitae; prazo exato não definido, monitorar em jogo sem inventar data fixa. |
 [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
-
-
-SUGESTÕES PARA O CALENDÁRIO -----------------------------------------------------------------------------------------------------------------------------------------------
-
-## Relógios de pressões ativas (bastidores — não é fato consumado)
-
-| Relógio | Gatilho atual | Consequência se estourar fora de cena | Estado |
-|---|---|---|---|
-| **Exposição da San Michele** | Imagens, vigilância e rastro de carga/custódia | Camarilla exige reparação dura; polícia/mídia pressionam perímetro | Em aberto |
-| **Cerco a Enzo** | Vazamento do contato/sondagem de Aldo | Enzo é silenciado, capturado ou vira moeda de troca de terceiros | Planejado |
-| **Risco ao círculo civil** | Colisão entre negócios Giovanni, Dante/Álvaro e noites de caça | Ruptura familiar, chantagem ou o "baque" sobre Isabella por dano colateral | Condicional |
-| **Leilão do Sepulcro** | Menção ao nome de Augusto e Lotes 18/19 | Círculo da Soleira, Ottavia e rivais disputam intermediários e arquivos | Em aberto |
-
----
-
-## Atualização da agenda futura (integrando Parte III sombria)
-
-| Janela | Evento / Consequência | Estado |
-|---|---|---|
-| **30/11 (pós-21h45)** | Ottavia busca 1º grimório (1438) para empréstimo na tutela; Vittorio aguarda confirmação de disponibilidade antes de exercícios | Pendente |
-| **30/11–01/12** | **Enzo sob cerco:** terceiros tentam alcançar Enzo antes de Henrico; Aldo lida com cobrança de sigilo | Planejado (gancho) |
-| **01/12–02/12** | **Rastro sujo de Dario:** desdobramento independente da San Michele (desaparecimento/sobrevivente alterado) chega a redes de rua | Condicional |
-| **01/12–03/12** | **Fissura e sabotagem familiar:** divergência Roberto/Aldo/Lorenzo vira atrito logístico com Dante e Álvaro (entraves, boatos, prazos) | Planejado |
-| **02/12–04/12** | **Choque de seitas:** Leandro (Camarilla) cobra contenção; Joana (Anarquistas) pressiona por trabalhadores; Ariane (Nosferatu) precifica provas | Em aberto |
-| **03/12–05/12** | **Ponto de ruptura de Isabella (gatilho sombrio):** retaliação cirúrgica ou erro de segurança/exposição mira o núcleo humano de Henrico | Condicional (reservado) |
-| **04/12–07/12** | **Audiência / sombra de Ottavia:** retorno do agente no Brasil; oferta de Abraço/tutela vem com dívida, vigilância e oposição de clãs | Pendente |
-| **07–13/12** | Ottavia consulta manuscritos para *Vestigium Intrusi*; Círculo da Soleira testa intermediários ligados ao Lote 18/19 | Planejado |
-
----
-
-## Novos eventos autônomos do mundo (sem depender de Henrico)
-
-* **[[Leandro Vasconcelos]]:** cruza relatórios de segurança privada com o incidente da San Michele e define quais testemunhas serão compradas ou silenciadas antes de qualquer nova audiência.
-* **[[Ariane Prado — Reservado ao Mestre]]:** troca um fragmento de metadado/câmera com um contato menor da cidade apenas para mapear quem está pagando pela limpeza do caso.
-* **[[Joana Ferrugem Reis]]:** organiza cobertura informal para dois funcionários ligados às rotas e espalha rumores calculados nos bairros para impedir que a Camarilla abafe tudo.
-* **[[Dante Giovanni]] & [[Álvaro Bellini]]:** revisam contratos, custódias e acessos administrativos para testar onde a ala de Henrico/Aldo está vulnerável, sem abrir guerra pública imediata.
-* **[[Lorenzo]]:** cruza o convite de Vittorio com riscos de contenção de Domenico e testa limites de um ritual menor em sigilo, sem reportar cada passo a Henrico.
-* **[[Aldo Giovanni]] & [[Roberto Giovanni]]:** fecham um acordo defensivo de fachada para a família enquanto Aldo queima um favor antigo tentando medir a temperatura de Ottavia.
-
----
-
-## Regra extra de virada (para não perder o peso sombrio)
-
-Ao virar o dia, **não resolva todos os relógios a favor do grupo**: escolha no máximo **um** avanço útil e **um** custo colateral (perda de recurso, alerta de seita, desgaste com Isabella ou dívida de sangue).
-
-FIM DAS SUGESTÕES -----------------------------------------------------------------------------------------------------------------------------------
-
