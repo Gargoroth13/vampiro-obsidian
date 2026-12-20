@@ -179,6 +179,7 @@ A organização não deve funcionar como um inimigo único e homogêneo. Seus in
 ## 11. Futuro próximo — Consequências da San Michele
 
 Este arco deve começar imediatamente após o ponto atual da crônica.
+# a fazer: Isabella irá ser morta por algum antagonista central. Isso serve para mostrar que mesmo com os poderes e influencia que tem, Henrico não pode salvar todos e criar situações de impotencia para ele, aumentando o conflito na historia e as consequencias, assim como tornar a história mais sombria
 
 ### Evento 1 — A tentativa de contato com Enzo
 
