@@ -192,3 +192,50 @@ Adicionar eventos futuros quando surgirem, mesmo muito distantes; preservar sigi
 | Sem data | Ottavia, Henrico | Esgrima, viagem Itália/apresentações e eventual teste tiro seguro quando preparado; nenhuma ação Henrico agendada. |
 | Até dissolução completa do vínculo | Ottavia, Henrico | Não repetir ingestão direta vitae; prazo exato não definido, monitorar em jogo sem inventar data fixa. |
 [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
+
+
+SUGESTÕES PARA O CALENDÁRIO -----------------------------------------------------------------------------------------------------------------------------------------------
+
+## Relógios de pressões ativas (bastidores — não é fato consumado)
+
+| Relógio | Gatilho atual | Consequência se estourar fora de cena | Estado |
+|---|---|---|---|
+| **Exposição da San Michele** | Imagens, vigilância e rastro de carga/custódia | Camarilla exige reparação dura; polícia/mídia pressionam perímetro | Em aberto |
+| **Cerco a Enzo** | Vazamento do contato/sondagem de Aldo | Enzo é silenciado, capturado ou vira moeda de troca de terceiros | Planejado |
+| **Risco ao círculo civil** | Colisão entre negócios Giovanni, Dante/Álvaro e noites de caça | Ruptura familiar, chantagem ou o "baque" sobre Isabella por dano colateral | Condicional |
+| **Leilão do Sepulcro** | Menção ao nome de Augusto e Lotes 18/19 | Círculo da Soleira, Ottavia e rivais disputam intermediários e arquivos | Em aberto |
+
+---
+
+## Atualização da agenda futura (integrando Parte III sombria)
+
+| Janela | Evento / Consequência | Estado |
+|---|---|---|
+| **30/11 (pós-21h45)** | Ottavia busca 1º grimório (1438) para empréstimo na tutela; Vittorio aguarda confirmação de disponibilidade antes de exercícios | Pendente |
+| **30/11–01/12** | **Enzo sob cerco:** terceiros tentam alcançar Enzo antes de Henrico; Aldo lida com cobrança de sigilo | Planejado (gancho) |
+| **01/12–02/12** | **Rastro sujo de Dario:** desdobramento independente da San Michele (desaparecimento/sobrevivente alterado) chega a redes de rua | Condicional |
+| **01/12–03/12** | **Fissura e sabotagem familiar:** divergência Roberto/Aldo/Lorenzo vira atrito logístico com Dante e Álvaro (entraves, boatos, prazos) | Planejado |
+| **02/12–04/12** | **Choque de seitas:** Leandro (Camarilla) cobra contenção; Joana (Anarquistas) pressiona por trabalhadores; Ariane (Nosferatu) precifica provas | Em aberto |
+| **03/12–05/12** | **Ponto de ruptura de Isabella (gatilho sombrio):** retaliação cirúrgica ou erro de segurança/exposição mira o núcleo humano de Henrico | Condicional (reservado) |
+| **04/12–07/12** | **Audiência / sombra de Ottavia:** retorno do agente no Brasil; oferta de Abraço/tutela vem com dívida, vigilância e oposição de clãs | Pendente |
+| **07–13/12** | Ottavia consulta manuscritos para *Vestigium Intrusi*; Círculo da Soleira testa intermediários ligados ao Lote 18/19 | Planejado |
+
+---
+
+## Novos eventos autônomos do mundo (sem depender de Henrico)
+
+* **[[Leandro Vasconcelos]]:** cruza relatórios de segurança privada com o incidente da San Michele e define quais testemunhas serão compradas ou silenciadas antes de qualquer nova audiência.
+* **[[Ariane Prado — Reservado ao Mestre]]:** troca um fragmento de metadado/câmera com um contato menor da cidade apenas para mapear quem está pagando pela limpeza do caso.
+* **[[Joana Ferrugem Reis]]:** organiza cobertura informal para dois funcionários ligados às rotas e espalha rumores calculados nos bairros para impedir que a Camarilla abafe tudo.
+* **[[Dante Giovanni]] & [[Álvaro Bellini]]:** revisam contratos, custódias e acessos administrativos para testar onde a ala de Henrico/Aldo está vulnerável, sem abrir guerra pública imediata.
+* **[[Lorenzo]]:** cruza o convite de Vittorio com riscos de contenção de Domenico e testa limites de um ritual menor em sigilo, sem reportar cada passo a Henrico.
+* **[[Aldo Giovanni]] & [[Roberto Giovanni]]:** fecham um acordo defensivo de fachada para a família enquanto Aldo queima um favor antigo tentando medir a temperatura de Ottavia.
+
+---
+
+## Regra extra de virada (para não perder o peso sombrio)
+
+Ao virar o dia, **não resolva todos os relógios a favor do grupo**: escolha no máximo **um** avanço útil e **um** custo colateral (perda de recurso, alerta de seita, desgaste com Isabella ou dívida de sangue).
+
+FIM DAS SUGESTÕES -----------------------------------------------------------------------------------------------------------------------------------
+
