@@ -11,6 +11,19 @@
 | **Senhora** [[Ottavia Giovanni]] | **Potência** ●●●○○ ○○○○○ | **Abraço** 29/11/2026, São Paulo |
 | **Conceito** a definir | **Tipo de predador** a definir | **Refúgio** estadia no palacete de Ottavia |
 
+## Perfil ao Abraço
+
+| Característica | Descrição |
+|---|---|
+| Idade | 28 anos |
+| Porte | 1,92 m e cerca de 95 kg. Forte, relativamente magro, com musculatura discreta e um pouco de barriga pelo gosto por massas. |
+| Aparência | Belo, de olhos muito pretos, barba rala à italiana e cabelo com corte lateral. |
+| Idiomas | Português, inglês e italiano. |
+
+**Talentos naturais.** Henrico aprende com facilidade excepcional e consegue acompanhar várias tarefas ao mesmo tempo. Seu espírito renascentista se manifesta na curiosidade por muitas áreas e na facilidade de relacionar assuntos diferentes.
+
+Os talentos são parte do perfil do personagem. Os efeitos mecânicos das qualidades e dos defeitos ainda serão definidos em mesa.
+
 ## Estado
 
 | Marcador | Valor | Observação |
