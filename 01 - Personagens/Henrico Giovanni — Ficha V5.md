@@ -104,7 +104,7 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 | 1 | *Sigillum Vinculi* · Selo do Vínculo | Protege a consagração de interferência. Preserva o vínculo natural |
 | ___ | __________ | __________ |
 
-Consultar [[Necromancia]] para custos, preparo e resultados. **Em pesquisa** · *Vestigium Intrusi*, sem poder adquirido. **Interesse futuro** · travessia do Manto. A manipulação experimental das proteções permanece supervisionada.
+Consultar [[Necromancia]] para custos, preparo e resultados. **Em pesquisa** · *Vestigium Intrusi*, sem poder adquirido. **Desejo atual** · aprender a atravessar o Manto. A manipulação experimental das proteções permanece supervisionada.
 
 ## Humanidade e vínculos
 
@@ -129,7 +129,16 @@ Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]
 | Nunca causarei sofrimento pelo simples prazer de fazê-lo. | [[Isabella Moretti]] | Sua companheira questiona a crueldade mesmo quando invocam a proteção de alguém para justificá-la. |
 | Não sacrificarei um inocente para proteger meus próprios interesses. | [[Luísa Giovanni]] | Sua irmã mais nova representa o compromisso de preservar quem poderia sofrer pelas escolhas de Henrico. O código “amarelinha” expressa esse cuidado. |
 
-**Ambição** ______　**Desejo atual** ______　**Princípios da crônica** ______
+### Ambição e Desejo
+
+> [!note]- Ambição íntima de Henrico · apenas jogador e narrador
+> Henrico quer saber tudo e ser o melhor em tudo. Quer se tornar o homem que todos almejam ser, em quem todos confiam e que é capaz de proteger todos, sem exceção.
+>
+> Henrico guarda essa ambição para si. Nenhum outro personagem conhece sua dimensão. Conhecer um projeto ou presenciar um gesto de Henrico revela apenas aquela parte. Cabe ao jogador decidir se algum dia ele confidenciará esse desejo a alguém.
+
+**Desejo atual** · Aprender a atravessar o Manto. A travessia ainda não foi aprendida. O desejo não determina qual poder, método ou mestre Henrico escolherá.
+
+**Princípios da crônica** ______
 
 ### Qualidades
 
