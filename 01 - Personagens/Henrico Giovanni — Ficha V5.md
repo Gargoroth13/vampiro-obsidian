@@ -113,15 +113,15 @@ Henrico considera a violência uma ferramenta para circunstâncias excepcionais.
 - **Ameaça a Isabella.** Seria capaz de torturar por vingança quem a tivesse ameaçado, mesmo depois de neutralizar essa pessoa.
 - **Morte acidental durante a alimentação.** A morte de um doador inocente o abalaria. Ainda assim, ocultaria o corpo e guardaria segredo.
 
-Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]]. Humanidade e Convicções confirmadas. Pilares e Máculas a definir.
+Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]]. Humanidade, Convicções e Pilares confirmados. Máculas a definir.
 
 ### Convicções e Pilares
 
 | Convicção do jogador | Pilar humano correspondente | Relação e risco |
 |---|---|---|
-| Jamais farei mal a uma criança. | A definir | — |
-| Nunca causarei sofrimento pelo simples prazer de fazê-lo. | A definir | — |
-| Não sacrificarei um inocente para proteger meus próprios interesses. | A definir | — |
+| Jamais farei mal a uma criança. | [[Cecília Arantes Giovanni]] | Sua mãe representa o cuidado e a proteção dos filhos. |
+| Nunca causarei sofrimento pelo simples prazer de fazê-lo. | [[Isabella Moretti]] | Sua companheira questiona a crueldade mesmo quando invocam a proteção de alguém para justificá-la. |
+| Não sacrificarei um inocente para proteger meus próprios interesses. | [[Luísa Giovanni]] | Sua irmã mais nova representa o compromisso de preservar quem poderia sofrer pelas escolhas de Henrico. O código “amarelinha” expressa esse cuidado. |
 
 **Ambição** ______　**Desejo atual** ______　**Princípios da crônica** ______
 
@@ -158,7 +158,7 @@ Os defeitos são interpretativos. O jogador decide em quem confiar, o que revela
 | Antecedentes | ___ | Recursos, contatos, aliados, refúgio e status |
 | Conhecimentos de linhagem | ___ | ______ |
 
-**Relações estabelecidas** · Isabella Moretti, companheira · Ottavia, senhora e tutora · Lorenzo, amigo, mentor e parceiro no projeto Liminalis · Roberto, pai · Aldo, tio. Esses vínculos não conferem pontos automáticos em Antecedentes ou Pilares.
+**Relações estabelecidas** · Isabella Moretti, companheira · Ottavia, senhora e tutora · Lorenzo, amigo, mentor e parceiro no projeto Liminalis · Roberto, pai · Aldo, tio. Os três Pilares estão indicados em [[#Convicções e Pilares]]. Vínculos pessoais não conferem pontos automáticos em Antecedentes.
 
 **Objetos prioritários** · grimório de Henrico, volume I · chave de Adelaide consagrada e selada · grimório de 1438 emprestado por Ottavia durante a tutela, preservar as folhas soltas. Demais bens e histórico em [[Henrico Giovanni]] e [[Objetos e Documentos]].
 
