@@ -86,13 +86,13 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 
 | Disciplina | Nível | Poder aprendido | Uso na mesa |
 |---|---|---|---|
-| Oblívio | ●○○○○ | Visão do Oblívio | Livre. Perceber manifestações, vestígios e âncoras conforme o treino |
+| Oblívio | ●●○○○ | Visão do Oblívio · segundo poder a escolher e aprender | Livre. Perceber manifestações, vestígios e âncoras conforme o treino |
 | Auspício | ●○○○○ | Sentidos Aguçados | Livre. Foco sensorial, risco de sobrecarga. +2 situacional na leitura corporal já praticada |
 | Fortitude | ●○○○○ | Resiliência | Passivo. +2 resistência física no d20. Não adicionar Vitalidade em duplicidade |
 | Animalismo | ●○○○○ | Sentir a Besta | Livre. Percepção da natureza predatória e estado da Besta, sem controle mental |
 | __________ | ○○○○○ | __________ | __________ |
 
-**Total confirmado** · 4 pontos já aplicados, 4 poderes conhecidos. Nenhuma escolha livre registrada. As linhas vazias não concedem pontos. Afinidade, observação e acesso a livros não representam aquisição.
+**Total confirmado** · 5 pontos de Disciplina aplicados e 4 poderes conhecidos. O avanço de Oblívio para 2 inclui uma escolha pendente de nível 1 ou 2, sem custo adicional de XP. As linhas vazias não concedem pontos. Afinidade, observação e acesso a livros não representam aquisição.
 
 ### Cerimônias de Oblívio
 
@@ -247,7 +247,7 @@ A influência mede o que Henrico consegue mobilizar pessoalmente em cada área. 
 
 | XP recebidos | XP gastos | Saldo disponível | Modelo escolhido |
 |---|---|---|---|
-| 15 | 0 | **15 XP** | C · XP e aprendizado em jogo |
+| 15 | 10 | **5 XP** | C · XP e aprendizado em jogo |
 
 **Modelo híbrido aprovado.** Para desenvolver uma capacidade, Henrico precisa reunir a experiência necessária e demonstrar como aprendeu. Treino, pesquisa própria, orientação e uso em situações reais podem justificar o avanço. O jogador escolhe o que desenvolver e quando gastar XP.
 
@@ -260,8 +260,9 @@ A influência mede o que Henrico consegue mobilizar pessoalmente em cada área. 
 | Data | Aquisição ou meta | Treino e condição | XP ± | Saldo |
 |---|---|---|---|---|
 | 30/11 | Saldo inicial | Inclui o histórico até a adoção das regras. Quatro Disciplinas em 1 e quatro cerimônias preservadas sem cobrança retroativa. | +15 | 15 |
+| 30/11 | Oblívio 1 → 2 | Prática geral cumprida. Avanço aprovado fora de cena, 5 × 2 XP. | −10 | 5 |
 
-**Oportunidade disponível** · Henrico já cumpriu o requisito de prática geral para Oblívio 2. O avanço custa 10 XP e exige escolher e aprender o poder correspondente. Oblívio continua em 1. A travessia do Manto permanece como Desejo.
+**Escolha pendente** · O jogador ainda escolherá e aprenderá o poder incluído em Oblívio 2. Pelo catálogo e pelos requisitos atuais, pode escolher *Where the Veil Thins*, *Shadow Cast*, *Ashes to Ashes*, *Binding Fetter* ou *Shadow Cloak*. Não cobrar novamente por essa escolha. Nenhuma cerimônia adicional foi aprendida. A travessia do Manto continua como Desejo.
 
 ### Ganho de XP na mesa
 
