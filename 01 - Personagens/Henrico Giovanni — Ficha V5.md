@@ -130,8 +130,11 @@ As quatro últimas qualidades são adaptações da mesa. **Total de 13 pontos.**
 | Curiosidade excessiva | ● | Tende a investigar mesmo diante de riscos conhecidos. |
 | Excesso de confiança | ● | Pode superestimar a própria capacidade de controlar uma situação perigosa. |
 | Confiança fácil | A definir | Tende a dar crédito às boas intenções dos outros cedo demais. Traço sugerido pelo jogador. |
+| Segredo sombrio | ● | As circunstâncias das três mortes de 25/11/2026 podem comprometer Henrico se forem reveladas. |
 
-Os defeitos são interpretativos. O jogador decide em quem confiar, o que revelar e quais riscos correr. Segredo sombrio está em discussão, sem pontos aplicados. A maldição do clã e o Laço com Ottavia são tratados à parte.
+Os defeitos são interpretativos. O jogador decide em quem confiar, o que revelar e quais riscos correr. A maldição do clã e o Laço com Ottavia são tratados à parte.
+
+**Posição de Henrico sobre as mortes de 25/11, definida pelo jogador.** Ainda mortal, Henrico matou Toninho e executou os dois homens já incapacitados na antiga confecção. Pietro presenciou os fatos. Henrico considera as três mortes consequências naturais da operação. Elas pouco o incomodam e ele faria o mesmo de novo sem pensar duas vezes. O defeito representa o risco de exposição. A avaliação de Humanidade e Convicções continua em aberto.
 
 ### Antecedentes e linhagem
 
