@@ -160,10 +160,32 @@ Os defeitos são interpretativos. O jogador decide em quem confiar, o que revela
 | Mentora · [[Ottavia Giovanni]] | ●●●●● | Senhora e tutora de Henrico. Orienta sua adaptação à vida vampírica, o controle da Besta e o estudo da necromancia. |
 | Mentor · [[Lorenzo]] | ●●●○○ | Amigo e parceiro de pesquisa no Liminalis. Ofereceu ensino de necromancia e Auspício e apoio em caso de frenesi. |
 | Servidores pessoais | ○○○○○ (0) | Henrico ainda não tem subordinados próprios. |
-| Demais antecedentes | ___ | Contatos e aliados a definir |
+| Aliados e contatos | Por pessoa | [[#Aliados]] · [[#Contatos]] |
 | Conhecimentos de linhagem | ___ | ______ |
 
 **Mentores.** Cada vínculo tem graduação própria. Ottavia e Lorenzo decidem o que compartilhar, quando ensinar e em quais circunstâncias intervir. Os pontos não garantem acesso a poderes, segredos ou proteção.
+
+#### Aliados
+
+| Pessoa | Grau | Vínculo |
+|---|---|---|
+| [[Rafael Moreira]] | ●●●○○ | Melhor amigo desde os oito anos, mecânico e dono de oficina. |
+| [[Helena Duarte (biomédica)\|Helena Duarte]] | ●●○○○ | Cooperação científica e investigações em conjunto. |
+| [[Roberto Giovanni]] | ●●●●○ | Pai de Henrico. Oferece proteção e apoio dentro da família. |
+| [[Aldo Giovanni]] | ●●●○○ | Tio de Henrico. Confiança profissional e familiar, acesso a recursos e equipes conforme a situação. |
+| [[Pietro]] | ●●○○○ | Respeito conquistado em operações conjuntas. Continua respondendo a Aldo. |
+
+#### Contatos
+
+| Pessoa | Grau | Área de contato |
+|---|---|---|
+| [[Enzo Bellini]] | ●○○○○ | Informações científicas e investigações. |
+| [[Armando Ferraz]] | ●○○○○ | Infraestrutura e histórico da San Michele. |
+| [[Chiara Giovanni]] | ●●○○○ | Interiores, design e fornecedores. |
+| [[Valentina Ricci]] | ●○○○○ | Joalheria de alto padrão. |
+| [[Valéria Mancini Giovanni]] | ●●○○○ | Importação, distribuição e relações comerciais. |
+
+Cada pessoa decide como responder a um pedido conforme o vínculo, o risco e seus interesses. A graduação não altera o que ela sabe sobre Henrico ou o mundo sobrenatural.
 
 #### Status
 
