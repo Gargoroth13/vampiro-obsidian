@@ -31,7 +31,7 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 | Fome | ◆◆◇◇◇　2/5 | Sem frenesi atual |
 | Vitalidade | 6 / 6 | Vigor 3 + 3. Sem dano registrado. |
 | Força de Vontade | 7 / 7 | Compostura 3 + Determinação 4 |
-| Humanidade | □□□□□ □□□□□　___ / 10 | Valor e Máculas pendentes |
+| Humanidade | ●●●●● ○○○○○　5/10 | Máculas a definir |
 | Laço com Ottavia | ●○○　1/3 | Primeiro gole em 30/11 às 02h19. Evitar nova ingestão direta enquanto houver efeito |
 | Rubor da Vida | Inativo | Auspício inativo. Último estado da Visão do Oblívio registrado como ativo |
 | Maldição | Mordida dolorosa | Intensidade mecânica a pactuar |
@@ -113,15 +113,15 @@ Henrico considera a violência uma ferramenta para circunstâncias excepcionais.
 - **Ameaça a Isabella.** Seria capaz de torturar por vingança quem a tivesse ameaçado, mesmo depois de neutralizar essa pessoa.
 - **Morte acidental durante a alimentação.** A morte de um doador inocente o abalaria. Ainda assim, ocultaria o corpo e guardaria segredo.
 
-Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]]. Humanidade, Máculas, Convicções e Pilares ainda estão em discussão.
+Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]]. Humanidade e Convicções confirmadas. Pilares e Máculas a definir.
 
 ### Convicções e Pilares
 
 | Convicção do jogador | Pilar humano correspondente | Relação e risco |
 |---|---|---|
-| __________ | __________ | __________ |
-| __________ | __________ | __________ |
-| __________ | __________ | __________ |
+| Jamais farei mal a uma criança. | A definir | — |
+| Nunca causarei sofrimento pelo simples prazer de fazê-lo. | A definir | — |
+| Não sacrificarei um inocente para proteger meus próprios interesses. | A definir | — |
 
 **Ambição** ______　**Desejo atual** ______　**Princípios da crônica** ______
 
@@ -149,7 +149,7 @@ As quatro últimas qualidades são adaptações da mesa. **Total de 13 pontos.**
 
 Os defeitos são interpretativos. O jogador decide em quem confiar, o que revelar e quais riscos correr. A maldição do clã e o Laço com Ottavia são tratados à parte.
 
-**Posição de Henrico sobre as mortes de 25/11, definida pelo jogador.** Ainda mortal, Henrico matou Toninho e executou os dois homens já incapacitados na antiga confecção. Pietro presenciou os fatos. Henrico considera as três mortes consequências naturais da operação. Elas pouco o incomodam e ele faria o mesmo de novo sem pensar duas vezes. O defeito representa o risco de exposição. A avaliação de Humanidade e Convicções continua em aberto.
+**Posição de Henrico sobre as mortes de 25/11, definida pelo jogador.** Ainda mortal, Henrico matou Toninho e executou os dois homens já incapacitados na antiga confecção. Pietro presenciou os fatos. Henrico considera as três mortes consequências naturais da operação. Elas pouco o incomodam e ele faria o mesmo de novo sem pensar duas vezes. O defeito representa o risco de exposição. Ver [[#Convicções e Pilares]].
 
 ### Antecedentes e linhagem
 
