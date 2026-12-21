@@ -9,6 +9,12 @@ Fala **português, inglês e italiano**. Tem facilidade excepcional para aprende
 
 Esta definição prevalece sobre as lacunas das revisões históricas. O relógio que recebeu de Roberto aos 18 anos continua parte de sua história.
 
+## Patrimônio confirmado pelo jogador
+
+[[Henrico Giovanni — Ficha V5#Recursos pessoais|Recursos 5]]
+
+Aos 28 anos, Henrico tem patrimônio pessoal estimado em **R$ 100 milhões**. Comprou com dinheiro próprio a cobertura na Avenida Paulista e o hotel de estrada em Sorocaba. Recebe cerca de **R$ 50 mil mensais** pelos negócios familiares e, com despesas pessoais praticamente nulas, consegue investir quase tudo. Também recebe renda do hotel e uma parte dos resultados dos negócios que organizou para o tio [[Aldo Giovanni]]. A liquidez, o valor dessas receitas adicionais e a estrutura societária permanecem em aberto.
+
 # PRIORIDADE — 30/11/2026 21h45 (ficção)
 **Henrico Giovanni: Hecata/Giovanni 6ª, PS3, Fome 2/5, Rubor inativo, Auspício inativo, Visão do Oblívio último estado ativo (não encerrou explicitamente), sem ferimento relevante ou frenesi atual, Laço Ottavia 1/3 desde 02h19**, não repetir vitae direta até completa dissipação. Oblívio 1 Visão do Oblívio; quatro cerimônias nível 1: Dominar o Receptáculo, Convocar Espírito, **Proteção contra Espíritos e Sigillum Vinculi (Selo do Vínculo)**. Auspício 1 Sentidos Aguçados, Fortitude 1 Resiliência, Animalismo 1 Sentir a Besta; Surto +3 PS3, regeneração Rouse, marcial/piano +3. Manipulação experimental de falhas de proteções sob orientação, não poder separado ou garantia de sucesso. Ficha completa/Humanidade pendentes.
 **Retomada:** segunda 30/11 21h45, câmara ritualística palacete Higienópolis, 23°C parcialmente nublado. Ottavia camisa vinho, calça escura, coque baixo, apagou velas, abriu porta, aguarda Henrico; última fala “Traga seu grimório, querido. Podemos guardá-lo na biblioteca por enquanto.” Henrico ainda não a seguiu; grimório devolvido às 21h44; chave Adelaide devolvida 20h30, localização exata após isso não declarada (em sua posse). Adelaide despedida, selo ativo e testado. Não antecipar nova ação.
@@ -249,7 +255,7 @@ Somente o jogador controla decisões, intenções, falas e ações voluntárias 
 | Amostra na clínica | Entregue ao laboratório; não está em posse de Henrico |
 
 ### Recursos e vínculos
-- **Financeiros:** demonstrou capacidade de desembolsar R$ 6.000 na Maison Belle, pagar serviço do Evo X e procurar joalheria de alto padrão; saldo, patrimônio, renda e limite de gastos **não quantificados**.
+- **Financeiros:** demonstrou capacidade de desembolsar R$ 6.000 na Maison Belle, pagar serviço do Evo X e procurar joalheria de alto padrão; na época, os valores globais estavam em aberto. Ver [[#Patrimônio confirmado pelo jogador|atualização financeira]] na parte superior desta nota.
 - **Família:** Roberto (pai) e Aldo (tio) podem ser fontes de contato, conselho ou apoio, **não recursos irrestritos nem subordinados**.
 - **Orientação sobrenatural:** Lorenzo é professor/parceiro intelectual; mantém autonomia e interesses próprios.
 - **Relações:** Isabella, Rafael e outros possuem vida e decisões próprias; favor ou acesso a contatos não é poder mecânico automático.
