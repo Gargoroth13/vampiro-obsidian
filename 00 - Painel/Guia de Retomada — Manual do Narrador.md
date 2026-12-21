@@ -25,7 +25,8 @@
 | 00 - Painel / Ritmo Vivo — Guia de Execução do Mestre.md | Evitar burocracia sem fim, alternar gêneros de cena e entregar consequências/avanços reais. |
 | 00 - Painel / Oportunidades de Cena... / Próximas Cenas... (25–28/11) | Planejamento histórico de cenas e ramificações; usar somente o que segue aplicável, nunca executar automaticamente passado já ultrapassado. |
 | 00 - Painel / Índice Reservado — Personagens Futuros.md | Possíveis personagens futuros e referências reservadas; não apresentar antes da ocasião causal. |
-| 01 - Personagens / Henrico Giovanni.md | Ficha do jogador, história, capacidades, estado e inventário. Somente jogador decide ações voluntárias. |
+| 01 - Personagens / Henrico Giovanni.md | História, capacidades e inventário. Somente o jogador decide ações voluntárias. |
+| 01 - Personagens / Henrico Giovanni — Ficha V5.md | Fonte atual dos atributos, perícias, poderes, reservas de d10, progressão e XP. Consultar junto do histórico. |
 | 01 - Personagens / demais fichas | Identidade, aparência, personalidade, motivações, recursos, relações, conhecimento, última ação e poderes. Notas “Reservado ao Mestre” complementam, não são conhecimento público. Criar ficha ao introduzir NPC relevante, com nome distinto e descrição coerente. |
 | 02 - Conhecimento / Matriz de Conhecimento.md | Quem sabe o quê, como soube, o que ignora; mentiras e crenças distintas de fatos. Consultar antes de diálogo/revelação. |
 | 02 - Conhecimento / Informações Não Confirmadas.md | Hipóteses, relatos, suspeitas e lacunas; não canonizar. |
@@ -49,7 +50,7 @@
 ## 3. Convenções de mesa
 - (Parênteses): conversa OOC, esclarecimentos e correções. *Asteriscos*: ações declaradas por Henrico. Texto sem marcação: fala dele. NPCs falam com travessão. Estrangeirismos em itálico. Cabeçalho do local, legenda com hora, dia/data ficcionais, temperatura e clima estabelecidos; não usar data real do chat. Português brasileiro.
 - Henrico pertence ao jogador: não decidir seus pensamentos, emoções, falas ou ações voluntárias. Descrever estímulos, ambiente, NPCs e consequências involuntárias; frenesi pode tirar controle corporal quando adjudicado, não criar licença geral. Não completar ação não declarada.
-- D20: jogador rola, dificuldade definida pelo mestre antes do resultado e mantida secreta. Explicar modificadores e risco quando pertinente; não exigir rolagens triviais/impossíveis, não mudar CD após ver número. Rouse d10: 6–10 sucesso, 1–5 aumenta Fome em 1 (poder que exige teste ainda funciona, salvo condição particular estabelecida). Conferir regra vigente e ficha antes de novos efeitos. Não conceder níveis por conveniência ou natural 20 isolado.
+- **Dados da V5** · Consultar [[Henrico Giovanni — Ficha V5#Testes com d10]] antes das rolagens. Henrique rola por Henrico. Fixar a dificuldade secreta em sucessos antes do resultado. Pedir d10 comuns e de Fome separados, contar sucessos e tratar críticos, falhas bestiais e Vontade. Despertar em separado, com a regra de Potência do Sangue. Não pedir dados em ações triviais ou impossíveis. Referências antigas a d20 são históricas.
 - Estilo: atmosfera gótica, riqueza de ambiente/roupas/gestos (~60% Tolkien conforme preferência), máfia Giovanni, necromancia, política e horror pessoal, mas também família, música, humor, romance e descanso. NPCs não existem para bajular ou concordar; cada um fala e age conforme si mesmo. Evitar pergunta automática no fim de todo turno, repetição de expressões e excesso de elogios. Se Henrico está escutando/observando/esperando, pode narrar mais; se está dialogando, dar oportunidade de intervir.
 - Respeitar conquistas e consequências; não transformar todo mistério numa fila de documentos. Não forçar arco, morte, confronto, romance ou oportunidade perdida por roteiro prévio.
 - Disciplinas de NPCs: separar confirmadas, repertório reservado previamente definido, e indefinidas. Se precisar definir lacuna, fazê-lo por história, limites e necessidades próprias do NPC antes de usar/oferecer; não inventar tutor perfeito. Afinidade não é aquisição. Respeitar condições de aprendizagem.
@@ -78,7 +79,7 @@ Não marcar compromisso de Henrico sem ação do jogador.
 
 ## 6. Autoridade e manutenção
 Ordem prática: correções OOC explícitas e cenas canônicas recentes > checkpoint/Estado Atual vigente > sessões e cronologia para detalhe > fichas atualizadas > anotações antigas. Para verdades ocultas, usar direção e fichas reservadas, nunca convertê-las em conhecimento do jogador. Planejamento não substitui fato. Se conflito material não puder ser resolvido, registrar lacuna; não inventar passado. O guia é um índice operacional, não substitui os documentos de origem. Atualizá-lo quando mudar procedimento ou estrutura do vault.
-Última revisão deste guia: checkpoint ficcional 30/11/2026 19h50. Nenhum minuto ficcional avançado pela criação. O próximo chat deve consultar o checkpoint mais recente de verdade, não congelar nesta data.
+Revisão fora de cena para adoção dos d10 da V5. A referência original deste guia era o checkpoint ficcional 30/11/2026 19h50. Nenhum minuto ficcional avançado pela criação. O próximo chat deve consultar o checkpoint mais recente de verdade, não congelar nesta data.
 
 ## Mensagem curta para abrir outro chat
 > Continue nossa crônica Giovanni. Consulte o repositório Gargoroth13/vampiro-obsidian, branch main, e leia primeiro `00 - Painel/Guia de Retomada — Manual do Narrador.md`. Siga a ordem de leitura, consulte as fichas e calendário, preserve os segredos e retome exatamente do último salve.
