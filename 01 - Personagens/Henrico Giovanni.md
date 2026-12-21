@@ -23,6 +23,8 @@ Aos 28 anos, Henrico tem patrimônio pessoal estimado em **R$ 100 milhões**. Co
 
 **Reforma com [[Chiara Giovanni]].** Henrico e Isabella aprovaram o conceito e os honorários. A vedação de luz com acionamento manual e a solução da claraboia ainda dependem de projeto e execução. Durante a tutela, Henrico permanece no palacete de Ottavia.
 
+**Possibilidade futura (fora de cena).** O jogador considera transformar a cobertura em um refúgio vampírico completo, talvez com câmara ritualística e espaços ocultos. A decisão depende do desenrolar da crônica. Essa possibilidade não altera o escopo da reforma de Chiara nem implica que Henrico já tenha conversado sobre ela com alguém.
+
 [[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]] · [[Henrico Giovanni — Ficha V5#Antecedentes e linhagem|Ficha V5]]
 
 # PRIORIDADE — 30/11/2026 21h45 (ficção)
