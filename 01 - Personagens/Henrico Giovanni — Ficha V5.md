@@ -2,7 +2,7 @@
 *Vampiro • A Máscara　/　A Última Porta　/　Ficha do jogador*
 
 > [!info] Segunda noite · 30/11/2026
-> [[Henrico Giovanni|História e registros]] · [[Estado Atual]] · [[#Disciplinas]] · [[#Catálogo de Oblívio]] · [[#Experiência e evolução]]
+> [[Henrico Giovanni|História e registros]] · [[Estado Atual]] · [[#Testes com d10]] · [[#Disciplinas]] · [[#Catálogo de Oblívio]] · [[#Experiência e evolução]]
 > Referência mecânica do salve das 21h49. A conversa até 22h29 não alterou os valores confirmados. Esta ficha não substitui o checkpoint narrativo.
 
 | Identidade | Sangue | Crônica |
@@ -35,14 +35,32 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 | Marcador | Valor | Observação |
 |---|---|---|
 | Fome | ◆◆◇◇◇　2/5 | Sem frenesi atual |
-| Vitalidade | 6 / 6 | Vigor 3 + 3. Sem dano registrado. |
+| Vitalidade | 7 / 7 | Vigor 3 + 3 de base + 1 de Resiliência. Sem dano registrado. |
 | Força de Vontade | 7 / 7 | Compostura 3 + Determinação 4 |
 | Humanidade | ●●●●● ○○○○○　5/10 | Máculas a definir |
 | Laço com Ottavia | ●○○　1/3 | Primeiro gole em 30/11 às 02h19. Evitar nova ingestão direta enquanto houver efeito |
 | Rubor da Vida | Inativo | Auspício inativo. Último estado da Visão do Oblívio registrado como ativo |
-| Maldição | Mordida dolorosa | Intensidade mecânica a pactuar |
+| Maldição | Mordida dolorosa | Severidade 3 pela Potência do Sangue |
 
-**Regra atual da mesa.** Ações incertas usam d20 do jogador, com dificuldade secreta definida antes do resultado. Despertar do Sangue usa d10, com aumento de 1 na Fome em 1–5 e sucesso em 6–10. Surto de Sangue +3 mediante Despertar. Regeneração também exige Despertar. A conversão de atributos e perícias para o d20 continua pendente. Para o bônus de +1, ver [[#Especializações]].
+## Testes com d10
+
+**Regra vigente da mesa.** A partir desta decisão, usamos as rolagens de Vampiro V5. Preservamos os resultados anteriores, as adaptações de personagem e a [[#Experiência e evolução|progressão híbrida]]. A Fome, os gastos e o tempo da cena só mudam em jogo.
+
+**Na mesa.** O narrador define a dificuldade em sucessos antes do teste e a mantém secreta. Anuncia o risco perceptível e a quantidade de dados comuns e de Fome. Henrique rola por Henrico e envia os dois grupos separados por uma barra. O narrador cuida das contas e oferece a oportunidade de usar Força de Vontade quando aplicável, antes de concluir a ação. Ações triviais ou impossíveis dispensam teste.
+
+1. **Montar a reserva.** Normalmente somar Atributo e Perícia. Uma especialização diretamente aplicável acrescenta um dado. Para poderes, usar a combinação indicada na descrição. Incluir modificadores pertinentes uma só vez. Os antigos bônus fixos de treino e a escala de dificuldades do d20 ficam aposentados.
+2. **Separar a Fome.** Nos testes sujeitos à Fome, substituir tantos dados comuns quanto o nível atual de Fome, até o limite da reserva. Despertar, Força de Vontade e Humanidade não usam dados de Fome. Ler o zero de um d10 comum como 10.
+3. **Contar sucessos.** Cada dado de 6 a 10 vale um sucesso. Cada par de 10 vale quatro sucessos no total. Atingir a dificuldade basta para passar num teste simples. Um par de 10 numa vitória gera um crítico. Se algum 10 veio dos dados de Fome, a vitória crítica é brutal. Uma falha com pelo menos um 1 de Fome é bestial. Nenhum desses efeitos implica frenesi automático.
+4. **Força de Vontade.** Uma vez por teste elegível, marcar 1 dano superficial de Vontade para rerrolar até três dados comuns, usando os novos resultados. Dados de Fome, Despertar e testes de trilhas como Humanidade e Força de Vontade ficam de fora.
+
+**Exemplo com Fome 2.** Negociar com Carisma 4, Persuasão 3 e Negociação 1 dá 8d10. Pedir 6 comuns e 2 de Fome. Em `8 7 3 10 5 6 / 10 2`, são três sucessos simples e quatro pelo par de 10. Se os sete sucessos vencerem, o crítico será brutal.
+
+### Potência do Sangue 3
+
+- **Despertar do Sangue** · 1d10 separado. De 6 a 10 a Fome se mantém. De 1 a 5 aumenta em um, observando os limites e regras de frenesi. Para o Despertar de poderes de Disciplina de nível 1 ou 2, rolar dois dados e usar o melhor. Essa vantagem não se estende a todo Despertar.
+- **Poderes** · +1 dado nas reservas que usam a Disciplina como característica ou recebem dados diretamente dela, uma única vez. Sem acréscimo a valores passivos como Vitalidade.
+- **Surto de Sangue** · +3 dados mediante Despertar em teste elegível com Atributo. **Reparação** · até 2 danos superficiais de Vitalidade por Despertar. **Severidade da maldição** · 3. Sangue animal e de bolsa não sacia Henrico.
+- [Tabela de Potência do Sangue corrigida pela editora](https://renegadegamestudios.com/content/File%20Storage%20for%20site/VTM/BloodPotencyTable.pdf).
 
 ## Atributos
 
@@ -80,15 +98,15 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 | Sociais | Performance (piano) · Persuasão (negociação) · Etiqueta (alta sociedade) |
 | Mentais | Ciência (engenharia) · Investigação (pesquisa documental) · Ocultismo (necromancia) |
 
-**Nove especializações confirmadas.** A especialização concede **+1 adicional no d20** quando se aplica diretamente à ação. O narrador indica a especialização antes da rolagem. O bônus vigente de +3 para piano e experiência marcial permanece. Por exemplo, tocar piano recebe +3 pela experiência e +1 pela especialização, totalizando +4. A especialização em boxe não se aplica a uma chave de jiu-jítsu. Na futura conversão, evitar contar a mesma experiência duas vezes.
+**Nove especializações confirmadas.** Somar um dado quando a especialização se aplicar diretamente à ação. Boxe se aplica a um soco, mas não a uma chave de jiu-jítsu. Destreza 3 + Performance 4 + Piano 1 = 8d10.
 
 ## Disciplinas
 
 | Disciplina | Nível | Poder aprendido | Uso na mesa |
 |---|---|---|---|
 | Oblívio | ●●○○○ | Visão do Oblívio · *Where the Veil Thins* (escolhido, aprendizado pendente) | Livre. Perceber manifestações, vestígios e âncoras conforme o treino |
-| Auspício | ●○○○○ | Sentidos Aguçados | Livre. Foco sensorial, risco de sobrecarga. +2 situacional na leitura corporal já praticada |
-| Fortitude | ●○○○○ | Resiliência | Passivo. +2 resistência física no d20. Não adicionar Vitalidade em duplicidade |
+| Auspício | ●○○○○ | Sentidos Aguçados | Livre. Enquanto ativo, soma Auspício à reserva de percepção sensorial. Aplicar o bônus da Potência do Sangue apenas uma vez. Risco de sobrecarga. |
+| Fortitude | ●○○○○ | Resiliência | Passiva. Soma o nível de Fortitude à Vitalidade, já incluído no total. |
 | Animalismo | ●○○○○ | Sentir a Besta | Livre. Percepção da natureza predatória e estado da Besta, sem controle mental |
 | __________ | ○○○○○ | __________ | __________ |
 
@@ -147,9 +165,9 @@ Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]
 | Linguística | ●● | Português, inglês e italiano. |
 | Boa aparência | ●● | Beleza reconhecível. A reação de cada pessoa depende da cena. |
 | Aprendizado excepcional | ●●● | Reduz em 25% o tempo de aprendizado de novas perícias e conhecimentos, inclusive o estudo teórico de Disciplinas e Cerimônias. Custos de XP, prática e requisitos sobrenaturais permanecem. |
-| Multitarefa | ●● | Reduz em até 2 pontos a penalidade por atenção dividida entre tarefas simultâneas. Permite acompanhar várias conversas ou tarefas cognitivas, sem conceder ações extras em combate. |
+| Multitarefa | ●● | Reduz em até 2 dados a penalidade por atenção dividida entre tarefas simultâneas. Permite acompanhar várias conversas ou tarefas cognitivas, sem conceder ações extras em combate. |
 | Espírito renascentista | ●● | Permite testar conhecimentos gerais em áreas sem graduação e recorrer a uma perícia de outro campo quando a relação for concreta. |
-| Afinidade com os mortos | ●● | +1 em interações amistosas com espíritos dispostos ao diálogo. Sem bônus em coerção ou contra espíritos hostis. |
+| Afinidade com os mortos | ●● | +1 dado em interações amistosas com espíritos dispostos ao diálogo. Sem bônus em coerção ou contra espíritos hostis. |
 
 As quatro últimas qualidades são adaptações da mesa. **Total de 13 pontos.**
 
@@ -296,7 +314,7 @@ Cada avanço de Disciplina inclui um poder do novo nível ou inferior que satisf
 
 ## Catálogo de Oblívio
 
-Referência do jogador · 23 poderes de *List of available powers.txt*. Os nomes originais permitem localizar a entrada no arquivo. Esta lista não revela conhecimentos de Henrico. Cada linha exige ao menos o nível indicado. A terceira coluna traz requisitos adicionais. Cada d10 representa um Despertar, sem conversão automática de outras regras ou penalidades para o d20. Consultar a descrição completa antes da aquisição.
+Referência do jogador · 23 poderes de *List of available powers.txt*. Os nomes originais permitem localizar a entrada no arquivo. Esta lista não revela conhecimentos de Henrico. Cada linha exige ao menos o nível indicado. A terceira coluna traz requisitos adicionais. Na coluna de custo, 1d10 indica um Despertar e 2d10 indicam dois. Aplicar a regra de Potência do Sangue a cada Despertar elegível. Consultar a descrição completa antes da aquisição.
 
 | Nível | Poder | Requisito adicional | Custo listado | Ficha |
 |---|---|---|---|---|
@@ -326,4 +344,4 @@ Referência do jogador · 23 poderes de *List of available powers.txt*. Os nomes
 
 *Binding Fetter* não foi comprado separadamente. A percepção de âncoras praticada com Visão do Oblívio e as cerimônias já aprendidas seguem a adaptação da crônica.
 
-**Onde o Manto se Adelgaça** (*Where the Veil Thins*, Oblívio 2). Após o aprendizado, permite avaliar a densidade do Manto na área por um turno. A ativação exige um Despertar do Sangue. Teste de referência de Inteligência + Oblívio. O poder não permite atravessar o Manto.
+**Onde o Manto se Adelgaça** (*Where the Veil Thins*, Oblívio 2). Após o aprendizado, permite avaliar a densidade do Manto na área por um turno. A ativação exige um Despertar do Sangue. Reserva de referência de 7d10 (Inteligência 4 + Oblívio 2 + 1 pela Potência do Sangue). O poder não permite atravessar o Manto.
