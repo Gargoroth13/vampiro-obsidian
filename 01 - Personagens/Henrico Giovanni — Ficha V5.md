@@ -9,7 +9,7 @@
 |---|---|---|
 | **Clã** Hecata · família Giovanni | **Geração** 6ª | **Jogador** Henrique |
 | **Senhora** [[Ottavia Giovanni]] | **Potência** ●●●○○ ○○○○○ | **Abraço** 29/11/2026, São Paulo |
-| **Conceito** a definir | **Tipo de predador** a definir | **Refúgio** estadia no palacete de Ottavia |
+| **Conceito** Espírito renascentista | **Tipo de predador** a definir | **Refúgio** estadia no palacete de Ottavia |
 
 ## Perfil ao Abraço
 
@@ -22,7 +22,7 @@
 
 **Talentos naturais.** Henrico aprende com facilidade excepcional e consegue acompanhar várias tarefas ao mesmo tempo. Seu espírito renascentista se manifesta na curiosidade por muitas áreas e na facilidade de relacionar assuntos diferentes.
 
-Os talentos são parte do perfil do personagem. Os efeitos mecânicos das qualidades e dos defeitos ainda serão definidos em mesa.
+Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 
 ## Estado
 
@@ -110,11 +110,34 @@ Consultar [[Necromancia]] para custos, preparo e resultados. **Em pesquisa** · 
 
 **Ambição** ______　**Desejo atual** ______　**Princípios da crônica** ______
 
-| Vantagens e defeitos | Grau | Detalhes a confirmar |
+### Qualidades
+
+| Qualidade | Grau | Aplicação na crônica |
+|---|---|---|
+| Linguística | ●● | Português, inglês e italiano. |
+| Boa aparência | ●● | Beleza reconhecível. A reação de cada pessoa depende da cena. |
+| Aprendizado excepcional | ●●● | Reduz em 25% o tempo de aprendizado de novas perícias e conhecimentos, inclusive o estudo teórico de Disciplinas e Cerimônias. Custos de XP, prática e requisitos sobrenaturais permanecem. |
+| Multitarefa | ●● | Reduz em até 2 pontos a penalidade por atenção dividida entre tarefas simultâneas. Permite acompanhar várias conversas ou tarefas cognitivas, sem conceder ações extras em combate. |
+| Espírito renascentista | ●● | Permite testar conhecimentos gerais em áreas sem graduação e recorrer a uma perícia de outro campo quando a relação for concreta. |
+| Afinidade com os mortos | ●● | +1 em interações amistosas com espíritos dispostos ao diálogo. Sem bônus em coerção ou contra espíritos hostis. |
+
+As quatro últimas qualidades são adaptações da mesa. **Total de 13 pontos.**
+
+### Defeitos
+
+| Defeito | Grau | Expressão em jogo |
+|---|---|---|
+| Curiosidade excessiva | ● | Tende a investigar mesmo diante de riscos conhecidos. |
+| Excesso de confiança | ● | Pode superestimar a própria capacidade de controlar uma situação perigosa. |
+| Confiança fácil | A definir | Tende a dar crédito às boas intenções dos outros cedo demais. Traço sugerido pelo jogador. |
+
+Os defeitos são interpretativos. O jogador decide em quem confiar, o que revelar e quais riscos correr. Segredo sombrio está em discussão, sem pontos aplicados. A maldição do clã e o Laço com Ottavia são tratados à parte.
+
+### Antecedentes e linhagem
+
+| Vantagem | Grau | Detalhes a confirmar |
 |---|---|---|
 | Antecedentes | ___ | Recursos, contatos, aliados, refúgio e status |
-| Qualidades | ___ | ______ |
-| Defeitos | ___ | ______ |
 | Conhecimentos de linhagem | ___ | ______ |
 
 **Relações estabelecidas** · Isabella Moretti, companheira · Ottavia, senhora e tutora · Lorenzo, amigo, mentor e parceiro no projeto Liminalis · Roberto, pai · Aldo, tio. Esses vínculos não conferem pontos automáticos em Antecedentes ou Pilares.
