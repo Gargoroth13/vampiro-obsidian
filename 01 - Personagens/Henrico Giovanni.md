@@ -1,5 +1,5 @@
 > [!tip] [[Henrico Giovanni — Ficha V5|Abrir ficha jogável de Henrico · V5 e regras da mesa]]
-> Consultar para valores atuais, especializações e decisões pendentes. A ficha de 23/11 abaixo preserva o período mortal.
+> Para as rolagens vigentes, consultar [[Henrico Giovanni — Ficha V5#Testes com d10]]. Bônus e testes antigos de d20 abaixo são históricos. A ficha de 23/11 abaixo preserva o período mortal.
 
 ## Perfil confirmado pelo jogador · [[Henrico Giovanni — Ficha V5#Perfil ao Abraço|Ficha V5]]
 
@@ -279,7 +279,7 @@ Somente o jogador controla decisões, intenções, falas e ações voluntárias 
 - Não inventar habilidades, dinheiro, equipamentos, perícias ou idiomas não demonstrados. Onde a aptidão é plausível mas incerta, cabe teste ou investigação narrativa.
 - Depois do último salve houve piquenique com Isabella e visita ao Sepulcro com Lorenzo (o Doutor), mas não foram fornecidos resultados; **ficha aguarda atualização desses acontecimentos**.
 
-### Sistema de testes de ação — d20 narrativo (regra caseira da crônica)
+### Sistema de testes de ação — d20 narrativo (histórico, substituído pelos d10 da V5)
 - **Não é o sistema oficial de Vampiro: A Máscara**, que tradicionalmente usa conjuntos de d10. Por escolha do jogador, esta crônica adota testes narrativos com **um d20**.
 - O Narrador identifica intenção e método; decide primeiro se a ação é **automática**, **incerta porém possível**, ou **impossível nas circunstâncias**.
 - Ações triviais ou sem risco significativo acontecem sem dado. Ações impossíveis fracassam narrativamente, **sem rolagem** e sem tornar impossível em possível com 20 natural.
