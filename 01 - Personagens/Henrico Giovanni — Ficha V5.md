@@ -153,10 +153,18 @@ Os defeitos são interpretativos. O jogador decide em quem confiar, o que revela
 
 ### Antecedentes e linhagem
 
-| Vantagem | Grau | Detalhes a confirmar |
+| Vantagem | Grau | Detalhes |
 |---|---|---|
-| Antecedentes | ___ | Recursos, contatos, aliados, refúgio e status |
+| Recursos | ●●●●● | Patrimônio pessoal estimado em R$ 100 milhões, pela escala da mesa. |
+| Demais antecedentes | ___ | Contatos, aliados, refúgio e status a definir |
 | Conhecimentos de linhagem | ___ | ______ |
+
+#### Recursos pessoais
+
+- **Renda regular** de cerca de R$ 50 mil por mês pelos negócios familiares. Com despesas pessoais praticamente nulas, Henrico consegue investir quase toda essa renda.
+- **Renda adicional** do hotel de estrada em Sorocaba e participação nos resultados dos negócios que organizou para o tio [[Aldo Giovanni]]. Valores, periodicidade e eventual participação societária em cada negócio seguem em aberto.
+- **Imóveis próprios** adquiridos com dinheiro de Henrico, incluindo a cobertura na Avenida Paulista e o hotel em Sorocaba. Ambos integram a estimativa patrimonial.
+- **Liquidez** a definir. O patrimônio pessoal é separado dos recursos da família Giovanni. Qualquer aporte no Liminalis depende de decisão em jogo.
 
 **Relações estabelecidas** · Isabella Moretti, companheira · Ottavia, senhora e tutora · Lorenzo, amigo, mentor e parceiro no projeto Liminalis · Roberto, pai · Aldo, tio. Os três Pilares estão indicados em [[#Convicções e Pilares]]. Vínculos pessoais não conferem pontos automáticos em Antecedentes.
 
