@@ -1,3 +1,6 @@
+> [!info] Rolagens atuais · [[Henrico Giovanni — Ficha V5#Testes com d10]]
+> Usar as reservas da V5. As entradas abaixo preservam as cenas e a adaptação de d20 da época. Resiliência agora acrescenta Fortitude à Vitalidade. Sentidos Aguçados usa a reserva sensorial da ficha.
+
 # Aprendizado 30/11
 Animalismo1 Sentir a Besta: 02h27 Henrico aprende gratuito, percepção predatória/hostilidade/medo/proximidade frenesi, não mente/controle; Subjugar Besta apenas Ottavia, exige estudo futuro. Frenesi ira induzido 02h43–44 com consciência mas perda de controle corporal, subjugação e testes recuperam, promessa jamais repetir. Repouso diurno compulsório, corpo pesado e pensamento lento, não sono mortal; Henrico resistiu até 05h19 após nascer 05h11, Fortitude só não remove limitação. Sentidos Aguçados gratuito conforme adaptação, seletividade e risco sobrecarga; fala de Henrico a Isa sobre vitae não altera mecânica. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
 
