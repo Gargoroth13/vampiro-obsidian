@@ -102,6 +102,21 @@ Consultar [[Necromancia]] para custos, preparo e resultados. **Em pesquisa** · 
 
 ## Humanidade e vínculos
 
+### Limites morais definidos pelo jogador
+
+Henrico considera a violência uma ferramenta para circunstâncias excepcionais. Usá-la pouco o incomoda quando vê motivo para isso. Há dois limites que manteria mesmo em benefício dos Giovanni. Jamais machucaria uma criança e jamais machucaria alguém por diversão.
+
+**Respostas a situações hipotéticas, fora de cena.** Servem de referência para a discussão da ficha. O jogador decide como Henrico age em cada cena.
+
+- **Testemunha inocente.** Recusaria matar alguém apenas por ter presenciado uma operação criminosa, mesmo diante de risco significativo para a família.
+- **Desconhecido em perigo.** Arriscaria a própria segurança para ajudar se o risco fosse baixo. Se fosse muito alto, recusaria. Os casos intermediários dependem das circunstâncias.
+- **Ameaça a Isabella.** Seria capaz de torturar por vingança quem a tivesse ameaçado, mesmo depois de neutralizar essa pessoa.
+- **Morte acidental durante a alimentação.** A morte de um doador inocente o abalaria. Ainda assim, ocultaria o corpo e guardaria segredo.
+
+Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]]. Humanidade, Máculas, Convicções e Pilares ainda estão em discussão.
+
+### Convicções e Pilares
+
 | Convicção do jogador | Pilar humano correspondente | Relação e risco |
 |---|---|---|
 | __________ | __________ | __________ |
