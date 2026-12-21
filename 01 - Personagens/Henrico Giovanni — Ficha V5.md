@@ -86,13 +86,13 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 
 | Disciplina | Nível | Poder aprendido | Uso na mesa |
 |---|---|---|---|
-| Oblívio | ●●○○○ | Visão do Oblívio · segundo poder a escolher e aprender | Livre. Perceber manifestações, vestígios e âncoras conforme o treino |
+| Oblívio | ●●○○○ | Visão do Oblívio · *Where the Veil Thins* (escolhido, aprendizado pendente) | Livre. Perceber manifestações, vestígios e âncoras conforme o treino |
 | Auspício | ●○○○○ | Sentidos Aguçados | Livre. Foco sensorial, risco de sobrecarga. +2 situacional na leitura corporal já praticada |
 | Fortitude | ●○○○○ | Resiliência | Passivo. +2 resistência física no d20. Não adicionar Vitalidade em duplicidade |
 | Animalismo | ●○○○○ | Sentir a Besta | Livre. Percepção da natureza predatória e estado da Besta, sem controle mental |
 | __________ | ○○○○○ | __________ | __________ |
 
-**Total confirmado** · 5 pontos de Disciplina aplicados e 4 poderes conhecidos. O avanço de Oblívio para 2 inclui uma escolha pendente de nível 1 ou 2, sem custo adicional de XP. As linhas vazias não concedem pontos. Afinidade, observação e acesso a livros não representam aquisição.
+**Total confirmado** · 5 pontos de Disciplina aplicados e 4 poderes conhecidos. O jogador escolheu *Where the Veil Thins* como poder de Oblívio 2. O poder ficará disponível após o aprendizado em cena. As linhas vazias não concedem pontos. Afinidade, observação e acesso a livros não representam aquisição.
 
 ### Cerimônias de Oblívio
 
@@ -136,7 +136,7 @@ Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]
 >
 > Henrico guarda essa ambição para si. Nenhum outro personagem conhece sua dimensão. Conhecer um projeto ou presenciar um gesto de Henrico revela apenas aquela parte. Cabe ao jogador decidir se algum dia ele confidenciará esse desejo a alguém.
 
-**Desejo atual** · Aprender a atravessar o Manto. A travessia ainda não foi aprendida. O desejo não determina qual poder, método ou mestre Henrico escolherá.
+**Desejo atual** · Aprender a atravessar o Manto. *Where the Veil Thins* permitirá avaliar a densidade local do Manto. A travessia continua por aprender.
 
 **Princípios da crônica** ______
 
@@ -262,7 +262,7 @@ A influência mede o que Henrico consegue mobilizar pessoalmente em cada área. 
 | 30/11 | Saldo inicial | Inclui o histórico até a adoção das regras. Quatro Disciplinas em 1 e quatro cerimônias preservadas sem cobrança retroativa. | +15 | 15 |
 | 30/11 | Oblívio 1 → 2 | Prática geral cumprida. Avanço aprovado fora de cena, 5 × 2 XP. | −10 | 5 |
 
-**Escolha pendente** · O jogador ainda escolherá e aprenderá o poder incluído em Oblívio 2. Pelo catálogo e pelos requisitos atuais, pode escolher *Where the Veil Thins*, *Shadow Cast*, *Ashes to Ashes*, *Binding Fetter* ou *Shadow Cloak*. Não cobrar novamente por essa escolha. Nenhuma cerimônia adicional foi aprendida. A travessia do Manto continua como Desejo.
+**Escolha confirmada** · *Where the Veil Thins* (Onde o Manto se Adelgaça) está incluído nos 10 XP do avanço. Falta aprendê-lo em cena. A escolha não consome XP adicionais nem exige rolagem. Nenhuma cerimônia adicional foi adquirida.
 
 ### Ganho de XP na mesa
 
@@ -308,7 +308,7 @@ Referência do jogador · 23 poderes de *List of available powers.txt*. Os nomes
 | 2 | Fatal Prediction | Auspício ●● | 1d10 | Pendente |
 | 2 | Fatal Precognition | Auspício ●● | 1d10 | Pendente |
 | 2 | Shadow Cast | — | 1d10 | Pendente |
-| 2 | Where the Veil Thins | — | 1d10 | Pendente |
+| 2 | Where the Veil Thins | — | 1d10 | **Escolhido · a aprender** |
 | 3 | Aura of Decay | — | 1d10 | Pendente |
 | 3 | Passion Feast | Fortitude ●● | Livre | Pendente |
 | 3 | Shadow Perspective | — | 1d10 | Pendente |
@@ -324,4 +324,6 @@ Referência do jogador · 23 poderes de *List of available powers.txt*. Os nomes
 | 5 | Tenebrous Avatar | — | 2d10 | Pendente |
 | 5 | Withering Spirit | — | 2d10 + Máculas | Pendente |
 
-*Binding Fetter* não foi comprado separadamente. A percepção de âncoras praticada com Visão do Oblívio e as cerimônias já aprendidas seguem a adaptação da crônica. *Where the Veil Thins* é uma opção de nível 2 ligada ao estudo do Manto, ainda sem escolha do jogador.
+*Binding Fetter* não foi comprado separadamente. A percepção de âncoras praticada com Visão do Oblívio e as cerimônias já aprendidas seguem a adaptação da crônica.
+
+**Onde o Manto se Adelgaça** (*Where the Veil Thins*, Oblívio 2). Após o aprendizado, permite avaliar a densidade do Manto na área por um turno. A ativação exige um Despertar do Sangue. Teste de referência de Inteligência + Oblívio. O poder não permite atravessar o Manto.
