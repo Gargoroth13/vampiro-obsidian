@@ -9,7 +9,7 @@
 |---|---|---|
 | **Clã** Hecata · família Giovanni | **Geração** 6ª | **Jogador** Henrique |
 | **Senhora** [[Ottavia Giovanni]] | **Potência** ●●●○○ ○○○○○ | **Abraço** 29/11/2026, São Paulo |
-| **Conceito** Espírito renascentista | **Tipo de predador** a definir | **Refúgio atual** palacete de Ottavia durante a tutela |
+| **Conceito** Espírito renascentista | **Tipo de predador** Em desenvolvimento | **Refúgio atual** palacete de Ottavia durante a tutela |
 
 ## Perfil ao Abraço
 
@@ -23,6 +23,12 @@
 **Talentos naturais.** Henrico aprende com facilidade excepcional e consegue acompanhar várias tarefas ao mesmo tempo. Seu espírito renascentista se manifesta na curiosidade por muitas áreas e na facilidade de relacionar assuntos diferentes.
 
 Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
+
+## Alimentação
+
+**Preferência atual.** Henrico prefere beber sangue fresco servido em taça a se alimentar diretamente. Para ele, o consentimento de quem fornece o sangue é dispensável, sobretudo quando se trata de criminosos e inimigos da família Giovanni.
+
+**Tipo de predador em aberto.** O jogador quer descobrir o padrão de caça de Henrico ao longo da crônica. Cada decisão de alimentação cabe ao jogador. Nenhum benefício ou defeito de Tipo de Predador foi aplicado.
 
 ## Estado
 
