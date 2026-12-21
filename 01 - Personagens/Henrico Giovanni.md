@@ -1,3 +1,6 @@
+> [!tip] [[Henrico Giovanni — Ficha V5|Abrir ficha jogável de Henrico · V5 e regras da mesa]]
+> Consultar para valores atuais e distribuição pendente. A ficha de 23/11 abaixo preserva o período mortal.
+
 # PRIORIDADE — 30/11/2026 21h45 (ficção)
 **Henrico Giovanni: Hecata/Giovanni 6ª, PS3, Fome 2/5, Rubor inativo, Auspício inativo, Visão do Oblívio último estado ativo (não encerrou explicitamente), sem ferimento relevante ou frenesi atual, Laço Ottavia 1/3 desde 02h19**, não repetir vitae direta até completa dissipação. Oblívio 1 Visão do Oblívio; quatro cerimônias nível 1: Dominar o Receptáculo, Convocar Espírito, **Proteção contra Espíritos e Sigillum Vinculi (Selo do Vínculo)**. Auspício 1 Sentidos Aguçados, Fortitude 1 Resiliência, Animalismo 1 Sentir a Besta; Surto +3 PS3, regeneração Rouse, marcial/piano +3. Manipulação experimental de falhas de proteções sob orientação, não poder separado ou garantia de sucesso. Ficha completa/Humanidade pendentes.
 **Retomada:** segunda 30/11 21h45, câmara ritualística palacete Higienópolis, 23°C parcialmente nublado. Ottavia camisa vinho, calça escura, coque baixo, apagou velas, abriu porta, aguarda Henrico; última fala “Traga seu grimório, querido. Podemos guardá-lo na biblioteca por enquanto.” Henrico ainda não a seguiu; grimório devolvido às 21h44; chave Adelaide devolvida 20h30, localização exata após isso não declarada (em sua posse). Adelaide despedida, selo ativo e testado. Não antecipar nova ação.
@@ -184,7 +187,7 @@ A frase de Lorenzo — “Princípios não são testados quando mantê-los é co
 Somente o jogador controla decisões, intenções, falas e ações voluntárias de Henrico. Ambição, dinheiro ou proximidade familiar não conferem sucesso automático nem autoridade sobre NPCs. Relato novo, ainda parcial: depois do último registro houve piquenique com Isabella; Henrico voltou ao Sepulcro com Lorenzo, também chamado 'o Doutor', para explorar e entender acontecimentos. Não há detalhes confirmados do piquenique, datas exatas, achados da exploração ou cena atual; não inventá-los.
 
 
-## Ficha jogável — Henrico Giovanni (referência do jogador)
+## Ficha jogável — Henrico Giovanni (registro histórico de 23/11)
 
 > Esta seção é a ficha de RPG do protagonista, acessível ao jogador, sem spoilers. É a fonte central para capacidades, equipamento e recursos. Reavaliar e atualizar conforme o jogo, sem atribuir habilidades retroativamente. Estado baseado nos registros disponíveis até 23/11/2026; acontecimentos posteriores ainda podem não estar documentados.
 
