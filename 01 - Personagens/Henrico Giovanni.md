@@ -1,5 +1,13 @@
 > [!tip] [[Henrico Giovanni — Ficha V5|Abrir ficha jogável de Henrico · V5 e regras da mesa]]
-> Consultar para valores atuais e distribuição pendente. A ficha de 23/11 abaixo preserva o período mortal.
+> Consultar para valores atuais, especializações e decisões pendentes. A ficha de 23/11 abaixo preserva o período mortal.
+
+## Perfil confirmado pelo jogador · [[Henrico Giovanni — Ficha V5#Perfil ao Abraço|Ficha V5]]
+
+Henrico tinha **28 anos** quando foi Abraçado, em 29/11/2026. Mede **1,92 m** e pesa cerca de **95 kg**. É forte, de musculatura discreta e relativamente magro, com um pouco de barriga que atribui às massas. É belo, de olhos muito pretos, barba rala à italiana e cabelo com corte lateral.
+
+Fala **português, inglês e italiano**. Tem facilidade excepcional para aprender e grande capacidade de lidar com várias tarefas ao mesmo tempo. O jogador descreve seu **espírito renascentista** como um gosto por saber um pouco de tudo. Os graus de domínio em cada área estão na ficha.
+
+Esta definição prevalece sobre as lacunas das revisões históricas. O relógio que recebeu de Roberto aos 18 anos continua parte de sua história.
 
 # PRIORIDADE — 30/11/2026 21h45 (ficção)
 **Henrico Giovanni: Hecata/Giovanni 6ª, PS3, Fome 2/5, Rubor inativo, Auspício inativo, Visão do Oblívio último estado ativo (não encerrou explicitamente), sem ferimento relevante ou frenesi atual, Laço Ottavia 1/3 desde 02h19**, não repetir vitae direta até completa dissipação. Oblívio 1 Visão do Oblívio; quatro cerimônias nível 1: Dominar o Receptáculo, Convocar Espírito, **Proteção contra Espíritos e Sigillum Vinculi (Selo do Vínculo)**. Auspício 1 Sentidos Aguçados, Fortitude 1 Resiliência, Animalismo 1 Sentir a Besta; Surto +3 PS3, regeneração Rouse, marcial/piano +3. Manipulação experimental de falhas de proteções sob orientação, não poder separado ou garantia de sucesso. Ficha completa/Humanidade pendentes.
