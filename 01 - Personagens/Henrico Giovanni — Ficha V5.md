@@ -23,7 +23,7 @@
 | Rubor da Vida | Inativo | Auspício inativo. Último estado da Visão do Oblívio registrado como ativo |
 | Maldição | Mordida dolorosa | Intensidade mecânica a pactuar |
 
-**Regra atual da mesa.** Ações incertas usam d20 do jogador, com dificuldade secreta definida antes do resultado. Despertar do Sangue usa d10, com aumento de 1 na Fome em 1–5 e sucesso em 6–10. Surto de Sangue +3 mediante Despertar. Regeneração também exige Despertar. Atributos, perícias e especializações não se somam automaticamente aos modificadores atuais.
+**Regra atual da mesa.** Ações incertas usam d20 do jogador, com dificuldade secreta definida antes do resultado. Despertar do Sangue usa d10, com aumento de 1 na Fome em 1–5 e sucesso em 6–10. Surto de Sangue +3 mediante Despertar. Regeneração também exige Despertar. A conversão de atributos e perícias para o d20 continua pendente. Para o bônus de +1, ver [[#Especializações]].
 
 ## Atributos
 
@@ -53,15 +53,15 @@
 
 **58 pontos** · Físicas 17 · Sociais 21 · Mentais 20.
 
-### Especializações em avaliação
+### Especializações
 
-| Grupo | Propostas para a mesa |
+| Grupo | Perícias e especializações confirmadas |
 |---|---|
 | Físicas | Briga (boxe) · Atletismo (rúgbi) · Armas de fogo (pistolas) |
 | Sociais | Performance (piano) · Persuasão (negociação) · Etiqueta (alta sociedade) |
 | Mentais | Ciência (engenharia) · Investigação (pesquisa documental) · Ocultismo (necromancia) |
 
-O bônus de +3 no d20 para piano e experiência marcial permanece em vigor. Nenhum bônus adicional foi aplicado.
+**Nove especializações confirmadas.** A especialização concede **+1 adicional no d20** quando se aplica diretamente à ação. O narrador indica a especialização antes da rolagem. O bônus vigente de +3 para piano e experiência marcial permanece. Por exemplo, tocar piano recebe +3 pela experiência e +1 pela especialização, totalizando +4. A especialização em boxe não se aplica a uma chave de jiu-jítsu. Na futura conversão, evitar contar a mesma experiência duas vezes.
 
 ## Disciplinas
 
