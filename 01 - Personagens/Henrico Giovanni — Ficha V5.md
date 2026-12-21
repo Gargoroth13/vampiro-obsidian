@@ -247,18 +247,51 @@ A influência mede o que Henrico consegue mobilizar pessoalmente em cada área. 
 
 | XP recebidos | XP gastos | Saldo disponível | Modelo escolhido |
 |---|---|---|---|
-| A apurar | A apurar | Indefinido | C · XP e aprendizado em jogo |
+| 15 | 0 | **15 XP** | C · XP e aprendizado em jogo |
 
 **Modelo híbrido aprovado.** Para desenvolver uma capacidade, Henrico precisa reunir a experiência necessária e demonstrar como aprendeu. Treino, pesquisa própria, orientação e uso em situações reais podem justificar o avanço. O jogador escolhe o que desenvolver e quando gastar XP.
 
 **Ritmo.** Aproveitar o que já foi demonstrado em cena. Uma mesma cena pode render XP e satisfazer o requisito de aprendizado. Se faltar algo, indicar ao jogador qual é a lacuna concreta. Resumir a prática repetitiva e reservar a interpretação detalhada para descobertas, decisões e riscos relevantes. O jogador continua decidindo como empregar o tempo de Henrico. Aplicar [[#Qualidades|Aprendizado excepcional]] quando pertinente.
 
-**Base e decisões pendentes.** As aquisições atuais ficam preservadas sem cobrança retroativa. Saldo inicial, ritmo de ganho, custos e regras para poderes adicionais e pesquisas inéditas ainda serão definidos. A referência anterior para Disciplinas é 5 × novo nível para as do clã e 7 × novo nível para as demais, com um poder por avanço. Cerimônias são aprendidas à parte.
+**Acompanhamento pelo narrador.** Controlar o saldo, calcular os custos e avisar quando surgir uma oportunidade de evolução. Mostrar ao jogador apenas as opções pertinentes, com efeitos e requisitos, no momento da escolha. Ele pode guardar os XP. Nenhum gasto ou escolha de poder é automático.
+
+### Registro de experiência
 
 | Data | Aquisição ou meta | Treino e condição | XP ± | Saldo |
 |---|---|---|---|---|
-| 30/11 | Base confirmada | Quatro Disciplinas em 1 e quatro cerimônias | — | Em aberto |
-| ____ | ____ | ____ | ____ | ____ |
+| 30/11 | Saldo inicial | Inclui o histórico até a adoção das regras. Quatro Disciplinas em 1 e quatro cerimônias preservadas sem cobrança retroativa. | +15 | 15 |
+
+**Oportunidade disponível** · Henrico já cumpriu o requisito de prática geral para Oblívio 2. O avanço custa 10 XP e exige escolher e aprender o poder correspondente. Oblívio continua em 1. A travessia do Manto permanece como Desejo.
+
+### Ganho de XP na mesa
+
+| Acontecimento | XP |
+|---|---|
+| Conclusão de cena significativa | 3 |
+| Descoberta relevante | +1 |
+| Superação de desafio excepcional | +2 |
+| Conclusão de objetivo importante | +3 |
+| Conclusão de arco narrativo | +5 |
+| Realização do Desejo atual | +2 |
+| Desenvolvimento de conhecimento original | +3 |
+
+Bônus cumulativos quando justificados. Cenas sociais, familiares, românticas, políticas e investigativas e falhas que tragam aprendizado também contam. A referência de ritmo é de 8 a 15 XP por noite ativa, com possibilidade de ultrapassar essa faixa.
+
+### Custos da mesa
+
+| Avanço | XP |
+|---|---|
+| Atributo | 5 × novo nível |
+| Perícia | 3 × novo nível |
+| Especialização | 3 |
+| Disciplina de clã | 5 × novo nível |
+| Disciplina fora do clã | 7 × novo nível |
+| Poder adicional | 3 × nível do poder |
+| Cerimônia | 3 × nível da cerimônia |
+| Qualidade adquirível | 3 por ponto |
+| Potência de Sangue | 10 × novo nível, respeitando limites e condições |
+
+Cada avanço de Disciplina inclui um poder do novo nível ou inferior que satisfaça os requisitos. Outros poderes até o nível adquirido podem ser aprendidos com treino e XP, sem consumir escolhas futuras. Cerimônias são aprendidas à parte. A pesquisa original pode levar a novos poderes e cerimônias e, quando plausível, substituir um tutor. Antecedentes como Recursos, Aliados, Contatos e Influência podem evoluir em jogo sem cobrança automática de XP.
 
 ## Catálogo de Oblívio
 
