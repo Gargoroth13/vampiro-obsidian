@@ -16,49 +16,52 @@
 | Marcador | Valor | Observação |
 |---|---|---|
 | Fome | ◆◆◇◇◇　2/5 | Sem frenesi atual |
-| Vitalidade | ___ / ___ | Sem dano registrado. Base V5 sugerida = Vigor + 3 |
-| Força de Vontade | ___ / ___ | Base V5 sugerida = Compostura + Determinação |
+| Vitalidade | 6 / 6 | Vigor 3 + 3. Sem dano registrado. |
+| Força de Vontade | 7 / 7 | Compostura 3 + Determinação 4 |
 | Humanidade | □□□□□ □□□□□　___ / 10 | Valor e Máculas pendentes |
 | Laço com Ottavia | ●○○　1/3 | Primeiro gole em 30/11 às 02h19. Evitar nova ingestão direta enquanto houver efeito |
 | Rubor da Vida | Inativo | Auspício inativo. Último estado da Visão do Oblívio registrado como ativo |
 | Maldição | Mordida dolorosa | Intensidade mecânica a pactuar |
 
-**Regra atual da mesa.** Ações incertas usam d20 do jogador, com dificuldade secreta definida antes do resultado. Despertar do Sangue usa d10, com aumento de 1 na Fome em 1–5 e sucesso em 6–10. Surto de Sangue +3 mediante Despertar. Regeneração também exige Despertar. Os valores de ficha ainda em discussão não se somam aos modificadores atuais.
+**Regra atual da mesa.** Ações incertas usam d20 do jogador, com dificuldade secreta definida antes do resultado. Despertar do Sangue usa d10, com aumento de 1 na Fome em 1–5 e sucesso em 6–10. Surto de Sangue +3 mediante Despertar. Regeneração também exige Despertar. Atributos, perícias e especializações não se somam automaticamente aos modificadores atuais.
 
 ## Atributos
 
-*Para preencher no Obsidian, substitua ○ por ●. Campos totalmente vazios ainda não foram avaliados. Para registrar zero após a distribuição, escreva 0. Os orçamentos abaixo são referências de criação V5, sujeitos à decisão da mesa.*
+**Modelo C · Reconstrução narrativa.** Os valores refletem o histórico de Henrico até a segunda noite. Cada ● vale um ponto. Uma fileira de círculos vazios nestas duas tabelas indica zero.
 
 | Físicos | Sociais | Mentais |
 |---|---|---|
-| Força　○○○○○ | Carisma　○○○○○ | Inteligência　○○○○○ |
-| Destreza　○○○○○ | Manipulação　○○○○○ | Raciocínio　○○○○○ |
-| Vigor　○○○○○ | Compostura　○○○○○ | Determinação　○○○○○ |
+| Força　●●●○○ | Carisma　●●●●○ | Inteligência　●●●●○ |
+| Destreza　●●●○○ | Manipulação　●●○○○ | Raciocínio　●●●○○ |
+| Vigor　●●●○○ | Compostura　●●●○○ | Determinação　●●●●○ |
 
-Distribuição sugerida · um 4, três 3, quatro 2 e um 1. Total de 22 pontos. Conferência ___ / 22.
+**29 pontos** · Físicos 9 · Sociais 9 · Mentais 11.
 
 ## Perícias
 
 | Físicas | Sociais | Mentais |
 |---|---|---|
-| Armas brancas　○○○○○ | Empatia com animais　○○○○○ | Acadêmicos　○○○○○ |
-| Armas de fogo　○○○○○ | Etiqueta　○○○○○ | Ciência　○○○○○ |
-| Atletismo　○○○○○ | Intimidação　○○○○○ | Finanças　○○○○○ |
-| Briga　○○○○○ | Liderança　○○○○○ | Investigação　○○○○○ |
-| Condução　○○○○○ | Manha　○○○○○ | Medicina　○○○○○ |
-| Furtividade　○○○○○ | Performance　○○○○○ | Ocultismo　○○○○○ |
-| Ladroagem　○○○○○ | Persuasão　○○○○○ | Percepção　○○○○○ |
-| Ofícios　○○○○○ | Subterfúgio　○○○○○ | Política　○○○○○ |
-| Sobrevivência　○○○○○ | Perspicácia　○○○○○ | Tecnologia　○○○○○ |
+| Armas brancas　●○○○○ | Empatia com animais　○○○○○ | Acadêmicos　●●○○○ |
+| Armas de fogo　●●●○○ | Etiqueta　●●●○○ | Ciência　●●●○○ |
+| Atletismo　●●●○○ | Intimidação　●●○○○ | Finanças　●●○○○ |
+| Briga　●●●○○ | Liderança　●●○○○ | Investigação　●●●○○ |
+| Condução　●●○○○ | Manha　●●○○○ | Medicina　●○○○○ |
+| Furtividade　●●○○○ | Performance　●●●●○ | Ocultismo　●●●○○ |
+| Ladroagem　●○○○○ | Persuasão　●●●○○ | Percepção　●●○○○ |
+| Ofícios　●●○○○ | Subterfúgio　●●○○○ | Política　●○○○○ |
+| Sobrevivência　○○○○○ | Perspicácia　●●●○○ | Tecnologia　●●●○○ |
 
-**Escolher um perfil de referência** antes de distribuir. O restante fica em zero após confirmação.
+**58 pontos** · Físicas 17 · Sociais 21 · Mentais 20.
 
-- [ ] Generalista · uma perícia em 3, oito em 2, dez em 1
-- [ ] Equilibrado · três em 3, cinco em 2, sete em 1
-- [ ] Especialista · uma em 4, três em 3, três em 2, três em 1
+### Especializações em avaliação
 
-**Especialidades a avaliar**　Performance (piano) · Briga (boxe) · Ocultismo (necromancia) · outra ______.
-Na campanha, piano e experiência marcial já têm +3 no d20. O violino e o estudo informal de medicina são antecedentes narrados, sem graduação atribuída. Conferir também a experiência em investigação, negociação, condução e pesquisa antes de fechar a distribuição.
+| Grupo | Propostas para a mesa |
+|---|---|
+| Físicas | Briga (boxe) · Atletismo (rúgbi) · Armas de fogo (pistolas) |
+| Sociais | Performance (piano) · Persuasão (negociação) · Etiqueta (alta sociedade) |
+| Mentais | Ciência (engenharia) · Investigação (pesquisa documental) · Ocultismo (necromancia) |
+
+O bônus de +3 no d20 para piano e experiência marcial permanece em vigor. Nenhum bônus adicional foi aplicado.
 
 ## Disciplinas
 
