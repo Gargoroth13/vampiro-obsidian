@@ -9,7 +9,7 @@
 |---|---|---|
 | **Clã** Hecata · família Giovanni | **Geração** 6ª | **Jogador** Henrique |
 | **Senhora** [[Ottavia Giovanni]] | **Potência** ●●●○○ ○○○○○ | **Abraço** 29/11/2026, São Paulo |
-| **Conceito** Espírito renascentista | **Tipo de predador** a definir | **Refúgio** estadia no palacete de Ottavia |
+| **Conceito** Espírito renascentista | **Tipo de predador** a definir | **Refúgio atual** palacete de Ottavia durante a tutela |
 
 ## Perfil ao Abraço
 
@@ -156,7 +156,8 @@ Os defeitos são interpretativos. O jogador decide em quem confiar, o que revela
 | Vantagem | Grau | Detalhes |
 |---|---|---|
 | Recursos | ●●●●● | Patrimônio pessoal estimado em R$ 100 milhões, pela escala da mesa. |
-| Demais antecedentes | ___ | Contatos, aliados, refúgio e status a definir |
+| Refúgio próprio | A avaliar | [[Henrico Giovanni#Cobertura na Avenida Paulista|Cobertura duplex de luxo na Paulista]], com elevador privativo, piscina e vista panorâmica. Vedação solar prevista na reforma. |
+| Demais antecedentes | ___ | Contatos, aliados e status a definir |
 | Conhecimentos de linhagem | ___ | ______ |
 
 #### Recursos pessoais
