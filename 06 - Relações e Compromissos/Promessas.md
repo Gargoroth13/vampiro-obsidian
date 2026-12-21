@@ -1,3 +1,13 @@
+## 30/11 · Até 22h29 · Biblioteca
+
+- **Ottavia a Henrico** · Acompanhar a primeira expedição às Terras das Sombras quando ele estiver preparado. Reservar algumas noites para os dois e seus grimórios. Ainda sem data. Antes disso, compreender o Manto, as aparições, a proteção espiritual e o retorno.
+- **Sorano** · Pedido de cópia offline quando o restante das fotos puder ser recuperado. Nenhuma entrega ou prazo assumido. A tutela continua.
+- **Alimentação** · Previsão de chegada por volta de 22h40. Sem ato de alimentação ou decisão do jogador. Preservar também o limite pessoal aceito por Ottavia, conforme a nota reservada.
+
+[[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]]
+
+---
+
 ## 21h45–21h49 — Biblioteca particular
 Henrico toma mão de Ottavia e a segue. Ela fecha câmara, sobe escadas, abre estante fechada na biblioteca; volumes 1492, 1461, 1447 mencionados. Retira primeiro grimório sobrevivente 1438, pequeno, couro escuro, pergaminho original, reencadernado 1783. Inscrição Ottavia Giovanni / Venetia, Anno Domini MCDXXXVIII / Mortui quoque magistri nostri sunt (Os mortos também são nossos mestres); Augustus achava sentimental. Desenhos anatômicos, vínculos e objetos funerários, duas caligrafias. Jovem Ottavia confundia valor material e resistência do vínculo; Augustus anotou Il valore dell'oro non è il valore del ricordo. Henrico ri levemente e diz que até os melhores começam de algum lugar. Ela brinca sobre idade, admite impaciência; primeira convocação bem-sucedida exigiu quase semana de preparo, desenho caixa madeira, Augustus escreveu “Finalmente. Agora aprenda a escutar antes de fazer perguntas.” Ressentiu-se três noites; hoje escreveria igual. Valor atual também memorial. Empresta volume durante estadia, pede não retirar folhas soltas, algumas anteriores ao volume. Passagens pessoais datadas 1438–1442, exercícios, discussões Augustus, observações Giovanni. Conteúdo adicional ainda não lido nem definido. Último estado: livro aberto à disposição de Henrico, Ottavia sentada ao lado, aguarda sua exploração; não agir por jogador. 23°C parcialmente nublado. Nenhum novo poder, Rouse, dano ou mudança de Fome. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
 

@@ -1,3 +1,13 @@
+## Biblioteca de Ottavia · 30/11 até 22h29
+
+**Grimório de 1438** · Empréstimo durante a tutela. Henrico leu a entrada veneziana de 17/09/1438 sobre a fita de linho azul e as anotações sobre vínculos. Demais páginas ainda por explorar. Preservar as folhas soltas.
+
+**Fotos de Sorano** · Segundo Henrico, fotografou três ou quatro volumes aos 18 anos. Na biblioteca, consultou o OneDrive pelo tablet oferecido por Ottavia. Uma página relevante localizada, “Carna’s Rebellion — 9”, do diário de Beckett. A anotação sobre Jacob e Esaú tem inicial “A”, sem autoria confirmada. Os outros arquivos possivelmente estão no computador na casa de Aldo. Sem transferência de conjunto, senha ou permissão geral presumida.
+
+**Volume azul-escuro** · Ottavia o consultou e guardou na estante alta. Não houve entrega. [[Sessão — Segunda noite vampírica (30-11-2026)]]
+
+---
+
 ## 21h45–21h49 — Biblioteca particular
 Henrico toma mão de Ottavia e a segue. Ela fecha câmara, sobe escadas, abre estante fechada na biblioteca; volumes 1492, 1461, 1447 mencionados. Retira primeiro grimório sobrevivente 1438, pequeno, couro escuro, pergaminho original, reencadernado 1783. Inscrição Ottavia Giovanni / Venetia, Anno Domini MCDXXXVIII / Mortui quoque magistri nostri sunt (Os mortos também são nossos mestres); Augustus achava sentimental. Desenhos anatômicos, vínculos e objetos funerários, duas caligrafias. Jovem Ottavia confundia valor material e resistência do vínculo; Augustus anotou Il valore dell'oro non è il valore del ricordo. Henrico ri levemente e diz que até os melhores começam de algum lugar. Ela brinca sobre idade, admite impaciência; primeira convocação bem-sucedida exigiu quase semana de preparo, desenho caixa madeira, Augustus escreveu “Finalmente. Agora aprenda a escutar antes de fazer perguntas.” Ressentiu-se três noites; hoje escreveria igual. Valor atual também memorial. Empresta volume durante estadia, pede não retirar folhas soltas, algumas anteriores ao volume. Passagens pessoais datadas 1438–1442, exercícios, discussões Augustus, observações Giovanni. Conteúdo adicional ainda não lido nem definido. Último estado: livro aberto à disposição de Henrico, Ottavia sentada ao lado, aguarda sua exploração; não agir por jogador. 23°C parcialmente nublado. Nenhum novo poder, Rouse, dano ou mudança de Fome. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
 

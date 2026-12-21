@@ -37,3 +37,45 @@
 
 ## 21h45–21h49 — Biblioteca particular
 Henrico toma mão de Ottavia e a segue. Ela fecha câmara, sobe escadas, abre estante fechada na biblioteca; volumes 1492, 1461, 1447 mencionados. Retira primeiro grimório sobrevivente 1438, pequeno, couro escuro, pergaminho original, reencadernado 1783. Inscrição Ottavia Giovanni / Venetia, Anno Domini MCDXXXVIII / Mortui quoque magistri nostri sunt (Os mortos também são nossos mestres); Augustus achava sentimental. Desenhos anatômicos, vínculos e objetos funerários, duas caligrafias. Jovem Ottavia confundia valor material e resistência do vínculo; Augustus anotou Il valore dell'oro non è il valore del ricordo. Henrico ri levemente e diz que até os melhores começam de algum lugar. Ela brinca sobre idade, admite impaciência; primeira convocação bem-sucedida exigiu quase semana de preparo, desenho caixa madeira, Augustus escreveu “Finalmente. Agora aprenda a escutar antes de fazer perguntas.” Ressentiu-se três noites; hoje escreveria igual. Valor atual também memorial. Empresta volume durante estadia, pede não retirar folhas soltas, algumas anteriores ao volume. Passagens pessoais datadas 1438–1442, exercícios, discussões Augustus, observações Giovanni. Conteúdo adicional ainda não lido nem definido. Último estado: livro aberto à disposição de Henrico, Ottavia sentada ao lado, aguarda sua exploração; não agir por jogador. 23°C parcialmente nublado. Nenhum novo poder, Rouse, dano ou mudança de Fome. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
+
+## 21h49–22h29 · O grimório, Sorano e as Terras das Sombras
+
+**30/11/2026, segunda-feira · Biblioteca particular do palacete de Ottavia, Higienópolis · 23 °C, parcialmente nublado.** Continuação de [[Salve — 30-11-2026 21h49, Grimório de 1438]]. Registro consolidado dos trechos recuperados. Os horários abaixo são pontos de referência da cena.
+
+### 21h49 em diante · As lições de Augustus
+
+Henrico lê no primeiro grimório de Ottavia a entrada de Veneza de 17/09/1438. Entre um crucifixo de prata, uma escova de madeira, um anel de ouro e uma fita de linho azul, a jovem Ottavia escolhera o anel. A fita, guardada por 23 anos sob um travesseiro, era a âncora. Há correções de Augustus, entre elas *Quod erat demonstrandum* e *Bene*. A leitura alcança a classificação dos vínculos por amor, ódio, dever, culpa, medo do esquecimento e promessa ainda realizável. Fica a questão das obrigações reais e das que o morto acredita ter. Ottavia conta que atribuíra aos criados o uso e estrago de suas penas. O culpado era Augustus.
+
+Às 21h51, Ottavia descreve o pai de Sangue como um professor culto, curioso, vaidoso e capaz de crueldade. Atribui a escolha dela à inteligência, às perguntas e à disposição para contrariá-lo. Recorda o último encontro dos dois em Veneza, durante três noites em 1984, e o fim da correspondência direta. Buscou respostas sem determinar o paradeiro dele. Torpor voluntário é uma hipótese. As referências à San Michele complicam a interpretação.
+
+Eles conversam sobre Gehenna, torpor, consumo de vitae e diablerie. Henrico traz uma história conhecida por pesquisas próprias em arquivos antigos. Ottavia relaciona o relato a Tremere, Goratrix e Saulot. A disputa por corpos e a persistência de consciências são tradições e possibilidades discutidas. Ottavia desconhece método seguro de eliminar uma consciência assim incorporada.
+
+### Sorano e os livros · por volta das 22h05
+
+Henrico conta a Ottavia que, aos 18 anos, quis impressionar Aldo num dos primeiros serviços na Itália. Em Sorano, seguiu por dois dias um comerciante idoso. Descreve um imóvel de pedra perto do centro, com porta pesada, livros e pergaminhos no porão. Alguns eram trancados. Lembra visitantes noturnos que pareciam desaparecer e que não voltaram durante as noites de vigilância. Interrogou o homem por três dias. O velho não entregou nomes e pediu cuidado com os textos. Após a morte dele, Henrico saiu para enterrá-lo e incendiou o armazém. A causa exata da morte não fica estabelecida neste registro.
+
+Na época, Henrico tratou os textos como fantasia ao falar com Aldo. Fotografou três ou quatro livros inteiros. A ausência durante o enterro deixou aberta a possibilidade de retirada de material antes do incêndio. Nenhuma retirada foi provada. Ottavia o chama de “meu pequeno incendiário”.
+
+Ottavia explica o que entende por *Wassail*, os Inconnu e a busca por Golconda. Conversam sobre as *Revelações da Mãe Sombria*, Lilith, Caim, os Bahari e Beckett, Gangrel dedicado à história. Não presumir que cada tema corresponda a um título integral recuperado.
+
+### A página 9 e a conversa sobre alimentação
+
+Ottavia oferece o tablet. Na consulta ao OneDrive, entre fotos pessoais e registros musicais, Henrico encontra uma única página relevante. Os demais arquivos podem estar no computador na casa de Aldo. Ottavia lê a imagem de “Carna’s Rebellion — 9”, do *Diário do Jyhad de Beckett*. A página trata de Beckett, Mark Decker, do conselho de Milwaukee, de uma ofensiva do Sabá, do desaparecimento de Carna e de uma profecia de Jacob. Uma nota marginal sobre Jacob e Esaú leva a assinatura “A”. A autoria é desconhecida. Ottavia considera que o exemplar possa ser uma compilação posterior. Pede cópia offline quando for possível recuperar o acervo. Sem entrega confirmada, compromisso de data ou autorização para acesso irrestrito aos arquivos pessoais.
+
+Henrico relata o estudo informal de medicina e examina o pulso de Ottavia durante uma demonstração do Rubor da Vida. Eles discutem a variação do pulso, as várias causas possíveis e a influência das emoções no sangue. Às **22h20**, após consultar o celular, Ottavia informa que uma voluntária é esperada em cerca de vinte minutos. O voluntário anterior já havia ido embora. A previsão é **por volta das 22h40**. Até a pausa ninguém confirmou a chegada da voluntária ou iniciou nova alimentação.
+
+A conversa sobre caça independente é hipotética. Henrico considera a preservação da Máscara, admite que nem sempre buscaria consentimento e fala da violência como último recurso. Ottavia explica que a dor da maldição acompanha o uso das presas e que é possível beber sangue recém-colhido servido de outra forma. Preservar a distinção entre sangue fresco e sangue de bolsa. Não houve escolha definitiva de Tipo de Predador.
+
+### Até 22h29 · A promessa
+
+Ottavia respeita o limite pessoal estabelecido por Henrico. Ver a orientação de continuidade na nota reservada dela antes de interpretá-la. Henrico associa Auspício à percepção das pessoas, da beleza e da música, e Oblívio ao estudo e à ciência. Ottavia comenta que hoje escolheria Auspício, embora na juventude preferisse Oblívio. Distingue os mortos que permaneceram acessíveis daqueles cujo destino desconhece. Descreve comunidades, cidades, ocupações, hierarquias e conflitos nas Terras das Sombras.
+
+Henrico pergunta sobre atravessar o Manto e conhecer as cidades dos mortos. Ottavia se levanta, examina um volume azul-escuro na estante alta, guarda-o e retorna. Explica a possibilidade de travessia física por *Ex Nihilo*. Antes da primeira expedição, será preciso compreender as variações do Manto, as aparições, a proteção espiritual e o caminho de volta. Ela promete reservar algumas noites para acompanhá-lo quando ele estiver preparado.
+
+> — Apenas nós dois, nossos grimórios e um mundo inteiro para explorar.
+
+**Pausa às 22h29.** Próxima intervenção de Henrico por conta do jogador. Nenhuma resposta, leitura ou ação adicional presumida. [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]]
+
+### Mesa · depois da pausa, sem passagem de tempo
+
+A explicação de níveis e custos foi fora da ficção. *Ex Nihilo* foi discutida como cerimônia de nível 5, sem aquisição. Henrico permanece com quatro cerimônias de nível 1. O jogador aplicou 10 dos 15 XP iniciais em Oblívio 2. Escolheu *Where the Veil Thins* para aprender em cena. O poder escolhido avalia o Manto e ainda não está disponível. Não cobrar outro avanço, atribuir XP por esta recapitulação ou confundir a escolha com o aprendizado de *Ex Nihilo*. Regras, perfil e saldos em [[Henrico Giovanni — Ficha V5]].

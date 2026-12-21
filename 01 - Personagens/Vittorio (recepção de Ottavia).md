@@ -1,3 +1,9 @@
+## 30/11 · 22h20 · Disponibilidade para a prática
+
+O primeiro voluntário retornou para casa. A busca por outra pessoa resultou na previsão de uma voluntária para aproximadamente 22h40, conforme informado por Ottavia a Henrico. Até 22h29 não há confirmação de chegada ou alimentação. O conteúdo da conversa privada da biblioteca permanece restrito aos presentes.
+
+---
+
 # Bastidores 30/11 21h45 — reservado ao mestre
 20h12 encaminhou envelope por mensageiro de confiança; 20h55 entrega pessoal Lorenzo confirmada por retorno. Ottavia/Henrico ainda não informados em cena; nenhuma resposta ou aceite recebido. Doador previsto não usado até agora, verificar disponibilidade. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
 

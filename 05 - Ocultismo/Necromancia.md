@@ -1,3 +1,11 @@
+## 30/11 · 22h29 · Conhecimento e ficha
+
+Ottavia descreveu *Ex Nihilo* como via de travessia física e prometeu acompanhar Henrico quando houver preparo. A travessia ainda não foi aprendida. Distinguir a cerimônia de nível 5 do poder de nível 2 *Where the Veil Thins*, voltado a avaliar a densidade local do Manto.
+
+O jogador elevou Oblívio para 2 por 10 XP e escolheu esse poder sem custo extra. O aprendizado em cena continua pendente. As quatro cerimônias anteriores de nível 1 permanecem. Os testes em d20 e o grau 1 de Oblívio nos registros antigos descrevem o estado à época. Aplicar [[Henrico Giovanni — Ficha V5#Testes com d10]] daqui em diante.
+
+---
+
 # Atualização 30/11 21h45 — proteções aprendidas (adaptação da mesa)
 - **Proteção contra Espíritos, cerimônia Oblívio nível 1:** círculo de material funerário preparado, vitae e vontade; um Rouse, teste d20 contextual. Protege objeto/pequeno limiar contra passagem/influência espiritual, resistível por espíritos fortes, não barra corpo mortal/vampírico; não prisão nem rompe vínculo natural. Espaços maiores precisam estudo/preparação. 20h05 15+2=17, Rouse6. Duração exata não definida, círculos de exercício desfeitos por Ottavia 20h32–21h02.
 - **Sigillum Vinculi, cerimônia Oblívio nível 1:** proteção da consagração existente, não vínculo original do espírito, referência seda negra, vitae do consagrador, Rouse + d20 contextual. Dificulta alterações/uso indevido por outro necromante, não imunidade, não roubo ou destruição física; preserva manifestação/encerramento. Preparação 14 parcial, 16 corrigido; 20h20 Rouse8 e 20 sucesso. Chave Adelaide selada, confirmada por teste limitado Ottavia, convocação e despedida. Duração exata indefinida, selo segue ativo. Não confundir com círculo já desfeito.

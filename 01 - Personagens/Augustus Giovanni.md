@@ -1,3 +1,9 @@
+## Relato de Ottavia · 30/11, biblioteca
+
+Ottavia situa seu último encontro pessoal com Augustus em Veneza durante três noites de 1984. A correspondência direta cessou depois. Torpor voluntário é conjectura dela. O relato não estabelece localização ou condição presente. A assinatura “A” na página 9 vista na biblioteca não identifica o autor. [[Sessão — Segunda noite vampírica (30-11-2026)]]
+
+---
+
 # 30/11 01h08–16 — relatos de Ottavia
 Conheceu-o antes/depois de diablerie 1444; disse ter observado maior poder, reserva e ambição de derrubar barreiras vivos/mortos, conceitos novos, mas não sabe se a identidade dele foi afetada. Fragmento Cappadocius possivelmente escapou; rumores sem verificação. Não sabe localização/condição atual, investigou sem resultado conclusivo. Foi informada do resumo Sepulcro por Henrico, planeja sondar Itália; não há contato novo.
 **Disciplinas:** necromancia/Oblívio de poder extraordinário segundo relatos; repertório e limites atuais indefinidos, não assumir onipotência nem que esteja em condições de usar poderes antigos. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]

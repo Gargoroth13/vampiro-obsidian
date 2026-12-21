@@ -3,7 +3,7 @@
 
 > [!info] Segunda noite · 30/11/2026
 > [[Henrico Giovanni|História e registros]] · [[Estado Atual]] · [[#Testes com d10]] · [[#Disciplinas]] · [[#Catálogo de Oblívio]] · [[#Experiência e evolução]]
-> Referência mecânica do salve das 21h49. A conversa até 22h29 não alterou os valores confirmados. Esta ficha não substitui o checkpoint narrativo.
+> Referência mecânica de [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]], com as decisões fora de cena. Para retomar a narrativa, consultar [[Estado Atual]].
 
 | Identidade | Sangue | Crônica |
 |---|---|---|
@@ -156,7 +156,7 @@ Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]
 
 **Desejo atual** · Aprender a atravessar o Manto. *Where the Veil Thins* permitirá avaliar a densidade local do Manto. A travessia continua por aprender.
 
-**Princípios da crônica** ______
+**Princípios da crônica** · A pactuar. As três Convicções pessoais já estão definidas.
 
 ### Qualidades
 
@@ -189,7 +189,7 @@ Os defeitos são interpretativos. O jogador decide em quem confiar, o que revela
 | Vantagem | Grau | Detalhes |
 |---|---|---|
 | Recursos | ●●●●● | Patrimônio pessoal estimado em R$ 100 milhões, pela escala da mesa. |
-| Refúgio próprio | A avaliar | [[Henrico Giovanni#Cobertura na Avenida Paulista|Cobertura duplex de luxo na Paulista]], com elevador privativo, piscina e vista panorâmica. Vedação solar prevista na reforma. |
+| Refúgio próprio | A avaliar | [[Henrico Giovanni#Cobertura na Avenida Paulista\|Cobertura duplex de luxo na Paulista]], com elevador privativo, piscina e vista panorâmica. Vedação solar prevista na reforma. |
 | Mentora · [[Ottavia Giovanni]] | ●●●●● | Senhora e tutora de Henrico. Orienta sua adaptação à vida vampírica, o controle da Besta e o estudo da necromancia. |
 | Mentor · [[Lorenzo]] | ●●●○○ | Amigo e parceiro de pesquisa no Liminalis. Ofereceu ensino de necromancia e Auspício e apoio em caso de frenesi. |
 | Servidores pessoais | ○○○○○ (0) | Henrico ainda não tem subordinados próprios. |
@@ -279,6 +279,8 @@ A influência mede o que Henrico consegue mobilizar pessoalmente em cada área. 
 |---|---|---|---|---|
 | 30/11 | Saldo inicial | Inclui o histórico até a adoção das regras. Quatro Disciplinas em 1 e quatro cerimônias preservadas sem cobrança retroativa. | +15 | 15 |
 | 30/11 | Oblívio 1 → 2 | Prática geral cumprida. Avanço aprovado fora de cena, 5 × 2 XP. | −10 | 5 |
+
+**Controle de XP** · O saldo de 5 XP já inclui as decisões tomadas na pausa das 22h29. Retomar a contagem a partir de novos acontecimentos em jogo.
 
 **Escolha confirmada** · *Where the Veil Thins* (Onde o Manto se Adelgaça) está incluído nos 10 XP do avanço. Falta aprendê-lo em cena. A escolha não consome XP adicionais nem exige rolagem. Nenhuma cerimônia adicional foi adquirida.
 

@@ -1,3 +1,9 @@
+# Salve vigente · [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]]
+
+30/11/2026 às 22h29 · Biblioteca particular do palacete. Próximo turno de Henrico. [[Sessão — Segunda noite vampírica (30-11-2026)]] · [[Estado Atual]] · [[Henrico Giovanni — Ficha V5]]. Os títulos de prioridade abaixo valem apenas para os respectivos salves antigos.
+
+---
+
 # PRIORIDADE — 30/11/2026 21h49 (ficção)
 **Retomada exata:** biblioteca particular do palacete Ottavia, 21h49, segunda-feira, 23°C parcialmente nublado. Henrico acompanhou Ottavia, recebeu empréstimo do grimório 1438, aberto à sua disposição; Ottavia sentada ao lado, aguarda. Não presumir leitura adicional nem ação. Fome2/5, PS3, geração6, Rubor inativo, Visão do Oblívio último estado ativo, sem dano/frenesi, laço1/3, quatro cerimônias nível1 e demais condições do checkpoint 21h45 inalteradas. Grimório próprio em posse (não confirmado onde depositado), chave Adelaide selada. Agenda anterior preservada; nenhuma nova resolução autônoma necessária nestes quatro minutos. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
 ## 21h45–21h49 — Biblioteca particular

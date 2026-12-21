@@ -1,3 +1,9 @@
+## Biblioteca particular · 30/11 às 22h29
+
+Henrico e Ottavia continuam na biblioteca. O volume azul-escuro consultado por ela voltou à estante alta. O grimório emprestado de 1438 é outro objeto. O tablet foi usado para consultar uma imagem. Não presumir empréstimo do aparelho, transferência de arquivos ou mudança de sala. [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]]
+
+---
+
 # Atualização 30/11
 Antiga adega abaixo ala leste: escada estreita pedra, sala retangular abobadada, teto baixo, nichos antigos, duas lâmpadas amarelas, porta pesada única, sem ligação direta funcionários. Treino frenesi 02h43, jamais repetir. Salão leste térreo: mesa nogueira, abajur, poltronas, escrivaninha/gaveta trancável, pasta visitante guardada ali 19h50. Suíte oeste permanece quarto Henrico, livre acesso casa exceto câmara ritual/quartos particulares; sala jantar reservada 04/12 noite. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
 

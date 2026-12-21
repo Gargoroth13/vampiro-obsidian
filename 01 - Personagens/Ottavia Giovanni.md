@@ -1,3 +1,11 @@
+## 30/11 · 22h29 · Biblioteca
+
+Ottavia contou a Henrico sobre as anotações de 1438 e seu último encontro com Augustus em Veneza em 1984. Ouviu o relato de Sorano, viu a página 9 do diário de Beckett e pediu uma cópia offline do acervo se recuperado. Demonstrou a variação do pulso sob Rubor. Às 22h20 informou que esperavam uma voluntária por volta das 22h40.
+
+Depois de falar sobre os mortos, examinou um volume azul-escuro e o devolveu à estante. Prometeu acompanhar Henrico em sua primeira expedição às Terras das Sombras quando ele estiver preparado. Última frase já proferida em [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]]. Aguardar o jogador. Consultar os limites pessoais na nota reservada antes de interpretar Ottavia.
+
+---
+
 ## 21h45–21h49 — Biblioteca particular
 Henrico toma mão de Ottavia e a segue. Ela fecha câmara, sobe escadas, abre estante fechada na biblioteca; volumes 1492, 1461, 1447 mencionados. Retira primeiro grimório sobrevivente 1438, pequeno, couro escuro, pergaminho original, reencadernado 1783. Inscrição Ottavia Giovanni / Venetia, Anno Domini MCDXXXVIII / Mortui quoque magistri nostri sunt (Os mortos também são nossos mestres); Augustus achava sentimental. Desenhos anatômicos, vínculos e objetos funerários, duas caligrafias. Jovem Ottavia confundia valor material e resistência do vínculo; Augustus anotou Il valore dell'oro non è il valore del ricordo. Henrico ri levemente e diz que até os melhores começam de algum lugar. Ela brinca sobre idade, admite impaciência; primeira convocação bem-sucedida exigiu quase semana de preparo, desenho caixa madeira, Augustus escreveu “Finalmente. Agora aprenda a escutar antes de fazer perguntas.” Ressentiu-se três noites; hoje escreveria igual. Valor atual também memorial. Empresta volume durante estadia, pede não retirar folhas soltas, algumas anteriores ao volume. Passagens pessoais datadas 1438–1442, exercícios, discussões Augustus, observações Giovanni. Conteúdo adicional ainda não lido nem definido. Último estado: livro aberto à disposição de Henrico, Ottavia sentada ao lado, aguarda sua exploração; não agir por jogador. 23°C parcialmente nublado. Nenhum novo poder, Rouse, dano ou mudança de Fome. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
 

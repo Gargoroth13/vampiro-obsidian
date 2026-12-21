@@ -1,3 +1,15 @@
+## Retomada de Henrico · 30/11/2026 às 22h29
+
+[[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]] · [[Henrico Giovanni — Ficha V5]]
+
+Pausa na biblioteca após a promessa de Ottavia. Henrico ainda não respondeu. Em conversa, associou Auspício à percepção e à música, Oblívio à curiosidade e à ciência. Deseja conhecer as cidades dos mortos. A ambição pessoal detalhada na ficha continua íntima. Os demais personagens só conhecem o que presenciaram ou ouviram.
+
+Henrico contou a Ottavia sobre o serviço em Sorano aos 18 anos. Investigara textos antigos por conta própria. Uma imagem do diário de Beckett foi localizada. Outras cópias estão por verificar. Lorenzo é amigo e mentor, futuro sócio do Liminalis. Aldo é o tio.
+
+**Mecânica vigente** · A ficha V5 prevalece sobre os resumos antigos. Oblívio 2, segundo poder escolhido e ainda por aprender, 5 XP disponíveis. Apenas o jogador decide e rola por Henrico.
+
+---
+
 > [!tip] [[Henrico Giovanni — Ficha V5|Abrir ficha jogável de Henrico · V5 e regras da mesa]]
 > Para as rolagens vigentes, consultar [[Henrico Giovanni — Ficha V5#Testes com d10]]. Bônus e testes antigos de d20 abaixo são históricos. A ficha de 23/11 abaixo preserva o período mortal.
 

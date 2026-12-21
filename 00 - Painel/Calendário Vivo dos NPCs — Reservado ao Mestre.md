@@ -1,3 +1,13 @@
+# Revisão reservada · 30/11/2026 · 22h29
+
+- 22h20 · Atualização da janela aberta após 21h49. O primeiro voluntário já voltou para casa. Após mensagem no celular, Ottavia comunica a Henrico que há uma voluntária prevista para cerca de 22h40. Disponibilidade verificada. Chegada, condições e prática ainda não confirmadas. Conferir ao cruzar a janela.
+- 22h29 · Ottavia promete reservar algumas noites para acompanhar a primeira expedição de Henrico às Terras das Sombras quando houver preparo para entrar e voltar. Sem data, deslocamento ou autorização de terceiros.
+- Manter a janela de revisão de Beatrice Valenti até 23h e o convite de Lorenzo em avaliação. Não há nova resposta confirmada neste trecho. Demais janelas e compromissos preservados. Nenhum minuto avançou durante a montagem da ficha.
+
+[[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]]
+
+---
+
 # 30/11 21h49 — revisão
 Empréstimo grimório 1438 entregue em biblioteca; livro aberto à disposição de Henrico, sem leitura adicional presumida, demais janelas e pendências mantidas. Sem novo evento autônomo resolvido neste intervalo. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
 
@@ -21,7 +31,7 @@ Cada linha indica uma intenção sujeita a execução. Incorporar à agenda indi
 
 | Janela | Agente e iniciativa | Condição e estado |
 |---|---|---|
-| 30/11 após 21h49 | Vittorio verifica disponibilidade para exercício de alimentação | Pendente. Confirmar doador e condições antes de qualquer prática |
+| 30/11 após 21h49 | Vittorio verifica disponibilidade para exercício de alimentação | Disponibilidade comunicada às 22h20. Voluntária prevista para cerca de 22h40, chegada ainda pendente. |
 | 30/11–01/12 | Lorenzo avalia o convite recebido e a contenção de Domenico. Considera ensaio menor em sigilo | Pendente. Verificar rito conhecido e segurança. Consentimento de Domenico para deslocamento continua indispensável |
 | 30/11–01/12 | Terceiros tentam localizar Enzo antes de novo contato. Aldo avalia o preço do sigilo | Planejado se houver fonte de vazamento. Preservar o encontro de 25/11 |
 | 01–02/12 | Redes de rua verificam desaparecimento ou sobrevivente ligado aos procedimentos de Dario | Condicional. Conferir a ligação e manter paradeiro de Dario reservado |

@@ -1,3 +1,9 @@
+## Relato de Ottavia · 30/11, biblioteca
+
+Ela distingue os mortos que ainda se comunicam do destino desconhecido dos demais. Descreve comunidades, cidades, ofícios e conflitos nas Terras das Sombras. Henrico ouviu o relato. Ainda não visitou essas cidades. A primeira expedição é uma intenção condicional. [[Sessão — Segunda noite vampírica (30-11-2026)]]
+
+---
+
 # 29–30/11 — experiência prática
 [[Beatrice (espírito veneziano)]] (medalhão, 1817), [[Caterina Bellucci]] (âncora desconhecida), [[Ernesto (espírito do palacete)]] (trajeto repetido), [[Adelaide (espírito da chave)]] (chave consagrada). Percepção do Manto e contato sensorial experimental, não confundir com materialização. Manifestações encerradas sem romper âncoras. [[Salve — 30-11-2026 00h29, Primeira noite vampírica]] · [[Sessão — Primeira noite vampírica (29–30-11-2026)]]
 

@@ -1,3 +1,11 @@
+## 30/11 às 22h29 · Relatos e hipóteses
+
+O encontro de Ottavia com Augustus em 1984 é um relato dela. A hipótese de torpor continua em aberto. A persistência de consciências após diablerie e as histórias sobre Tremere, Saulot e Goratrix foram discutidas, sem demonstração nesta cena.
+
+Em Sorano, os visitantes noturnos e seu aparente desaparecimento provêm da lembrança de Henrico. Não há identificação, explicação sobrenatural ou confirmação de retirada de textos. A inicial “A” na fotografia da página 9 não permite atribuir a nota a Augustus. Ver [[Objetos e Documentos]] e [[Sessão — Segunda noite vampírica (30-11-2026)]].
+
+---
+
 # Investigações — atualização 29/11 08h37
 Emilio vivo libertado, Lívia desaparecida. Verificar filiação Lívia, Teresa Bellini (suposta irmã Enzo), registro morte bebê/Sujeito 07, ordem Cesare, enfermeira, mensagem “Pai, encontrei o nome da minha mãe”, foto e chantagem, reunião planejada Beatriz Valença terça, voz parecida Marcelo Vieira (estado desconhecido). Não inferir identidade com S-07 sem prova. R$24 mil Emilio→Orsini 14/11 inexplicados, demais transferências explicação alegada. Pietro recuperou celular e Aldo detém, mensagens e foto existem, autores e conteúdo integral não comprovados. Verificar fundação, poderes Beatrice, assinatura, contrato 1989, condições/anexos, enviar pedido segunda dentro prazo. Vittorio alega âncora e risco abertura, três páginas autoridade, não prova. Receptáculo não localizado. Dedo guardado, contenção 2 concluída em observação, risco residual. Não confundir Beatriz Valença/Beatrice Valenti, Marcelo Vieira/segurança, Teresa Bellini/Teresa Consolação, Vittorio Salviati/Mancini. Liminalis futuro, sem resultados; âncoras/corpos artificiais/automação hipóteses.
 

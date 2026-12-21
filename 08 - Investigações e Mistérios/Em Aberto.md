@@ -1,3 +1,11 @@
+## Sorano · aberto em conversa de 30/11, biblioteca
+
+- O que restou das fotografias dos três ou quatro livros? A página 9 do diário de Beckett foi localizada no OneDrive. Henrico acredita que o restante possa estar no computador na casa de Aldo.
+- Quem eram os visitantes noturnos e de quem é a nota marginal “A”? A procedência da coleção permanece incerta. Não vincular automaticamente o caso à San Michele.
+- Ottavia mostrou interesse em cópias. Sem busca confirmada, prazo ou exigência de interromper a tutela. [[Sessão — Segunda noite vampírica (30-11-2026)]]
+
+---
+
 # Investigações — atualização 29/11 08h37
 Emilio vivo libertado, Lívia desaparecida. Verificar filiação Lívia, Teresa Bellini (suposta irmã Enzo), registro morte bebê/Sujeito 07, ordem Cesare, enfermeira, mensagem “Pai, encontrei o nome da minha mãe”, foto e chantagem, reunião planejada Beatriz Valença terça, voz parecida Marcelo Vieira (estado desconhecido). Não inferir identidade com S-07 sem prova. R$24 mil Emilio→Orsini 14/11 inexplicados, demais transferências explicação alegada. Pietro recuperou celular e Aldo detém, mensagens e foto existem, autores e conteúdo integral não comprovados. Verificar fundação, poderes Beatrice, assinatura, contrato 1989, condições/anexos, enviar pedido segunda dentro prazo. Vittorio alega âncora e risco abertura, três páginas autoridade, não prova. Receptáculo não localizado. Dedo guardado, contenção 2 concluída em observação, risco residual. Não confundir Beatriz Valença/Beatrice Valenti, Marcelo Vieira/segurança, Teresa Bellini/Teresa Consolação, Vittorio Salviati/Mancini. Liminalis futuro, sem resultados; âncoras/corpos artificiais/automação hipóteses.
 

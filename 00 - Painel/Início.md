@@ -1,3 +1,15 @@
+# Retomada · 30/11/2026 às 22h29
+
+[[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]]
+
+Biblioteca particular de Ottavia. A última fala dela já ocorreu. Aguardar Henrico. Usar [[Henrico Giovanni — Ficha V5]] para dados, poderes e XP.
+
+[[Estado Atual]] · [[Sessão — Segunda noite vampírica (30-11-2026)]] · [[Guia de Retomada — Manual do Narrador]]
+
+Os registros anteriores abaixo são históricos.
+
+---
+
 # Checkpoint vigente [[Salve — 30-11-2026 21h49, Grimório de 1438]]
 21h49 biblioteca particular, empréstimo grimório 1438. Consultar guia de retomada e Estado Atual.
 

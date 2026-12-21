@@ -1,3 +1,23 @@
+# Retomada vigente · 30/11/2026 às 22h29
+
+**Segunda-feira, 30/11/2026, 22h29 · Biblioteca particular do palacete de Ottavia, Higienópolis, São Paulo · 23 °C, parcialmente nublado.**
+
+Henrico perguntou sobre a travessia do Manto e as cidades dos mortos. Ottavia guardou o volume azul-escuro na estante e voltou. Prometeu acompanhá-lo na primeira expedição quando ele estiver preparado. A última frase já foi dita.
+
+> — Apenas nós dois, nossos grimórios e um mundo inteiro para explorar.
+
+**A palavra é do jogador.** Aguardar a resposta de Henrico. Não repetir a fala, mover personagens, iniciar treino ou avançar o relógio.
+
+**Próxima janela** · Às 22h20, Ottavia informou que uma voluntária era esperada por volta das 22h40. O primeiro voluntário já havia ido embora. Chegada, condições e alimentação continuam em aberto.
+
+**Estado após os ajustes de ficha, fora de cena** · Fome 2/5, Potência do Sangue 3, 6ª geração, Humanidade 5/10, Vitalidade 7/7, Força de Vontade 7/7, Laço com Ottavia 1/3. Henrico sem dano ou frenesi atual. Rubor e Auspício inativos. Último estado registrado da Visão do Oblívio ativo. Sem novo Despertar confirmado neste trecho.
+
+**Próximo teste** · Consultar [[Henrico Giovanni — Ficha V5]] antes de pedir dados. Usar reservas de d10 da V5, dificuldade secreta prévia e dados de Fome separados quando aplicáveis. O jogador rola e o narrador faz as contas. XP 15 recebidos − 10 gastos = **5 disponíveis**. Oblívio 2 com Visão do Oblívio aprendida e *Where the Veil Thins* escolhido, ainda por aprender sem nova cobrança. Auspício, Fortitude e Animalismo em 1. Quatro cerimônias de nível 1 aprendidas. A travessia ainda é um objetivo.
+
+**Objetos e pendências** · Empréstimo de 1438 já lido em parte. O caderno de Henrico e a chave selada de Adelaide seguem em sua posse. A página 9 do diário de Beckett foi vista no tablet. Localização do restante do acervo de Sorano por verificar. Ver [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]] e [[Sessão — Segunda noite vampírica (30-11-2026)]]. Prevalecem as decisões fora de cena na ficha atual. Os blocos antigos abaixo conservam o estado de cada horário.
+
+---
+
 # PRIORIDADE — 30/11/2026 21h49 (ficção)
 **Retomada exata:** biblioteca particular do palacete Ottavia, 21h49, segunda-feira, 23°C parcialmente nublado. Henrico acompanhou Ottavia, recebeu empréstimo do grimório 1438, aberto à sua disposição; Ottavia sentada ao lado, aguarda. Não presumir leitura adicional nem ação. Fome2/5, PS3, geração6, Rubor inativo, Visão do Oblívio último estado ativo, sem dano/frenesi, laço1/3, quatro cerimônias nível1 e demais condições do checkpoint 21h45 inalteradas. Grimório próprio em posse (não confirmado onde depositado), chave Adelaide selada. Agenda anterior preservada; nenhuma nova resolução autônoma necessária nestes quatro minutos. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
 ## 21h45–21h49 — Biblioteca particular
