@@ -159,10 +159,25 @@ Os defeitos são interpretativos. O jogador decide em quem confiar, o que revela
 | Refúgio próprio | A avaliar | [[Henrico Giovanni#Cobertura na Avenida Paulista|Cobertura duplex de luxo na Paulista]], com elevador privativo, piscina e vista panorâmica. Vedação solar prevista na reforma. |
 | Mentora · [[Ottavia Giovanni]] | ●●●●● | Senhora e tutora de Henrico. Orienta sua adaptação à vida vampírica, o controle da Besta e o estudo da necromancia. |
 | Mentor · [[Lorenzo]] | ●●●○○ | Amigo e parceiro de pesquisa no Liminalis. Ofereceu ensino de necromancia e Auspício e apoio em caso de frenesi. |
-| Demais antecedentes | ___ | Contatos, aliados e status a definir |
+| Servidores pessoais | ○○○○○ (0) | Henrico ainda não tem subordinados próprios. |
+| Demais antecedentes | ___ | Influência, contatos e aliados a definir |
 | Conhecimentos de linhagem | ___ | ______ |
 
 **Mentores.** Cada vínculo tem graduação própria. Ottavia e Lorenzo decidem o que compartilhar, quando ensinar e em quais circunstâncias intervir. Os pontos não garantem acesso a poderes, segredos ou proteção.
+
+#### Status
+
+| Círculo | Grau |
+|---|---|
+| Família Giovanni em São Paulo | ●●●○○ |
+| Família Giovanni internacional | ●○○○○ |
+| Clã Hecata | ○○○○○ (0) |
+| Camarilla | ○○○○○ (0) |
+| Anarquistas | ○○○○○ (0) |
+| Alta sociedade mortal | ●●○○○ |
+| Submundo criminoso paulistano | ●●○○○ |
+
+**Autoridade na família.** Henrico pode solicitar apoio a [[Aldo Giovanni]] e comandar as equipes que o tio lhe confiar. O alcance da autoridade depende da tarefa e dos recursos concedidos. Na recuperação da relíquia de [[Domenico Giovanni]], por exemplo, Henrico liderou [[Pietro]], [[Bruno Marchetti]] e [[Sandro Ricci]]. A equipe continua respondendo a Aldo. O quadro de funcionários do hotel, por si só, não concede pontos em Servidores pessoais.
 
 #### Recursos pessoais
 
