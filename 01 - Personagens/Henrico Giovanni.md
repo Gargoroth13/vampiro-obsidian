@@ -15,6 +15,16 @@ Esta definição prevalece sobre as lacunas das revisões históricas. O relógi
 
 Aos 28 anos, Henrico tem patrimônio pessoal estimado em **R$ 100 milhões**. Comprou com dinheiro próprio a cobertura na Avenida Paulista e o hotel de estrada em Sorocaba. Recebe cerca de **R$ 50 mil mensais** pelos negócios familiares e, com despesas pessoais praticamente nulas, consegue investir quase tudo. Também recebe renda do hotel e uma parte dos resultados dos negócios que organizou para o tio [[Aldo Giovanni]]. A liquidez, o valor dessas receitas adicionais e a estrutura societária permanecem em aberto.
 
+## Cobertura na Avenida Paulista
+
+**Imóvel próprio de Henrico.** Cobertura duplex de luxo com elevador privativo, piscina e vista privilegiada de São Paulo. O [imóvel 14781 da Jardins & Co.](https://jardins-co.com.br/imovel/?id=14781) é a referência de escala e arquitetura escolhida pelo jogador, com cerca de 650 m². A localização na Paulista permanece. A metragem exata, as vagas e o valor da cobertura de Henrico estão em aberto.
+
+**Distribuição já descrita.** No pavimento inferior, a suíte principal fica a oeste, com outra ao lado e duas a leste. O banheiro principal tem banheira sob teto de vidro. O mezanino abriga o escritório e um quarto. A reforma prevê biblioteca e espaço para hóspedes em cima, com os futuros quartos dos filhos embaixo.
+
+**Reforma com [[Chiara Giovanni]].** Henrico e Isabella aprovaram o conceito e os honorários. A vedação de luz com acionamento manual e a solução da claraboia ainda dependem de projeto e execução. Durante a tutela, Henrico permanece no palacete de Ottavia.
+
+[[Sessão — Libertação de Emilio, Elisabetta e Liminalis (27–29-11-2026)]] · [[Henrico Giovanni — Ficha V5#Antecedentes e linhagem|Ficha V5]]
+
 # PRIORIDADE — 30/11/2026 21h45 (ficção)
 **Henrico Giovanni: Hecata/Giovanni 6ª, PS3, Fome 2/5, Rubor inativo, Auspício inativo, Visão do Oblívio último estado ativo (não encerrou explicitamente), sem ferimento relevante ou frenesi atual, Laço Ottavia 1/3 desde 02h19**, não repetir vitae direta até completa dissipação. Oblívio 1 Visão do Oblívio; quatro cerimônias nível 1: Dominar o Receptáculo, Convocar Espírito, **Proteção contra Espíritos e Sigillum Vinculi (Selo do Vínculo)**. Auspício 1 Sentidos Aguçados, Fortitude 1 Resiliência, Animalismo 1 Sentir a Besta; Surto +3 PS3, regeneração Rouse, marcial/piano +3. Manipulação experimental de falhas de proteções sob orientação, não poder separado ou garantia de sucesso. Ficha completa/Humanidade pendentes.
 **Retomada:** segunda 30/11 21h45, câmara ritualística palacete Higienópolis, 23°C parcialmente nublado. Ottavia camisa vinho, calça escura, coque baixo, apagou velas, abriu porta, aguarda Henrico; última fala “Traga seu grimório, querido. Podemos guardá-lo na biblioteca por enquanto.” Henrico ainda não a seguiu; grimório devolvido às 21h44; chave Adelaide devolvida 20h30, localização exata após isso não declarada (em sua posse). Adelaide despedida, selo ativo e testado. Não antecipar nova ação.
