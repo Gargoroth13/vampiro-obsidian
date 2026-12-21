@@ -247,11 +247,13 @@ A influência mede o que Henrico consegue mobilizar pessoalmente em cada área. 
 
 | XP recebidos | XP gastos | Saldo disponível | Modelo escolhido |
 |---|---|---|---|
-| A apurar | A apurar | Indefinido | Pendente |
+| A apurar | A apurar | Indefinido | C · XP e aprendizado em jogo |
 
-O histórico não estabelece saldo inicial. Manter as aquisições em jogo sem cobrança retroativa. Se adotarmos XP da V5, o saldo é comum. Elevar uma Disciplina do clã custa 5 × novo nível e uma de fora custa 7 × novo nível. Na regra padrão, cada ponto acrescenta um poder do novo nível ou inferior, respeitados os requisitos. Cerimônias são aprendidas à parte.
+**Modelo híbrido aprovado.** Para desenvolver uma capacidade, Henrico precisa reunir a experiência necessária e demonstrar como aprendeu. Treino, pesquisa própria, orientação e uso em situações reais podem justificar o avanço. O jogador escolhe o que desenvolver e quando gastar XP.
 
-**Alternativa de mesa em discussão** · avanços por marcos de treino e uso em cena. Um poder por avanço. Aprender poderes adicionais do mesmo nível ou inferior exigiria treino específico e validação separada. Nenhuma mudança de regra aprovada nesta ficha.
+**Ritmo.** Aproveitar o que já foi demonstrado em cena. Uma mesma cena pode render XP e satisfazer o requisito de aprendizado. Se faltar algo, indicar ao jogador qual é a lacuna concreta. Resumir a prática repetitiva e reservar a interpretação detalhada para descobertas, decisões e riscos relevantes. O jogador continua decidindo como empregar o tempo de Henrico. Aplicar [[#Qualidades|Aprendizado excepcional]] quando pertinente.
+
+**Base e decisões pendentes.** As aquisições atuais ficam preservadas sem cobrança retroativa. Saldo inicial, ritmo de ganho, custos e regras para poderes adicionais e pesquisas inéditas ainda serão definidos. A referência anterior para Disciplinas é 5 × novo nível para as do clã e 7 × novo nível para as demais, com um poder por avanço. Cerimônias são aprendidas à parte.
 
 | Data | Aquisição ou meta | Treino e condição | XP ± | Saldo |
 |---|---|---|---|---|
