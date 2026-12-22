@@ -1,9 +1,9 @@
 # Henrico Giovanni
 *Vampiro • A Máscara　/　A Última Porta　/　Ficha do jogador*
 
-> [!info] Segunda noite · 30/11/2026
+> [!info] Segunda noite · 30/11 → 01/12/2026
 > [[Henrico Giovanni|História e registros]] · [[Estado Atual]] · [[#Testes com d10]] · [[#Disciplinas]] · [[#Catálogo de Oblívio]] · [[#Experiência e evolução]]
-> Referência mecânica de [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]], com as decisões fora de cena. Para retomar a narrativa, consultar [[Estado Atual]].
+> Referência mecânica de [[Salve — 01-12-2026 00h21, O observador do caderno]]. Para retomar a narrativa, consultar [[Estado Atual]].
 
 | Identidade | Sangue | Crônica |
 |---|---|---|
@@ -28,18 +28,22 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 
 **Preferência atual.** Henrico prefere beber sangue fresco servido em taça a se alimentar diretamente. Para ele, o consentimento de quem fornece o sangue é dispensável, sobretudo quando se trata de criminosos e inimigos da família Giovanni.
 
+**Prática com [[Nádia Furtado]].** Preferiu a alegria, doce e frutada. Medo picante, cólera metálica e defumada. Notas terrosas talvez próprias de Nádia. Finalizar a alimentação inclui fechar as mordidas, salvo indicação do jogador. Contato oferecido, sem pontos automáticos.
+
 **Tipo de predador em aberto.** O jogador quer descobrir o padrão de caça de Henrico ao longo da crônica. Cada decisão de alimentação cabe ao jogador. Nenhum benefício ou defeito de Tipo de Predador foi aplicado.
 
 ## Estado
 
+*01/12/2026 às 00h21. A penalidade de −2 terminou. A próxima reserva normal sujeita à Fome inclui um dado de Fome.*
+
 | Marcador | Valor | Observação |
 |---|---|---|
-| Fome | ◆◆◇◇◇　2/5 | Sem frenesi atual |
+| Fome | ◆◇◇◇◇　1/5 | Sem frenesi. Compulsão de Fome encerrada às 00h20 |
 | Vitalidade | 7 / 7 | Vigor 3 + 3 de base + 1 de Resiliência. Sem dano registrado. |
-| Força de Vontade | 7 / 7 | Compostura 3 + Determinação 4 |
+| Força de Vontade | 6 / 7 | Compostura 3 + Determinação 4. 1 dano superficial na primeira interrupção com Nádia |
 | Humanidade | ●●●●● ○○○○○　5/10 | Máculas a definir |
 | Laço com Ottavia | ●○○　1/3 | Primeiro gole em 30/11 às 02h19. Evitar nova ingestão direta enquanto houver efeito |
-| Rubor da Vida | Inativo | Auspício inativo. Último estado da Visão do Oblívio registrado como ativo |
+| Rubor da Vida | Inativo | Sentidos Aguçados e Visão do Oblívio ativos |
 | Maldição | Mordida dolorosa | Severidade 3 pela Potência do Sangue |
 
 ## Testes com d10
@@ -104,13 +108,13 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 
 | Disciplina | Nível | Poder aprendido | Uso na mesa |
 |---|---|---|---|
-| Oblívio | ●●○○○ | Visão do Oblívio · *Where the Veil Thins* (escolhido, aprendizado pendente) | Livre. Perceber manifestações, vestígios e âncoras conforme o treino |
+| Oblívio | ●●○○○ | Visão do Oblívio · Onde o Manto se Adelgaça | Visão livre para manifestações, vestígios e âncoras. Avaliar o Manto exige Despertar, dura um turno |
 | Auspício | ●○○○○ | Sentidos Aguçados | Livre. Enquanto ativo, soma Auspício à reserva de percepção sensorial. Aplicar o bônus da Potência do Sangue apenas uma vez. Risco de sobrecarga. |
 | Fortitude | ●○○○○ | Resiliência | Passiva. Soma o nível de Fortitude à Vitalidade, já incluído no total. |
 | Animalismo | ●○○○○ | Sentir a Besta | Livre. Percepção da natureza predatória e estado da Besta, sem controle mental |
 | __________ | ○○○○○ | __________ | __________ |
 
-**Total confirmado** · 5 pontos de Disciplina aplicados e 4 poderes conhecidos. O jogador escolheu *Where the Veil Thins* como poder de Oblívio 2. O poder ficará disponível após o aprendizado em cena. As linhas vazias não concedem pontos. Afinidade, observação e acesso a livros não representam aquisição.
+**Total confirmado** · 5 pontos de Disciplina aplicados e 5 poderes conhecidos. *Where the Veil Thins* aprendido com Ottavia em 30/11 às 23h29. As linhas vazias não concedem pontos. Afinidade, observação e acesso a livros não representam aquisição.
 
 ### Cerimônias de Oblívio
 
@@ -154,7 +158,7 @@ Para a posição de Henrico sobre as mortes ocorridas em 25/11, ver [[#Defeitos]
 >
 > Henrico guarda essa ambição para si. Nenhum outro personagem conhece sua dimensão. Conhecer um projeto ou presenciar um gesto de Henrico revela apenas aquela parte. Cabe ao jogador decidir se algum dia ele confidenciará esse desejo a alguém.
 
-**Desejo atual** · Aprender a atravessar o Manto. *Where the Veil Thins* permitirá avaliar a densidade local do Manto. A travessia continua por aprender.
+**Desejo atual** · Aprender a atravessar o Manto. *Where the Veil Thins* permite avaliar a densidade local do Manto. A travessia continua por aprender.
 
 **Princípios da crônica** · A pactuar. As três Convicções pessoais já estão definidas.
 
@@ -259,7 +263,7 @@ A influência mede o que Henrico consegue mobilizar pessoalmente em cada área. 
 
 **Relações estabelecidas** · Isabella Moretti, companheira · Ottavia, senhora e tutora · Lorenzo, amigo, mentor e parceiro no projeto Liminalis · Roberto, pai · Aldo, tio. Os três Pilares estão indicados em [[#Convicções e Pilares]]. Vínculos pessoais não conferem pontos automáticos em Antecedentes.
 
-**Objetos prioritários** · grimório de Henrico, volume I · chave de Adelaide consagrada e selada · grimório de 1438 emprestado por Ottavia durante a tutela, preservar as folhas soltas. Demais bens e histórico em [[Henrico Giovanni]] e [[Objetos e Documentos]].
+**Objetos prioritários** · grimório de Henrico, volume I · chave de Adelaide consagrada e selada na suíte oeste · grimório de 1438 emprestado por Ottavia durante a tutela, preservar as folhas soltas. Demais bens e histórico em [[Henrico Giovanni]] e [[Objetos e Documentos]].
 
 ## Experiência e evolução
 
@@ -280,9 +284,9 @@ A influência mede o que Henrico consegue mobilizar pessoalmente em cada área. 
 | 30/11 | Saldo inicial | Inclui o histórico até a adoção das regras. Quatro Disciplinas em 1 e quatro cerimônias preservadas sem cobrança retroativa. | +15 | 15 |
 | 30/11 | Oblívio 1 → 2 | Prática geral cumprida. Avanço aprovado fora de cena, 5 × 2 XP. | −10 | 5 |
 
-**Controle de XP** · O saldo de 5 XP já inclui as decisões tomadas na pausa das 22h29. Retomar a contagem a partir de novos acontecimentos em jogo.
+**Controle de XP** · O saldo de 5 XP já inclui as decisões tomadas na pausa das 22h29. Saldo confirmado até 01/12 às 00h21. Cenas posteriores a 22h29 aguardam apuração de recompensas, sem concessão automática por salve.
 
-**Escolha confirmada** · *Where the Veil Thins* (Onde o Manto se Adelgaça) está incluído nos 10 XP do avanço. Falta aprendê-lo em cena. A escolha não consome XP adicionais nem exige rolagem. Nenhuma cerimônia adicional foi adquirida.
+**Escolha confirmada** · *Where the Veil Thins* (Onde o Manto se Adelgaça) está incluído nos 10 XP do avanço. Aprendido em cena na cripta às 23h29, sem XP adicional. Nenhuma cerimônia adicional foi adquirida.
 
 ### Ganho de XP na mesa
 
@@ -328,7 +332,7 @@ Referência do jogador · 23 poderes de *List of available powers.txt*. Os nomes
 | 2 | Fatal Prediction | Auspício ●● | 1d10 | Pendente |
 | 2 | Fatal Precognition | Auspício ●● | 1d10 | Pendente |
 | 2 | Shadow Cast | — | 1d10 | Pendente |
-| 2 | Where the Veil Thins | — | 1d10 | **Escolhido · a aprender** |
+| 2 | Where the Veil Thins | — | 1d10 | **Aprendido** |
 | 3 | Aura of Decay | — | 1d10 | Pendente |
 | 3 | Passion Feast | Fortitude ●● | Livre | Pendente |
 | 3 | Shadow Perspective | — | 1d10 | Pendente |
@@ -346,4 +350,4 @@ Referência do jogador · 23 poderes de *List of available powers.txt*. Os nomes
 
 *Binding Fetter* não foi comprado separadamente. A percepção de âncoras praticada com Visão do Oblívio e as cerimônias já aprendidas seguem a adaptação da crônica.
 
-**Onde o Manto se Adelgaça** (*Where the Veil Thins*, Oblívio 2). Após o aprendizado, permite avaliar a densidade do Manto na área por um turno. A ativação exige um Despertar do Sangue. Reserva de referência de 7d10 (Inteligência 4 + Oblívio 2 + 1 pela Potência do Sangue). O poder não permite atravessar o Manto.
+**Onde o Manto se Adelgaça** (*Where the Veil Thins*, Oblívio 2). Permite avaliar a densidade do Manto na área por um turno. A ativação exige um Despertar do Sangue (melhor de 2d10 pela Potência 3). Reserva de referência de 7d10 (Inteligência 4 + Oblívio 2 + 1 pela Potência do Sangue). O poder não permite atravessar o Manto.

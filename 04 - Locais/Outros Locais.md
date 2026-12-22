@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Hotel
+
+Hotel de Sorocaba · Cerca de 15 funcionários, fundado por Henrico devido à procura de estudantes de outras cidades perto das faculdades. Reserva independente. Ottavia soube nesta noite. Nenhum uso para Rebanho acertado.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # Outros Locais
 
 ## San Michele

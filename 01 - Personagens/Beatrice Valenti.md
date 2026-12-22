@@ -1,3 +1,11 @@
+## Mestre · revisão até 01/12/2026 · 00h21
+
+A revisão iniciada às 21h20 de 30/11 ficou pendente de esclarecimento de autorização até o fim da janela de 23h. Reavaliar resposta à tarde de 01/12. Sem envio a Aldo nem reunião estabelecida. Conhecimento interno, não comunicado ao jogador ou a Henrico na ficção.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # Atualização 30/11
 Aldo confirmou envio pedido reunião às 10h36, prazo cumprido. Recebimento direto e resposta ainda não demonstrados em cena; consultar calendário reservado. Sem reunião marcada ou reconhecimento de propriedade. [[Salve — 30-11-2026 19h50, Segunda noite e agenda viva]]
 

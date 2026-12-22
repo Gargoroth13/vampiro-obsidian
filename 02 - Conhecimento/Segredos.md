@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Confidencialidade
+
+Confidências ficcionais recentes de Henrico a Ottavia registradas com os limites em [[Ottavia Giovanni — Reservado ao Mestre]]. Não transferir a terceiros. Bento autorizou especificamente Ottavia, não divulgação geral. Conteúdo transmitido em [[Matriz de Conhecimento]].
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # 29/11 22h01
 Abraço consumado privado, ainda não anunciado. Ottavia e Henrico sabem, outros aguardam notícias; não inventar vazamento. Geração Ottavia revelada ao protagonista, não pública. Revelação sobrenatural a Cecília e Luísa por Roberto depois do almoço, Aldo informado à noite, Valéria e Chiara não. Isa e Henrico combinam discutir sobrenatural só pessoalmente em privacidade, não por telefone/grupo. Amarelinha exclusivamente irmãos. Lorenzo ainda não sabe reforma apartamento (correção anterior mantida). Noivado e fertilidade mantêm limites anteriores. Ottavia não sabe revelação às duas mulheres, nem plano anel. Não anunciar Liminalis publicamente.
 

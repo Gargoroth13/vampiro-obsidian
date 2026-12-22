@@ -1,3 +1,13 @@
+## 01/12/2026 · 00h21 · Inventário e vestígios
+
+- Chave de Adelaide selada na suíte oeste. Celular com gravação parcial do galpão de volta a Henrico. Ottavia pediu cópia, sem envio. Dedicatória no volume I. Livro de 1438 emprestado separadamente.
+- Objetos de estudo na cripta, aliança de 1893, relógio parado às 3h17 e bailarina de Ettore com braço partido. Argola de bronze e mecanismo de Ettore, piso de 1897. Mecanismo aberto, fechamento posterior não narrado.
+- Sangue e cera preservados no arco. Impressão parcial na aplicação superior e desenho de Henrico na poeira. Sem remoção do material. O selo de prata de 25/11 não está em posse de Henrico. Caderno do observador ainda com ele no último relato. [[A barreira e o relato de Bento]]
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## Biblioteca de Ottavia · 30/11 até 22h29
 
 **Grimório de 1438** · Empréstimo durante a tutela. Henrico leu a entrada veneziana de 17/09/1438 sobre a fita de linho azul e as anotações sobre vínculos. Demais páginas ainda por explorar. Preservar as folhas soltas.

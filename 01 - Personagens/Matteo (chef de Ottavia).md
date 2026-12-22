@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Reservas
+
+Os sanduíches do salão menor e a reserva fresca da copa foram atribuídos a Matteo. Não houve nova apresentação ou conversa direta.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## Descrição física — referência visual
 Definição visual nova, ainda não vista: homem de cerca de 50 anos, robusto, cabelo escuro grisalho, bigode aparado, avental de cozinha.
 

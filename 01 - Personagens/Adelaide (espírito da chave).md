@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Chave na suíte
+
+Henrico confirmou a Ottavia que deixou a chave selada no quarto. Não houve convocação. Segundo Ottavia, Adelaide conhece vários espíritos da região e talvez possa identificar o observador. Nada comprova que o conheça ou tenha acompanhado a cena.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # Atualização 30/11 20h30
 Convocada 20h23, agradece selo contra uso indevido, confirma manifestação livre, não sente diferença; sabe Henrico cuida e sente falta comida, promete não convocar trivialmente. Conta Marcantonio desjejum três semanas; Ottavia já vampira quando se conheceram, corrige confusão pães. Sente falta pão, rotina cozinha, humor seco. Despedida 20h30, retorno ao Manto sem dificuldade, selo íntegro. Chave em posse Henrico. [[Salve — 30-11-2026 21h45, Proteções e primeiro grimório]]
 

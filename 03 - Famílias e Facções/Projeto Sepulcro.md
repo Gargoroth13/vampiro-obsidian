@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Pista sem nexo comprovado
+
+Henrico explicou à sua Senhora que encontrou a referência à Confraria ao investigar Sepulcro. A ligação da invasão com o projeto continua em aberto. [[A barreira e o relato de Bento]]
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # Projeto Sepulcro
 
 ## Visão geral

@@ -1,3 +1,11 @@
+## 01/12 · Henrico no antigo escritório
+
+Ficha atualizada em [[Henrico Giovanni — Ficha V5]]. Dedicatória, 1 contato oferecido por Nádia, preferência pela Ressonância da alegria. Hotel em Sorocaba com cerca de 15 funcionários, criado por iniciativa própria por demanda estudantil, reserva de independência. Nenhuma rixa ou acusação formal aos primos. Declarações a Bento sobre alturas não estabelecem defeito mecânico. Ofereceu-lhe aulas e visitas. Foi Henrico quem identificou os filamentos, o ciclo, a cera e os três pregos. Memória da reunião de 25/11, conclusão conjunta com Ottavia. Sabe do marido dela, história adiada. Preferiu surpreender o observador e prevenir aviso. [[Sessão — Segunda noite vampírica (30-11-2026)]] · [[A barreira e o relato de Bento]]
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## Retomada de Henrico · 30/11/2026 às 22h29
 
 [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]] · [[Henrico Giovanni — Ficha V5]]

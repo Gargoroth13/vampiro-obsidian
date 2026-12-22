@@ -1,3 +1,15 @@
+## Retomada · 01/12/2026 · 00h21
+
+**[[Salve — 01-12-2026 00h21, O observador do caderno]]**
+
+Escritório apagado em Higienópolis. Ottavia confirmou o observador à janela. Turno do jogador. Sem avanço automático. Fome 1, Vontade 6/7, 5 XP.
+
+[[Guia de Retomada — Manual do Narrador]] · [[Estado Atual]] · [[Sessão — Segunda noite vampírica (30-11-2026)]] · [[Henrico Giovanni — Ficha V5]] · [[A barreira e o relato de Bento]]
+
+Registros abaixo são históricos.
+
+---
+
 # Retomada · 30/11/2026 às 22h29
 
 [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]]

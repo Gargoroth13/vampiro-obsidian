@@ -1,3 +1,13 @@
+## 01/12/2026 · 00h21 · Manto, contato e separação
+
+Henrico aprendeu *Onde o Manto se Adelgaça* às 23h29. Duas ativações, comparação de resistência e arquitetura com a Visão do Oblívio ativa. Sem travessia. Contatos táteis experimentais com Ettore e Bento, não materialização. Banquete das Paixões explicado, não aprendido. Dois críticos brutais com apetite por almas, sem consumir nenhuma. Compulsão já encerrada.
+
+Manipulação supervisionada com vitae em junção inferior esquerda. Separou camadas durante renovação por três impulsos, Ottavia desfez a barreira. O estudo de vestígios encontrou diferenças comparáveis, sem método universal de identificação. *Vestigium Intrusi* e proteção do próprio espírito contra chamados são projetos. Restrição do observador apenas cogitada por Ottavia. [[A barreira e o relato de Bento]]
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## 30/11 · 22h29 · Conhecimento e ficha
 
 Ottavia descreveu *Ex Nihilo* como via de travessia física e prometeu acompanhar Henrico quando houver preparo. A travessia ainda não foi aprendida. Distinguir a cerimônia de nível 5 do poder de nível 2 *Where the Veil Thins*, voltado a avaliar a densidade local do Manto.

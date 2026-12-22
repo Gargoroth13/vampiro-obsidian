@@ -1,3 +1,15 @@
+## 01/12 · Confidências e limites
+
+**Somente Henrico e Ottavia nessa conversa.** Henrico relatou ter manipulado e traído colegas na adolescência, tomado consciência aos 16 anos e sofrido depressão e autolesão no passado. Afirmou que a vontade de se ferir cessou e que lida melhor com a autocrítica. Explicou a autoexaltação como defesa. Acolhimento e promessa de companhia. Confidência de personagem, não inferir situação do jogador.
+
+Ottavia soube do congelamento de sêmen em clínica antes do Abraço, prometeu sigilo e brincou sobre mimar futuros netos. Não transmitir a terceiros, não apagar conhecimento prévio de outros por fontes independentes. Limite anterior sobre Guillermo continua íntegro. Ela ouviu a explicação sobre o hotel e os primos, sem nomes ou relação estabelecida com eles. O relato de sabor ambicioso no Abraço não concede acesso à Ambição privada.
+
+**Repertório em cena.** Percepção espiritual, contato tátil com Bento, intervenção sobre proteção própria, Toque do Espírito na cera. Mencionou restrição local de espírito, sem execução, alcance exato ou bloqueio de avisos garantidos. Banquete das Paixões mencionado, sem comprovar uso. Ela relata dois conhecidos antigos da Confraria, sem identificação. Conferir [[Matriz de Conhecimento]] e [[A barreira e o relato de Bento]].
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## 30/11 · 22h29 · Limite pessoal e ponto de retomada
 
 Henrico pediu que Ottavia não voltasse a mencionar Guillermo. Ela se desculpou e aceitou. Não iniciar o assunto, nem por alusão, brincadeira, curiosidade ou pretexto de aula. Só retomá-lo se o jogador abrir expressamente o tema. A conversa sobre os livros de medicina ficou entre os dois. Não confundir a confidência com conhecimento dos demais.

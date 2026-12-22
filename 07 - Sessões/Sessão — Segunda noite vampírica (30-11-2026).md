@@ -79,3 +79,76 @@ Henrico pergunta sobre atravessar o Manto e conhecer as cidades dos mortos. Otta
 ### Mesa · depois da pausa, sem passagem de tempo
 
 A explicação de níveis e custos foi fora da ficção. *Ex Nihilo* foi discutida como cerimônia de nível 5, sem aquisição. Henrico permanece com quatro cerimônias de nível 1. O jogador aplicou 10 dos 15 XP iniciais em Oblívio 2. Escolheu *Where the Veil Thins* para aprender em cena. O poder escolhido avalia o Manto e ainda não está disponível. Não cobrar outro avanço, atribuir XP por esta recapitulação ou confundir a escolha com o aprendizado de *Ex Nihilo*. Regras, perfil e saldos em [[Henrico Giovanni — Ficha V5]].
+
+---
+
+## 30/11 · Retomada depois de 22h29
+
+### Biblioteca e salão menor · até 22h40
+
+Henrico fez anotações no próprio grimório e pediu que Ottavia o dedicasse, tradição de sua família ao presentear livros ou cadernos. Ela escreveu. Ele leu sorrindo, agradeceu e correspondeu ao abraço. Confessou o medo inicial da morte, alimentação, sol e comida, e a felicidade de ter aceitado. Registrou a promessa de “encher seu saco por muitos séculos”. A dedicatória existe, sem texto literal recuperado. Referência à fita azul no volume de 1438. Henrico lembrou o encontro. O primeiro voluntário já tinha ido embora.
+
+### 22h40–22h56 · [[Nádia Furtado]]
+
+No sofá de veludo verde do salão menor, Ottavia na poltrona. Água, frutas e sanduíches triangulares de peru e ervas de Matteo. Henrico ativou Sentidos Aguçados no cumprimento e acompanhou pulso e respiração. Nádia soube que ele tinha dois dias de Abraço. A piada de que o primeiro doador quase morreu foi esclarecida, Augusto não sofreu essa complicação. Pulso habitual 86–92, susto até 123. Para Henrico, o sangue terroso ganhou nota picante, pouco atraente. Para Ottavia, casca de laranja amarga.
+
+1. Nádia aceitou, combinando duas batidas no ombro ou aviso verbal. Pulso no punho, cabelo afastado, mordida dolorosa. Aos toques, a primeira tentativa de soltar exigiu Vontade. A instrução mental de Henrico para si mesmo foi “Cara, foca, esse corpo é seu, é você quem manda, para de cu doce e solta logo ela”. Soltou de imediato para quem observava. Fechou as perfurações ao ser lembrado. Fome 2. Pulso de 128 a 94. Ottavia sugeriu anotar a frase.
+2. Nádia quis participar da experiência. Ricardo, ex-marido, três meses de pensão em atraso segundo ela, viagem a Porto de Galinhas e proposta de descontar presente. O filho Gabriel, 17, pensou em trabalhar para ajudar. Cólera a 108, metal e defumado sobre terra, para Ottavia vinho tinto, cravo e pimenta. No almoço do divórcio, a mãe de Nádia preparou lasanha, vinho e bolo “Antes só do que mal acompanhada”. A lembrança alegre trouxe doçura frutada. Ottavia sugeriu comparar o fundo terroso com outros doadores.
+3. Nádia ofereceu o outro lado do pescoço. Henrico prometeu priorizar sua segurança. Amora e cerejas em licor, leve acidez com a dor. A necessidade cedeu antes do prazer. Fome 2 → 1. De 119 a 112 batimentos, Henrico interrompeu por decisão própria antes do sinal. Feridas fechadas. OOC vigente, finalizar a alimentação inclui lambê-las para fechar. Ottavia observou que a redução do pulso também podia acompanhar relaxamento. Ele preferiu não arriscar. Nádia lúcida, um pouco pálida, depois descansou e comeu. Henrico associou a tentação de mais um gole à confiança excessiva no próprio controle.
+
+### 22h57–23h16 · Conversa e alimentação futura
+
+- Ottavia recordou no sangue mortal dele café, chocolate amargo, canela, laranja cristalizada e emoções misturadas. Comentou ambição percebida. Isso não lhe dá acesso à ambição secreta da ficha. Brincadeira de que ele era gostoso e ideia de Nádia para o Bolo de Henrico. A menção de Isabella só transmitiu a Nádia o nome.
+- Hipótese de despertar sem reservas. A primeira resposta sobre vizinho e paralelas da Paulista pressupunha beira do frenesi. Nenhuma vítima escolhida. Em condições normais prefere rede de contatos própria ou indicações de Ottavia e Lorenzo. Discussão sobre Rebanho, discrição e refúgio. Nádia autorizou Ottavia a passar o número, sem confirmação de troca ou compromisso de doação. Vittorio foi incumbido de levá-la e de providenciar a moto no dia seguinte.
+- **Correção do jogador.** Ottavia só tomou conhecimento do hotel por Henrico durante essa conversa. Hotel de Sorocaba, cerca de 15 funcionários, fundado por ele após observar demanda estudantil perto de onde estudou, independente da Família. Ottavia retirou sugestão de uso para doadores. Em particular, na cripta, ele explicou a reserva contra depender de primos que priorizavam interesses próprios. Sem rixa, nome ou trama específica. Ottavia não os conhece.
+- Nota mantida em nove pela aula. Caça em campo pendente. Aldo, piadas sobre a causa da morte e a promessa escrita. Nádia mostrou a coroa de flores enviada por Ottavia pelo creme de leite na carbonara. Henrico citou a receita de 1954 com pancetta e a de Carnacina de 1960 com guanciale. Nádia encontrou o creme de leite nesta última. Brincadeiras de devolver a coroa. Ideia de consultar os falecidos, sem convocação. Nádia despediu-se e ficou aos cuidados de Vittorio.
+
+### 23h16–23h34 · A aula na cripta
+
+- Visão do Oblívio ativa na descida. Sobre procurar Luigi Carnacina, distinção entre Âncoras e Paixões. Se o Abraço tivesse falhado, Henrico estaria com Isabella pelo conforto da companhia. Consideraram testemunhos, correspondências e dedicatórias. Henrico questionou importunar ou coagir mortos. Ottavia sugeriu convite intermediado e compensação. Possível consulta na Itália, sem providência confirmada.
+- Aliança “Per sempre tua — 1893”, relógio parado em 3h17 e bailarina de porcelana quebrada. Henrico reconheceu na bailarina uma caixa de música sobreposta, braço intacto, mão masculina calejada dando corda e sete notas. Ottavia cantarolou o restante. Caixa feita para Elisa aos seis anos, destruída em incêndio, bailarina sob guarda a pedido do pai. Ele apareceu quando Henrico reproduziu mentalmente as notas, corrigindo a duração da quarta. **Nome corrigido em mesa, [[Ettore Taddeucci]], filha Elisa Taddeucci.** Sem ligação estabelecida com os Bellandi ou com Pietro de Aldo.
+- Henrico apresentou a mecatrônica. Contato tátil bidirecional com Ettore, calos, cicatriz, pressão, sem tração comprovada. Lembrança do mindinho que Elisa segurava. Tensão do Manto comparada à superfície da água. Ottavia ensinou **Onde o Manto se Adelgaça** em jogo, já pago. Denso na escadaria, mais fino no centro. Henrico distinguiu arquitetura sobreposta e fibras do colete. Segunda ativação revelou a poltrona de Ettore e a escada em espiral do outro lado. Não atravessou o Manto.
+- Ressonância acústica do chão, corrente de ar, sombra dos degraus, círculo de 2,40 m e data MDCCCXCVII. Pressionou lingueta metálica, examinou e acionou argola “E. Taddeucci — Firenze, 1896”. Contrapesos e três retenções abriram o piso de 1897 sobre escada preexistente. Cheiro de sangue antigo, incenso e flores em decomposição. Mãos apontavam para cima. A primeira seguiu sua palma, as demais convergiram. Contato frio, dedos, unhas, murmúrios.
+
+### 23h35–23h51 · Recado e investigação
+
+- Dezessete almas distinguíveis, idiomas diversos. “Moço... moço, por favor...” e o recado a Ottavia de que encontraram o menino. A Besta reagiu ao apetite pelas emoções, presas e rosnado afastaram os espíritos. Henrico relatou a sensação a Ottavia, primeira vez, ausente com Ettore. Ela mencionou Banquete das Paixões, sem conceder o poder. A mulher de trança grisalha e gola alta era [[Zulmira (parteira)]]. [[Bento (espírito do palacete)]] estava desaparecido desde janeiro de 2023. Henrico comprometeu-se a encontrá-lo, Ottavia a ajudá-lo. Ettore desceu à frente e encontrou uma porta nova.
+- **Dossiê, fontes e limites em [[A barreira e o relato de Bento]].** Henrico isolou as batidas, três pontos, inscrições, ciclo, proteção preexistente e marca na cera. Dois críticos bestiais aceitos na cripta. O segundo trouxe Compulsão de Fome. Ao estudar os resíduos pensou na pesquisa do *Vestigium Intrusi*. Desenhou três pregos na poeira, ligou à reunião de 25/11 e explicou a Ottavia como descobriu a interferência. O desenho foi o primeiro acesso dela àquela pista.
+- 23h46, Ettore enviado para inspecionar a propriedade. Henrico entregou o celular reproduzindo a gravação. Ottavia ouviu até as referências aos Orsini e ao ossuário em Santos, devolveu e pediu cópia. Não ouviu necessariamente o restante. Henrico detalhou o mecanismo. Com o Toque do Espírito, Ottavia relatou impressões de duas pessoas e “Abbiamo ancora tempo. La signora è al piano di sopra.” A presença de intrusos, horário de chegada, identidade e objetivo final exigem distinguir vestígios e relatos.
+- Henrico preferiu adiar a taça, admitiu a segunda manifestação e disse que queria ajudar o garoto. Ottavia abriu uma fissura na barreira. Zulmira localizou Bento junto a ela.
+
+### 23h52–23h59 · Primeira conversa com Bento
+
+Zulmira descreveu os dois homens, maleta, fotografias e objetos manuseados. Henrico tranquilizou Bento, chamou-o de herói, prometeu descansar só depois que saíssem, contou o medo de altura e a escada de mão para confortá-lo. Bento temia a reação de Ottavia. Em segredo narrou o sequestro, lugar do cativeiro e a fuga. O menino autorizou contar a Ottavia, preservando-o dos demais. Navio imitado, promessa de trem. Henrico sugeriu refazer a proteção comprometida. Acordo de separar camadas antes de qualquer nova obra, preservando os vestígios.
+
+### 01/12 · 00h00–00h21 · A mesma noite continua
+
+- **00h01.** Henrico manteve isolada a junção inferior esquerda, acompanhando a frequência mesmo sob carga redistribuída. Ottavia desfez os entrelaçamentos. A porta desapareceu, preservando proteção antiga e amostras no arco. Nenhum dano aparente às Âncoras. “Ajudei um garotinho?” Promessa cumprida. Ottavia e Bento se abraçaram. Não atribuir ao protagonista o método de abraço dela.
+- **00h03–00h07.** Bento ofereceu acompanhá-lo para não ter medo. Contato tátil sustentado sem tração, mão no mindinho, lado externo da escada, trem e duas apertadinhas. Henrico prometeu visitas quando possível, explicou responsabilidades, ofereceu piano e sugeriu independência das mãos. Bento combinou ajudar com altura. Ottavia se ofereceu para ensinar o abraço.
+- **00h07–00h15.** Conversa particular sobre crianças, futuro de Bento, adolescência de Henrico, autocobrança e possibilidade de filhos. Confidências resguardadas em [[Ottavia Giovanni — Reservado ao Mestre]]. Acolhimento e promessa de companhia. Henrico transmitiu a Ottavia com autorização o relato de Bento sobre o sino, perguntas, caixas, ossuário, anjo, mar e possível localização em Santos. Ottavia abraçou o menino, afirmou que o amava independentemente de seus segredos. Prometeu tocar até três músicas.
+- **00h16–00h18.** Hipótese de atração em vez de controle integral. Pesquisa proposta de resistência ou alerta para espíritos. Ettore voltou. Zulmira e Bento seguiram para a sala de música. Em particular, o relojoeiro relatou a observação externa do homem do caderno.
+- **00h19–00h21.** Henrico preferiu surpresa e evitar aviso. Ettore ficou encarregado dos demais na cripta. Taça de sangue humano fresco servido por Ottavia, notas de cereja negra e mel, reserva preparada por Matteo. Fome 2 → 1, Compulsão encerrada, presas recolhidas. Ottavia ponderou seguir o homem ou restringir-lhe a saída. Chave de Adelaide deixada na suíte oeste, sem convocação. Ouviram piano. Henrico quer perguntar outro dia sobre o marido de Ottavia e ela se dispôs a contar e mostrar retratos.
+- **Pausa exata.** Escritório antigo, Ottavia junto à cortina, “*Eccolo.*” e “Nosso amigo ainda está lá.” Próxima ação exclusiva do jogador. [[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+### Dados registrados · após 22h29
+
+Normais / Fome, na ordem. Preservar adjudicações e custos da cena.
+
+| Evento | Resultado enviado | Resolução |
+|---|---|---|
+| Primeira interrupção | 5 8 1 1 10 / 5 4 → rerrolou 10 6 5 | 2 → 6, crítico limpo. 1 superficial de Vontade, 6/7. Fome 2 |
+| Segunda interrupção | 6 6 6 6 5 / 8 | 5, um normal dispensado. Fome 1 |
+| Bailarina | 7 7 8 3 6 / 6 | 5 |
+| Contato com Ettore | 8 10 6 8 3 6 / 6 | 6 |
+| Manto I | Despertar 3, 6 2 7 5 9 / 7 6 | Fome 2, 5 sucessos. Entrada repetida por interrupção conta uma vez |
+| Manto II | Despertar 9, 1 10 8 8 5 (4 extra descartado) / 1 3 | 3, Fome 2 |
+| Piso | 10 10 9 6 3 / 3 2 | 6, crítico limpo |
+| Vozes | 7 8 10 6 4 / 10 7 | 8, crítico bestial aceito, retração dos espíritos |
+| Porta e sentidos | 10 10 1 8 7 / 7 2 | 7, crítico limpo |
+| Ocultismo | 10 8 2 1 9 8 / 10 5 | 7, crítico bestial aceito, Compulsão de Fome −2 |
+| Vestígios | 9 10 5 10 8 / 9 2 | 7, crítico limpo com penalidade |
+| Separação | Despertar 7, 10 10 10 / 7 9 | 7, crítico limpo com penalidade |
+| Mão de Bento | 9 7 7 / 7 6 | 5 com penalidade |
+| Taça 00h20 | Sem teste | Fome 1, sem penalidade |
+
+**Continuidade de mesa** · Os dois Despertares de *Onde o Manto se Adelgaça* foram resolvidos com um dado cada. Manter o resultado jogado e aplicar a regra da ficha nos próximos usos elegíveis. A repetição de “Bom, já que raiva…” e a de Bento sobre o cativeiro são retomadas, sem duplicação. Horário corrigido do relato de Bento, 23h57 de 30/11. O próximo dia começa na intervenção das 00h00. Sem rolagem, XP, gasto ou qualquer ação suplementar no salve.

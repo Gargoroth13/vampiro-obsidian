@@ -1,3 +1,17 @@
+## 30/11 às 22h29 → 01/12 às 00h21 · Segunda noite
+
+- 22h29–23h16 · Dedicatória de Ottavia e promessa escrita. Nádia, duas interrupções controladas, Ressonâncias, contatos e conversa sobre hotel. Hipótese sobre consultar Carnacina.
+- 23h · Revisão de agenda registrada apenas no calendário reservado, sem nova comunicação em cena.
+- 23h16–23h34 · Prevenção contra dependência dos primos. Aula sobre Âncoras, Ettore e toque. *Onde o Manto se Adelgaça* aprendido. Henrico localiza e abre escada.
+- 23h35–23h59 · Zulmira, 17 almas, apetite da Besta, barreira intrusa e Compulsão. Henrico identifica vestígios e relaciona o desenho à reunião. Ottavia vê parte da gravação e usa o Toque. Bento conta sua história.
+- 00h00–00h07 · Separação bem-sucedida. Capela aberta, abraço, subida com Bento.
+- 00h08–00h18 · Conversa privada e relatos autorizados. Hipótese de Santos. Ettore volta com notícia do observador.
+- 00h19–00h21 · Taça, Compulsão encerrada. Escritório, última fala já dita. [[Sessão — Segunda noite vampírica (30-11-2026)]] · [[A barreira e o relato de Bento]]
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## 30/11/2026 · 21h49–22h29 · Biblioteca de Ottavia
 
 - Henrico lê a entrada de 17/09/1438 e as anotações sobre vínculos. Às 21h51, Ottavia recorda Augustus. Falam de sua ausência, Gehenna e diablerie.

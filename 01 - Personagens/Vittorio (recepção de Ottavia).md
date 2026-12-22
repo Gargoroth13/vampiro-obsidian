@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Nádia
+
+Recebeu o capacete branco de Nádia. Ottavia o incumbiu de levá-la para casa e providenciar a devolução da motocicleta em 01/12. Não estabelecer retorno, horário ou ciência da intrusão sem cena.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## 30/11 · 22h20 · Disponibilidade para a prática
 
 O primeiro voluntário retornou para casa. A busca por outra pessoa resultou na previsão de uma voluntária para aproximadamente 22h40, conforme informado por Ottavia a Henrico. Até 22h29 não há confirmação de chegada ou alimentação. O conteúdo da conversa privada da biblioteca permanece restrito aos presentes.

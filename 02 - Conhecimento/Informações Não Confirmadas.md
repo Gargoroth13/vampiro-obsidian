@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Hipóteses da capela
+
+Separar em [[A barreira e o relato de Bento]] a observação da marca, depoimentos de 25/11, Toque do Espírito, falas de Zulmira, Bento e Ettore. Sem autoria provada, ligação automática com Sepulcro, identificação do ossuário, certeza de controle total pelo sino ou papel confirmado do observador.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## 30/11 às 22h29 · Relatos e hipóteses
 
 O encontro de Ottavia com Augustus em 1984 é um relato dela. A hipótese de torpor continua em aberto. A persistência de consciências após diablerie e as histórias sobre Tremere, Saulot e Goratrix foram discutidas, sem demonstração nesta cena.

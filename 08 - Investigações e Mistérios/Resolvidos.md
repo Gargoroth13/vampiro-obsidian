@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Resgate
+
+Bento reencontrado e libertado com os demais. Porta dissolvida, proteção preexistente e amostras preservadas. Compulsão encerrada na copa. Autores, destino das outras almas e segurança continuam em [[A barreira e o relato de Bento]].
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # 27/11 ~20h40 — Emilio libertado sem resgate
 Vivo ferido, atendimento/proteção, recuperação em curso. Lívia, chantagem, documentos e fundação NÃO resolvidos. Contenção segunda camada concluída 28/11, sem garantia absoluta.
 

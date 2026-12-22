@@ -1,3 +1,13 @@
+## 01/12/2026 · 00h21 · Escritório e subsolo
+
+- Salão menor com sofá de veludo verde. Copa particular perto da cozinha, refrigerador embutido e estoque de sangue fresco. Antigo escritório do marido de Ottavia no andar superior, escrivaninha, mapas, marinhas, estantes e instrumentos de escrita. Janela dá para o muro em frente ao portão, cortina entreaberta, luzes apagadas. Ponto de pausa.
+- Cripta superior construída em 1897 sobre dependências antigas. Centro com Manto tênue, círculo de 2,40 m, lingueta, argola “E. Taddeucci — Firenze, 1896”, três retenções e placas retráteis. Escada de 47 degraus, três voltas, ferro, marcas espectrais. A porta de carvalho da câmara foi fechada ao saírem. Não presumir que o mecanismo do piso foi fechado.
+- Capela inferior mais antiga, seis colunas, bancos, altar de mármore, Nossa Senhora, candelabros, nichos. Ossuário além dela. Antiga irmandade funerária, 53 Âncoras e quase 90 anos de proteção segundo Ottavia. Ela acolhe espíritos voluntariamente. Dezessete distinguidos na escada não esgotam o total. Barreira espectral de terceiros removida, proteção original mantida. [[A barreira e o relato de Bento]]
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## Biblioteca particular · 30/11 às 22h29
 
 Henrico e Ottavia continuam na biblioteca. O volume azul-escuro consultado por ela voltou à estante alta. O grimório emprestado de 1438 é outro objeto. O tablet foi usado para consultar uma imagem. Não presumir empréstimo do aparelho, transferência de arquivos ou mudança de sala. [[Salve — 30-11-2026 22h29, Biblioteca e promessa de Ottavia]]

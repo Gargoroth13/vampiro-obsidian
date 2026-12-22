@@ -1,3 +1,13 @@
+## 01/12/2026 · 00h21 · Compromissos
+
+- **Cumprido** · Ajudar a tirar Bento e os demais da capela. Guardar a confidência dele, com autorização para Ottavia. Visitas quando a agenda permitir, avisar se atrasar uma combinada. Piano em troca de ajuda com altura. Primeira subida juntos realizada. Ottavia prometeu até três músicas a Bento e se ofereceu para ensinar abraço a Henrico.
+- Ottavia e Henrico prometeram companhia. História e retratos do marido adiados. Pedido de cópia da gravação, sem aceite ou envio confirmado. Travessia futura em companhia, pesquisa dos dois projetos e investigação do cativeiro sem data. Consulta sobre Carnacina sugerida. Não transformar propostas em ordens ou promessas.
+- Contato de Nádia autorizado, evitar expediente. Vittorio incumbido de devolução da moto em 01/12. Conversa sobre mecatrônica pretendida por Ettore. Revisão semanal, caça, Animalismo, música e demais compromissos anteriores preservados.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## 30/11 · Até 22h29 · Biblioteca
 
 - **Ottavia a Henrico** · Acompanhar a primeira expedição às Terras das Sombras quando ele estiver preparado. Reservar algumas noites para os dois e seus grimórios. Ainda sem data. Antes disso, compreender o Manto, as aparições, a proteção espiritual e o retorno.

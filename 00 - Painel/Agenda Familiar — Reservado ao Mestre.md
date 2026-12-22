@@ -1,3 +1,11 @@
+## Reservado · virada de 01/12
+
+Ler a atualização individual do calendário. Isabella já comunicou o Abraço aos pais dele e a Aldo. Respeitar os limites de informação de cada um. Chiara tem reunião de vedação pela manhã. Encaminhamento de Beatrice Valenti pendente. Nenhuma confidência do palacete se tornou familiar por decorrência.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # Agenda viva — complemento prioritário
 Consultar [[Calendário Vivo dos NPCs — Reservado ao Mestre]] a cada mudança de dia, registrar vida e ações familiares independentes e atualizar esta agenda conforme resultados. Isa sabe Abraço; outros familiares ainda sem confirmação recebida em cena.
 

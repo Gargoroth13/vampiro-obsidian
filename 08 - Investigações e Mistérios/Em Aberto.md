@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Homem no muro
+
+**Capela, cativeiro e observador** · [[A barreira e o relato de Bento]]. Porta removida. Investigar identidade e intenção do homem no muro, autoria e acesso ao palacete, objetos examinados, possível ligação do selo com a Confraria, hipóteses de Santos e sinos. Sem atribuir mandante, rota, participação voluntária ou vínculo a Sepulcro. A investigação sensorial dos vestígios foi concluída.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## Sorano · aberto em conversa de 30/11, biblioteca
 
 - O que restou das fotografias dos três ou quatro livros? A página 9 do diário de Beckett foi localizada no OneDrive. Henrico acredita que o restante possa estar no computador na casa de Aldo.

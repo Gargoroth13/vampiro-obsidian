@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Vínculos
+
+Ottavia e Henrico, vínculo materno reforçado pela dedicatória, humor, lições, confidências e proteção a Bento. Promessa de companhia. Laço de Sangue continua 1/3. Bento chama Henrico de senhor, aceita “grandão”, ofereceu companhia na escada e pediu visitas. Ettore aprecia mecatrônica e o primeiro aperto de mão, assustou-se com a Besta. Nádia voluntária e possível contato, sem aquisição automática de Antecedente. [[Sessão — Segunda noite vampírica (30-11-2026)]]
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # 30/11 02h20 — vínculo senhora/descendente
 Henrico e Ottavia reafirmaram lealdade voluntária, respeito com liberdade de discordar, afeto maternal e responsabilidade recíproca. Confiança cresceu com relato do casamento e investigação, treinamento e luta amistosa. Laço inicial 1/3 voluntário após pequeno gole 02h19 com condição de não repetir até passar; não confundir afeição anterior com efeito sobrenatural, não coagir. Ottavia deseja conhecer Isabella e facilitar visitas Lorenzo; não anunciar novo descendente antes de preparo. [[Salve — 30-11-2026 02h20, Disciplinas e vínculo de Sangue]]
 

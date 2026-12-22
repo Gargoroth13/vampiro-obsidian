@@ -1,3 +1,11 @@
+## Reservado · virada de 01/12
+
+O espírito no muro é uma observação de Ettore, confirmada em parte por Ottavia. Não o classificar automaticamente como inimigo. Investigações de terceiros exigem meios e notícia do ocorrido. O selo não comprova autoria, nem três pregos equiparam todos os mistérios. Conservar os relógios e dependências existentes.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # Agenda viva — complemento prioritário
 Consultar [[Calendário Vivo dos NPCs — Reservado ao Mestre]] ao trocar dia; antagonistas agem por objetivos, capacidade e conhecimento próprios. Não atribuir ódio ou evento por mera linha de intenção.
 

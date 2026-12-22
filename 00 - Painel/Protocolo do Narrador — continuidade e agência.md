@@ -1,3 +1,11 @@
+## Convenções reafirmadas até 01/12 às 00h21
+
+O jogador reforçou que Ottavia e demais NPCs não leem pensamentos, intenções ou notas mentais. Exigir meio causal também para conclusões e descobertas de Henrico. Preservar autoria das pistas. Conferir nomes e sobrenomes no vault antes de criar personagens. Ao finalizar alimentação, Henrico fecha as feridas por padrão salvo declaração contrária. Ao esgotar pistas, encerrar a busca sem inventar outra só por insistência. Dados V5 e custos conforme [[Henrico Giovanni — Ficha V5]]. Em crítico com Fome, oferecer Vontade elegível antes de aplicar consequência.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # Reforço OOC — calendário contínuo, 30/11 19h50 ficção
 Orientação expressa do jogador: atualizar agenda **a qualquer momento**, incluir planos/ações reservados ao mestre, respostas pendentes (ex. Beatrice), compromissos independentes e eventos futuros mesmo distantes, inclusive criados autonomamente pelo narrador conforme ficha e causalidade. Revisar diariamente e no despertar, atualizar quando surge nova intenção/resultado, distinguir conhecimento e estado, não revelar conteúdo reservado ao jogador. Persistir no salve. Não inventar ação de Henrico, não executar fora do tempo ficcional.
 

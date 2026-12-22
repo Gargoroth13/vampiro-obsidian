@@ -1,3 +1,131 @@
+## Virada já processada · terça-feira · 01/12/2026 · 00h21
+
+### Fechamento de 30/11
+
+- 22h29–23h16 · Dedicatória, chegada e prática de Nádia confirmadas. Primeiro voluntário já fora. Vittorio incumbido de levá-la. Outras aulas previstas sem nova realização confirmada.
+- 22h29–23h · Revisão interna de Beatrice Valenti encerrada por ora. Questão de autorização ainda em aberto, resposta adiada para reavaliação à tarde de 01/12. Sem data marcada ou comunicação a Aldo. Convite entregue a Lorenzo permanece em avaliação, sem confirmação. Sem fonte nova para terceiros localizarem Enzo. Sem avanço extra ou custo colateral adicional nos cinco relógios.
+- 23h16–23h59 · Contato, lição do Manto, porta na capela, busca de Bento, relatório pendente de Ettore. As restantes linhas diárias de 30/11 sem resolução posterior expressa ficam sem confirmação, não presumir mensagens, avanços ou resultados. Preservar eventos futuros e compromissos já confirmados.
+- **01/12, 00h00–00h21** · Intervenção, capela aberta, moradores livres, confidências, retorno de Ettore, sangue e observação na janela. Não duplicar na próxima consulta. A virada ocorreu durante a segunda noite. Ver [[Sessão — Segunda noite vampírica (30-11-2026)]] e [[Matriz de Conhecimento]].
+
+### Agenda individual de 01/12
+
+Planos até revisão. Não propagar bastidores aos personagens. Ao despertar, adjudicar janelas decorridas neste mesmo dia. Linhas futuras de 02/12 em diante continuam valendo conforme as atualizações abaixo.
+
+| Personagem | Janela, rotina ou condição |
+|---|---|
+| [[Adelaide (espírito da chave)]] | Madrugada · permanece além do Manto. Pode ser consultada se houver convocação. Não antecipar reconhecimento. |
+| [[Adriano Ferretti]] | Comercial · clientes e patrimônio privado. Noite livre para compromissos próprios. |
+| [[Agnes]] | Madrugada · observar limites da contenção de Domenico, sem manifestação presumida. |
+| [[Aldo Giovanni]] | Tarde · conferir eventual resposta de Valenti. Até 03/12 estudar coordenação com Roberto e o custo de sondar Enzo. |
+| [[Alessandro Benedetti]] | Revisão na virada · Paradeiro atual não verificado, última notícia de Turim há ~15 anos. Manter em revisão, sem atribuir atividade atual como fato. |
+| [[Alessandro Vescovi]] | Comercial · tratar prejuízo com os filhos. Sem notícia automática da gravação ou do palacete. |
+| [[Ariane Prado — Reservado ao Mestre]] | Noite · conferir viabilidade de obter um fragmento de câmera, preservar as fontes. |
+| [[Armando Ferraz]] | Manhã · rever segurança familiar e possibilidade de retorno a Helena. |
+| [[Artur Vescovi]] | Comercial · recompor negócios com Clara após o galpão. |
+| [[Augusto (doador de Ottavia)]] | Dia · atividades pessoais com a família, sem nova doação marcada. |
+| [[Augustus Giovanni]] | Revisão na virada · Não atribuir rotina visível ou paradeiro, revisar apenas no âmbito reservado do mistério, conforme causalidade. |
+| [[Beatrice (espírito veneziano)]] | Noite · preservar vínculo com o medalhão. Sem convocação prevista. |
+| [[Beatrice Valenti]] | Tarde · se esclarecida a autorização, avaliar proposta a Aldo. Não há encontro reservado. |
+| [[Beatriz Valença]] | Revisão na virada · Desaparecida, não fixar atividade/paradeiro sem resolver a continuidade. Helena mantém sua busca. |
+| [[Bruno Marchetti]] | Tarde · disponibilidade para a equipe conforme demanda. Descanso se liberado. |
+| [[Carmela (vizinha de Emilio)]] | Manhã · rotina doméstica, considerar procurar notícia de Emilio sem conhecer o sequestro. |
+| [[Caterina Bellucci]] | Madrugada · percurso no Manto, sem manifestação presumida. |
+| [[Caterina Giovanni]] | Revisão na virada · Localização e condição não confirmadas, não agendar ação concreta sem base. |
+| [[Cecília Arantes Giovanni]] | Dia · agenda do escritório, rever vedação e se deseja retomar contato com o filho. |
+| [[Cesare Bellandi]] | Revisão na virada · Paradeiro não confirmado, revisar o mistério sem atribuir atividade específica. |
+| [[Chiara Giovanni]] | Manhã · reunião de vedação com fornecedor. Preparar contrato e levantamento reservado para sexta se houver condições. |
+| [[Clara Vescovi]] | Dia · revisar compromissos comerciais e obrigações com Artur. |
+| [[Cláudio Nascimento]] | Dia · segurança de esposa e filha. Só retomar contato se for seguro. |
+| [[Dante Giovanni]] | Comercial · comparar prazos e acessos em disputa na administradora. Não ganha notícia da cripta. |
+| [[Dario Nascimento]] | Revisão na virada · Desaparecido, preservar estado reservado e revisar causalidade, não inventar reaparição. |
+| [[Domenico]] | Madrugada · sob contenção. Verificar sua vontade apenas se houver interlocução possível. |
+| [[Eduardo Sampaio]] | Dia · recuperação e contato familiar se disponível, sem inferir alta. |
+| [[Elena Giovanni]] | Revisão na virada · Nome em cadastro apenas, manter em revisão, não inventar rotina ou parentesco antes de concepção coerente. |
+| [[Eleonora Giovanni]] | Noite italiana · interesses próprios em Florença. Não presumir recebimento de carta. |
+| [[Elisabetta Marchetti]] | Revisão noturna · música e lembranças, sem convocação ou gravação automática. |
+| [[Emilio Conti]] | Manhã · repouso protegido, rever o que pode esclarecer sobre Lívia. |
+| [[Enzo Bellini]] | Comercial · compromissos profissionais e segurança, sem atualização da versão de Emilio. |
+| [[Ernesto (espírito do palacete)]] | Madrugada · percurso habitual, distinguir de qualquer espírito não reconhecido. |
+| [[Gino Caruso]] | Noite · pendências de pagamento e segurança dos contatos, sem conhecimento do observador. |
+| [[Giuliano (descendente de Ottavia)]] | Revisão na virada · Morte Final confirmada por relato de Ottavia, nenhuma atividade autônoma atual, sem presumir espírito. |
+| [[Helena Duarte (biomédica)]] | Manhã · laboratório, Beatriz e possível continuidade com Armando. Sem ciência do Abraço. |
+| [[Helena Voss]] | Revisão na virada · Identidade e paradeiro incertos, nenhuma atividade presente atribuída sem resolver o mistério. |
+| [[Henrico Giovanni]] | Toda a data · ações exclusivamente do jogador. |
+| [[Isabella Moretti]] | Dia · preparar audiência de 02/12, acompanhar projeto com Chiara. Jantar de 04/12 não comunicado. |
+| [[Joana Ferrugem Reis]] | Noite · consultar trabalhadores sobre cobertura de dois funcionários, sem abordar Cláudio. |
+| [[Leandro Vasconcelos]] | Noite · revisar situação territorial e sinais de exposição disponíveis. |
+| [[Lorenzo]] | Madrugada ou anoitecer · decidir resposta ao convite para hoje. Conferir contenção e condições. Contato com Isa até 02/12 se tiver canal. |
+| [[Ludovico Bellandi]] | Revisão na virada · Supostamente desaparecido há décadas, manter revisão do mistério sem ação presente definida. |
+| [[Luísa Giovanni]] | Dia · parecer ambiental. Avaliar troca casual com o irmão conforme rotina. |
+| [[Lívia Conti]] | Revisão na virada · Desaparecida, preservar condição desconhecida, sem inventar deslocamento ou contato. |
+| [[Marcantonio Giovanni]] | Noite italiana · compromissos em Veneza. Sem notícia automática do novo irmão. |
+| [[Marcelo (galpão Vescovi)]] | Turno · reavaliar ausência de Toninho conforme relatos acessíveis. |
+| [[Marcelo (segurança do galpão Ipiranga)]] | Turno · vigilância conforme ordens próprias. |
+| [[Marcelo Vieira]] | Revisão na virada · Paradeiro/condição após confronto não confirmados, revisar a situação da segurança sem inventar recuperação ou vingança. |
+| [[Marina (Archivio Bellini)]] | Dia · catalogação no Archivio e logística de novas demandas. |
+| [[Marina]] | Noite · compromissos na Maison Belle. Sem acordo permanente de doação. |
+| [[Marta Azevedo]] | Tarde · verificar notícias por Patrícia se houver canal seguro. |
+| [[Matteo (chef de Ottavia)]] | Dia · repor insumos da cozinha e preparar cardápio sem acesso às conversas privadas. |
+| [[Matteo Giovanni]] | Noite · investigação própria de Bellandi. Considerar buscar notícias do primo. |
+| [[Maurício (Il Notturno)]] | Noite · recepção e segurança do Il Notturno. |
+| [[Maurício Ferraz]] | Revisão na virada · Morte alegada, não verificada, não agendar atos nem declarar falecimento confirmado. |
+| [[Maurício Salvetti]] | Dia · verificar prazos da fundação e obrigações vigentes. |
+| [[Ottavia Giovanni]] | 00h21 · observa o muro. Depois rever segurança, vítimas e piano conforme cena. Visita de Lorenzo à noite só se confirmar. |
+| [[Patrícia (arquivo de Marta)]] | Comercial · arquivo e eventuais solicitações de Marta. |
+| [[Pietro]] | Dia · disponibilidade para Aldo, rever necessidades de Emilio. |
+| [[Rafael Moreira]] | Manhã · clientes e oficina com Diego. Verificar Lancer se surgir informação, sem ligação automática. |
+| [[Ricardo (conferente Vettore)]] | Turno · conferência Vettore e divergências sob sua responsabilidade. |
+| [[Roberto Giovanni]] | Dia · família, eventual retorno de Sérgio e preparação do jantar privado de 03/12. |
+| [[Sandro Ricci]] | Dia · veículo, escala e descanso da equipe. |
+| [[Silvano Rizzi]] | Noite · negócios no Brás e atenção à família. |
+| [[Steffano (cantina)]] | Dia · fornecedores e serviço da cantina. |
+| [[Sílvia]] | Noite · conferir equipe e turnos da Maison Belle. |
+| [[Teresa (Consolação)]] | Noite · agenda privada e sigilo dos atendimentos. |
+| [[Teresa Bellini]] | Revisão na virada · Desaparecimento alegado desde 1998, sem rotina ou retorno estabelecido. |
+| [[Tommaso Giovanni]] | Revisão na virada · Desaparecido há décadas, preservar mistério sem inventar atividade presente. |
+| [[Toninho]] | Revisão na virada · Morto em 25/11, não age. Consequências do desaparecimento podem ser percebidas por terceiros legitimamente. |
+| [[Valentina Ricci]] | Comercial · andamento da joia e fornecedores. Não prometer prazo ou avisar Isabella. |
+| [[Valéria Mancini Giovanni]] | Dia · importação, distribuição e horário possível com Isa. |
+| [[Verônica Leme]] | Dia · pautas e eventual perícia da gravação, sem publicação automática. |
+| [[Vicente]] | Noite · organização da Reserva da Casa. |
+| [[Vittoria Giovanni]] | Revisão na virada · Morte relatada, natureza e manifestação atuais incertas. Revisar mistério sem agendar atividade autônoma não sustentada. |
+| [[Vittorio (recepção de Ottavia)]] | Madrugada · deslocamento após saída com Nádia a confirmar. Dia · coordenar devolução da moto. Suíte só se solicitada. |
+| [[Vittorio Mancini]] | Dia · repouso conforme quadro clínico. |
+| [[Vittorio Salviati]] | Dia · acompanhar sua parte do acordo sem presumir recado. |
+| [[Álvaro Bellini]] | Comercial · demandas do Archivio e custódia diante de proposta real. |
+| [[Tiago (manutenção San Michele)]] | Dia · contato com irmã e antigos colegas apenas se seguro. |
+| [[Diego (oficina de Rafael)]] | Manhã · serviços e agenda da oficina com Rafael. |
+| [[Camila (fisioterapeuta)]] | Dia · pacientes e planos pessoais. |
+| [[Camila (clínica de fertilidade)]] | Dia · laboratório, sigilo e trâmites de rotina. |
+| [[Dr. Marcelo (clínica de fertilidade)]] | Dia · consultas, pendências sem antecipar comunicações. |
+| [[Sérgio (contato de Roberto)]] | Comercial · verificar dados sobre Vieira dentro do acesso disponível. |
+| [[André (portaria da cobertura)]] | Turno · portaria e acesso ao prédio da Paulista. |
+| [[Vincenzo (segurança Giovanni)]] | Revisão na virada · Paradeiro/condição incertos, não confirmar deslocamento ou atividade sem fonte. |
+| [[Oliveira (equipe de Vieira)]] | Revisão na virada · Estado desconhecido, não agendar retorno nem declarar morte. |
+| [[Júlia (filha de Cláudio)]] | Dia · rotina familiar protegida, sem fixar localização. |
+| [[Mihail (Gangrel)]] | Revisão na virada · Mencionado por Ottavia às 02h16, última referência séc XVII. Condição/paradeiro desconhecidos, sem atividade atual inventada. |
+| [[Claudius Giovanni]] | Revisão na virada · Mencionado como figura influente, condição/paradeiro atual não verificados. Revisão somente, sem rotina inventada. |
+| [[Ambrogino Giovanni]] | Revisão na virada · Mencionado como figura influente, condição/paradeiro atual não verificados. Revisão somente, sem rotina inventada. |
+| [[Nádia Furtado]] | Dia de folga. Aguardar devolução da moto, sem novo encontro acertado. |
+| [[Ettore Taddeucci]] | Madrugada · ficar na cripta e auxiliar moradores. Voltar se houver dificuldade. Sem nova aproximação ao observador. |
+| [[Bento (espírito do palacete)]] | Madrugada · sala de música com Zulmira. Aguardar Ottavia. Sem aula imposta. |
+| [[Zulmira (parteira)]] | Madrugada · acompanhar Bento. Avaliar retorno à capela quando ele se acalmar. |
+| [[Afonso (espírito do palacete)]] | Madrugada · situação após abertura a verificar, localização incerta. |
+| [[Observador do caderno]] | 00h21 · confirmado no muro. Próximo movimento condicionado ao que perceber. Não presumir conhecimento da observação. |
+| [[Guillermo (irmão de Henrico) — Reservado ao Mestre]] | Revisão · sem contato ou movimentação estabelecida. Manter limite de confidencialidade. |
+| Visitante veneziano | Noite de Veneza · avaliar dois nomes por canal independente. Não presumir relação com a invasão. |
+| Gabriel, filho de Nádia | Dia · estudos para vestibular, sem ligação conhecida à casa. |
+| Ricardo, ex de Nádia | Dia · situação de pensão segundo relato dela. Nenhum movimento confirmado. |
+| Elisa Taddeucci | Histórico · morte relatada. Sem espírito ou ação presumida. |
+
+### Compromissos adicionais
+
+Piano com Bento nesta madrugada, sem hora fixa. Acordo de visitas sujeito às responsabilidades de Henrico. Abraço, conversa sobre o marido, mecatrônica e pesquisa de proteção individual sem data. Rever proteção do palacete e preservação de amostras conforme segurança, sem investigação ou expedição automática. Pesquisa de vínculo de 07–13/12 mantida. Última leitura da gravação incompleta.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # Revisão reservada · 30/11/2026 · 22h29
 
 - 22h20 · Atualização da janela aberta após 21h49. O primeiro voluntário já voltou para casa. Após mensagem no celular, Ottavia comunica a Henrico que há uma voluntária prevista para cerca de 22h40. Disponibilidade verificada. Chegada, condições e prática ainda não confirmadas. Conferir ao cruzar a janela.

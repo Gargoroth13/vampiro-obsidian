@@ -1,3 +1,16 @@
+## 01/12 · Limites de conhecimento às 00h21
+
+- **Henrico** percebeu as emoções e o apetite, os materiais, o perfil aromático, torções, intervalo de renovação e desenho do anel. Conhece o depoimento privado de Bento, o que os NPCs disseram a ele e o relatório de Ettore. Não viu pessoalmente o observador em ação.
+- **Ottavia** reconheceu a interferência após Henrico explicar e viu o desenho na poeira. Ouviu o nome da Confraria e a exposição dele, viu apenas o trecho da gravação até a menção aos Orsini e Santos. Encontrou vitae e obteve a impressão da cera por esforço próprio. Ele explicou as três junções, sentidos, inscrições, sequência, pausa e aplicação em etapas. Não transferir automaticamente cheiro específico da amostra, notas mentais, intenções, conclusões ou restante do vídeo. Sem cópia.
+- **Segredo de Bento.** Com autorização dele, Henrico contou a Ottavia sobre medo da reação dela, sino, perda do controle, interrogatório, local com ossos, mar e navios, jardim, anjo danificado e sino maior. Santos foi hipótese dele. Não presumir que contou cada detalhe, em especial engano sobre a mãe, porta aberta deliberadamente ou medo de ser seguido. Preservar confidência dos demais.
+- **Ettore** ouviu a menção ao grupo antes da inspeção, viu a primeira manifestação da Besta e a antiga porta. Ausente na maior parte da investigação e conversa particular. Relatou o observador a Henrico e Ottavia. **Bento e Zulmira** já tinham saído quando deu o relato. Afonso, Adelaide, Lorenzo, demais moradores e familiares sem atualização automática.
+- **Nádia** ouviu Isabella ser mencionada, ignora relação e identidade. Sem acesso ao subsolo ou ao relato sobre os primos. Confidências pessoais em [[Ottavia Giovanni — Reservado ao Mestre]]. Não divulgar a Isabella ou à família por inferência.
+- **Reservado** · Revisão de Beatrice Valenti até 23h permaneceu interna. Sem notícia para Aldo ou Henrico.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## 30/11 · Biblioteca · conhecimento até 22h29
 
 - **Henrico** leu parte do primeiro grimório. Conhece os relatos de Ottavia sobre Augustus, a história de Tremere, os Inconnu, o Wassail e as Terras das Sombras. Ouviu o nome *Ex Nihilo* e a promessa condicional. O conhecimento teórico não o habilita a atravessar o Manto.

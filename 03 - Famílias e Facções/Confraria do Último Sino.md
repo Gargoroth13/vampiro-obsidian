@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h21 · Três pregos
+
+Henrico reconheceu a semelhança dos três pregos com impressão na cera. Ottavia recebeu o desenho e ouviu parte do registro de 25/11. Conheceu dois integrantes no passado, segundo ela. Associação a esta invasão continua hipótese. Conferir [[A barreira e o relato de Bento]].
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # Confraria do Último Sino
 > **Nome citado em testemunho interceptado — existência e situação atual não verificadas.** Sessão 25/11/2026, PDF OOC 30/11.
 

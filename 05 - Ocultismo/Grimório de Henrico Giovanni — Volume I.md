@@ -1,3 +1,13 @@
+## 01/12/2026 · 00h21 · Dedicatória e registro
+
+Henrico escreveu novas anotações, pediu e recebeu uma dedicatória de Ottavia segundo a tradição familiar. Registrou a própria promessa de incomodá-la por séculos. Não inventar palavras exatas da dedicatória. O volume de 1438 já foi emprestado separadamente.
+
+**Apenas notas mentais**, “Medo - Picante”, “Raiva - terroso, metálico, defumado” e “Alegria - Doce frutado”. Autoinstrução na alimentação, apetite espiritual, Manto e achados sobre vestígios ainda sem transcrição jogada. Não escrever por Henrico.
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 # 21h49
 Grimório de Ottavia 1438 emprestado, separado do volume I de Henrico; não presumir transcrição ou anotações novas. [[Salve — 30-11-2026 21h49, Grimório de 1438]]
 

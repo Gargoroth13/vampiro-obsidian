@@ -1,3 +1,13 @@
+## 01/12 · Antigo escritório
+
+Dedicou o volume I a Henrico. Supervisão da alimentação com Nádia, aulas e contatos com mortos, abertura da barreira coordenada e reencontro com Bento. Chorou sangue. Prometeu ensinar o abraço, tocar para Bento e falar outro dia do marido, de quem guarda retratos. Ouviu piano ao subir. Seu antigo escritório tem mapas, marinhas e escrivaninha com instrumentos de escrita.
+
+Ottavia viu o observador da janela, última fala “Nosso amigo ainda está lá”. Não lhe atribuir conhecimento do que Henrico ainda não relatou. Ler [[Ottavia Giovanni — Reservado ao Mestre]], [[Matriz de Conhecimento]], [[Sessão — Segunda noite vampírica (30-11-2026)]].
+
+[[Salve — 01-12-2026 00h21, O observador do caderno]]
+
+---
+
 ## 30/11 · 22h29 · Biblioteca
 
 Ottavia contou a Henrico sobre as anotações de 1438 e seu último encontro com Augustus em Veneza em 1984. Ouviu o relato de Sorano, viu a página 9 do diário de Beckett e pediu uma cópia offline do acervo se recuperado. Demonstrou a variação do pulso sob Rubor. Às 22h20 informou que esperavam uma voluntária por volta das 22h40.
