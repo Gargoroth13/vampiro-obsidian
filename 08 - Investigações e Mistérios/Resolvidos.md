@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Intervenção no observador
+
+O observador se apresentou como Amadeo Sarti. Comunicações pelo bracelete interrompidas, bracelete quebrado em três, vínculo com a aliança preservado, contenção retirada e caderno entregue. Sem repetição do teste ou de sua decisão de colaborar. Demais investigações abertas.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12/2026 · 00h21 · Resgate
 
 Bento reencontrado e libertado com os demais. Porta dissolvida, proteção preexistente e amostras preservadas. Compulsão encerrada na copa. Autores, destino das outras almas e segurança continuam em [[A barreira e o relato de Bento]].

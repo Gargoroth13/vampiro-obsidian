@@ -1,3 +1,22 @@
+## 01/12/2026 · 00h30 · Atualização da madrugada, sem nova virada
+
+**Realizado entre 00h21 e 00h30.** Contagem observada por Henrico, intervenção do parapeito, Ottavia na rua, depoimento, ruptura, retirada da contenção e entrega voluntária do caderno. Não houve outro avanço de janela confirmado. As linhas abaixo substituem apenas posições conflitantes deste intervalo na agenda de 01/12.
+
+| Personagem | Estado e próxima janela |
+|---|---|
+| [[Henrico Giovanni]] | 00h30 no escritório. Nenhuma ação automática. |
+| [[Ottavia Giovanni]] | Rua, com caderno e fragmentos. Pretende receber Sarti no salão menor e examinar o parapeito depois. Piano com Bento permanece pendente. |
+| [[Observador do caderno|Amadeo Sarti]] | Livre, voltou por escolha própria e quer conversar com o rapaz. Orientar caminho a Santos é oferta, sem viagem marcada. |
+| [[Afonso (espírito do palacete)]] | Ausente da contagem segundo Sarti. Reavaliar paradeiro com fontes, sem lhe imputar ação. |
+| [[Maestro (ossuário de Santos)]] | Rever como a perda do vínculo poderá ser percebida. A identidade do operador distante segue em aberto. Não atribuir localização, reconhecimento nem contra-ataque como fato. |
+| [[Ettore Taddeucci]] | Citado por Amadeo. Não recebeu notícia automática da libertação. Última incumbência na cripta. |
+
+Demais rotinas e compromissos preservados. Não recriar o dia nem reputar o salão já alcançado.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## Virada já processada · terça-feira · 01/12/2026 · 00h21
 
 ### Fechamento de 30/11

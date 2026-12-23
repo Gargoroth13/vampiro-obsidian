@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Pendências após a libertação
+
+Henrico disse a Ottavia que depois explicaria o último instante. Ela pediu preservar o parapeito para exame posterior e encontrá-los no salão menor. Sem resposta ou deslocamento ainda. Amadeo cumpriu a palavra de entregar o caderno e se ofereceu para orientar o caminho a Santos. Sem expedição combinada. Piano com Bento, cópia da gravação e demais compromissos não foram cancelados.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12/2026 · 00h21 · Compromissos
 
 - **Cumprido** · Ajudar a tirar Bento e os demais da capela. Guardar a confidência dele, com autorização para Ottavia. Visitas quando a agenda permitir, avisar se atrasar uma combinada. Piano em troca de ajuda com altura. Primeira subida juntos realizada. Ottavia prometeu até três músicas a Bento e se ofereceu para ensinar abraço a Henrico.

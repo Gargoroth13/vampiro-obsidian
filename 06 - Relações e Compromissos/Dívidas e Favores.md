@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Amadeo livre
+
+Pedido de libertação atendido com consentimento. Entrega do caderno cumprida por Sarti voluntariamente. Não impor preço, favor, dívida formal ou serviço de guia a partir desse gesto.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 # 29/11
 Aldo presenteou rosário ancestral sem contrapartida, prometeu assumir trabalho/pedido Beatrice e apoio Isa. Lorenzo aceitou instrução Isa como favor de amizade, sem cobrança. Ottavia recebeu partitura de presente, oferece tutela/proteção limitada/possível comparação manuscritos; não se presume dívida mágica, laço de submissão ou sociedade. Não alterar aposta Evo/Alfa nem demais compromissos anteriores.
 

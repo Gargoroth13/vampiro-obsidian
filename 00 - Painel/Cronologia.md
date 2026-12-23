@@ -1,3 +1,13 @@
+## 01/12/2026 · 00h30 · 00h21–00h30 · Amadeo Sarti
+
+- 00h21–00h24 · Henrico observou a lista e o bracelete. Ottavia conteve o espírito. Henrico interrompeu a conexão e gastou 1 de Vontade para rerrolar, restando 5/7.
+- 00h25–00h28 · Amadeo relatou as ordens sobre Afonso e o ossuário em Santos. Henrico reconheceu a torção. Ottavia foi à rua mantendo ligação telefônica. Amadeo aceitou o risco de separação.
+- 00h29 · Libertação com Âncora preservada. Bracelete quebrado e vestígios do crítico bestial. 00h30 · Contenção retirada, caderno entregue espontaneamente. Henrico ainda no escritório. [[Sessão — Segunda noite vampírica (30-11-2026)]]
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 30/11 às 22h29 → 01/12 às 00h21 · Segunda noite
 
 - 22h29–23h16 · Dedicatória de Ottavia e promessa escrita. Nádia, duas interrupções controladas, Ressonâncias, contatos e conversa sobre hotel. Hipótese sobre consultar Carnacina.

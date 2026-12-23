@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Na rua, com Amadeo
+
+Conteve Amadeo a partir do parapeito e reforçou a intervenção para descer. Orientou-o a recordar Giuseppina, isolou o vínculo natural com consentimento e o confirmou intacto. Recolheu três fragmentos e o caderno entregue pelo espírito já livre. Retirou a contenção, convidou-o para o salão menor, chamou Henrico pelo celular. Deseja examinar o parapeito depois.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12 · Antigo escritório
 
 Dedicou o volume I a Henrico. Supervisão da alimentação com Nádia, aulas e contatos com mortos, abertura da barreira coordenada e reencontro com Bento. Chorou sangue. Prometeu ensinar o abraço, tocar para Bento e falar outro dia do marido, de quem guarda retratos. Ouviu piano ao subir. Seu antigo escritório tem mapas, marinhas e escrivaninha com instrumentos de escrita.

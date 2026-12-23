@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Libertação de Amadeo
+
+[[Observador do caderno|Amadeo Sarti]] é o espírito avistado em frente. Sem bracelete ou contenção, preservou ligação natural e aceitou conversar. Abordagem de Adelaide não realizada. [[Afonso (espírito do palacete)]] não apareceu na contagem. Depoimento em [[A barreira e o relato de Bento]].
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12/2026 · 00h21 · Comunidade da capela
 
 Novas fichas de [[Ettore Taddeucci]], [[Bento (espírito do palacete)]], [[Zulmira (parteira)]], [[Afonso (espírito do palacete)]] e [[Observador do caderno]]. Dezessete vozes distinguidas ao tocar a parede. A Besta assustou os presentes. Contato tátil recíproco com Ettore e Bento, sem tração demonstrada. Travessia e materialização permanecem distintas. Depoimentos e situação em [[A barreira e o relato de Bento]].

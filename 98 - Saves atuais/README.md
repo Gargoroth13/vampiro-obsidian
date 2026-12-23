@@ -1,3 +1,13 @@
+# Salve vigente · [[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+**01/12/2026 · 00h30** · Antigo escritório, Henrico ainda junto à janela. Amadeo livre. Ottavia pediu que ele os encontre no salão menor e preserve o parapeito. Aguardar a ação do jogador.
+
+[[Estado Atual]] · [[Sessão — Segunda noite vampírica (30-11-2026)]] · [[Henrico Giovanni — Ficha V5]] · [[Guia de Retomada — Manual do Narrador]]
+
+Histórico de salves anteriores abaixo.
+
+---
+
 ## Salve vigente · 01/12/2026 · 00h21
 
 **[[Salve — 01-12-2026 00h21, O observador do caderno]]**

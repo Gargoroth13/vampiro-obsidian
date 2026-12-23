@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Amadeo Sarti
+
+Henrico e Ottavia ajudaram Amadeo a recuperar a liberdade. Ele entregou o caderno após a contenção e pediu para conhecer o rapaz. Gratidão e disposição para conversar não constituem subordinação ou vínculo sobrenatural. [[Observador do caderno]].
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12/2026 · 00h21 · Vínculos
 
 Ottavia e Henrico, vínculo materno reforçado pela dedicatória, humor, lições, confidências e proteção a Bento. Promessa de companhia. Laço de Sangue continua 1/3. Bento chama Henrico de senhor, aceita “grandão”, ofereceu companhia na escada e pediu visitas. Ettore aprecia mecatrônica e o primeiro aperto de mão, assustou-se com a Besta. Nádia voluntária e possível contato, sem aquisição automática de Antecedente. [[Sessão — Segunda noite vampírica (30-11-2026)]]

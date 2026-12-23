@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Escritório e rua
+
+Janela aberta, luzes apagadas. Três arcos de vitae no parapeito perderam luminosidade após retirada da contenção. Vestígios de Henrico e de Ottavia ainda no local. Não limpar, pedido dela. Última posição de Henrico no escritório. Ottavia cruzou o portão lateral para ir até Sarti. Ottavia e Sarti ainda na rua na última imagem. Reunião proposta no salão menor.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12/2026 · 00h21 · Escritório e subsolo
 
 - Salão menor com sofá de veludo verde. Copa particular perto da cozinha, refrigerador embutido e estoque de sangue fresco. Antigo escritório do marido de Ottavia no andar superior, escrivaninha, mapas, marinhas, estantes e instrumentos de escrita. Janela dá para o muro em frente ao portão, cortina entreaberta, luzes apagadas. Ponto de pausa.

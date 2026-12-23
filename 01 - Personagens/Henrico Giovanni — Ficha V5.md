@@ -3,7 +3,7 @@
 
 > [!info] Segunda noite · 30/11 → 01/12/2026
 > [[Henrico Giovanni|História e registros]] · [[Estado Atual]] · [[#Testes com d10]] · [[#Disciplinas]] · [[#Catálogo de Oblívio]] · [[#Experiência e evolução]]
-> Referência mecânica de [[Salve — 01-12-2026 00h21, O observador do caderno]]. Para retomar a narrativa, consultar [[Estado Atual]].
+> Referência mecânica de [[Salve — 01-12-2026 00h30, A libertação de Amadeo]]. Para retomar a narrativa, consultar [[Estado Atual]].
 
 | Identidade | Sangue | Crônica |
 |---|---|---|
@@ -34,13 +34,13 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 
 ## Estado
 
-*01/12/2026 às 00h21. A penalidade de −2 terminou. A próxima reserva normal sujeita à Fome inclui um dado de Fome.*
+*01/12/2026 às 00h30. A penalidade de −2 terminou. A próxima reserva normal sujeita à Fome inclui um dado de Fome.*
 
 | Marcador | Valor | Observação |
 |---|---|---|
 | Fome | ◆◇◇◇◇　1/5 | Sem frenesi. Compulsão de Fome encerrada às 00h20 |
 | Vitalidade | 7 / 7 | Vigor 3 + 3 de base + 1 de Resiliência. Sem dano registrado. |
-| Força de Vontade | 6 / 7 | Compostura 3 + Determinação 4. 1 dano superficial na primeira interrupção com Nádia |
+| Força de Vontade | 5 / 7 | Compostura 3 + Determinação 4. Dois danos superficiais, Nádia e interrupção do vínculo de Amadeo |
 | Humanidade | ●●●●● ○○○○○　5/10 | Máculas a definir |
 | Laço com Ottavia | ●○○　1/3 | Primeiro gole em 30/11 às 02h19. Evitar nova ingestão direta enquanto houver efeito |
 | Rubor da Vida | Inativo | Sentidos Aguçados e Visão do Oblívio ativos |
@@ -126,7 +126,7 @@ Ver [[#Qualidades]] e [[#Defeitos]] para os efeitos em jogo.
 | 1 | *Sigillum Vinculi* · Selo do Vínculo | Protege a consagração de interferência. Preserva o vínculo natural |
 | ___ | __________ | __________ |
 
-Consultar [[Necromancia]] para custos, preparo e resultados. **Em pesquisa** · *Vestigium Intrusi*, sem poder adquirido. **Desejo atual** · aprender a atravessar o Manto. A manipulação experimental das proteções permanece supervisionada.
+Consultar [[Necromancia]] para custos, preparo e resultados. **Em pesquisa** · *Vestigium Intrusi*, sem poder adquirido. **Desejo atual** · aprender a atravessar o Manto. A manipulação experimental das proteções permanece supervisionada. A interrupção remota foi improvisada pela contenção de Ottavia. Encerrou-se às 00h29, sem conceder poder ou cerimônia. Ver [[Necromancia]].
 
 ## Humanidade e vínculos
 
@@ -284,7 +284,7 @@ A influência mede o que Henrico consegue mobilizar pessoalmente em cada área. 
 | 30/11 | Saldo inicial | Inclui o histórico até a adoção das regras. Quatro Disciplinas em 1 e quatro cerimônias preservadas sem cobrança retroativa. | +15 | 15 |
 | 30/11 | Oblívio 1 → 2 | Prática geral cumprida. Avanço aprovado fora de cena, 5 × 2 XP. | −10 | 5 |
 
-**Controle de XP** · O saldo de 5 XP já inclui as decisões tomadas na pausa das 22h29. Saldo confirmado até 01/12 às 00h21. Cenas posteriores a 22h29 aguardam apuração de recompensas, sem concessão automática por salve.
+**Controle de XP** · O saldo de 5 XP já inclui as decisões tomadas na pausa das 22h29. Saldo confirmado até 01/12 às 00h30. Cenas posteriores a 22h29 aguardam apuração de recompensas, sem concessão automática por salve.
 
 **Escolha confirmada** · *Where the Veil Thins* (Onde o Manto se Adelgaça) está incluído nos 10 XP do avanço. Aprendido em cena na cripta às 23h29, sem XP adicional. Nenhuma cerimônia adicional foi adquirida.
 

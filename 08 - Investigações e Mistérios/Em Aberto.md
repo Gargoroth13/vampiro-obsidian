@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Afonso, o Maestro e os resíduos
+
+Segundo Amadeo, Afonso não apareceu entre os 17. O que viu, onde está e por que o procuravam? Verificar o depoimento de Sarti, a custódia da aliança, o caderno, os fragmentos e a conexão com Santos. Examinar resíduos no parapeito e risco de reconhecimento. Acompanhamento em [[A barreira e o relato de Bento]].
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12/2026 · 00h21 · Homem no muro
 
 **Capela, cativeiro e observador** · [[A barreira e o relato de Bento]]. Porta removida. Investigar identidade e intenção do homem no muro, autoria e acesso ao palacete, objetos examinados, possível ligação do selo com a Confraria, hipóteses de Santos e sinos. Sem atribuir mandante, rota, participação voluntária ou vínculo a Sepulcro. A investigação sensorial dos vestígios foi concluída.

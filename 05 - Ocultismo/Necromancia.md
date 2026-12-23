@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Experiência de interrupção remota
+
+A contenção de Ottavia ofereceu acesso ao ponto onde o filamento a cruzava. Círculo exterior mantinha o perímetro. Henrico separou fluxos de ida e volta, acompanhou três ramos e conteve a retração enquanto Ottavia libertava a ligação prateada. Contato recíproco e resíduos na ruptura são consequências do crítico bestial. Elementos para *Vestigium Intrusi*, sem técnica nova dominada, rastreio automático ou habilitação para repetir sozinho. Nenhum efeito sustentado restante.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12/2026 · 00h21 · Manto, contato e separação
 
 Henrico aprendeu *Onde o Manto se Adelgaça* às 23h29. Duas ativações, comparação de resistência e arquitetura com a Visão do Oblívio ativa. Sem travessia. Contatos táteis experimentais com Ettore e Bento, não materialização. Banquete das Paixões explicado, não aprendido. Dois críticos brutais com apetite por almas, sem consumir nenhuma. Compulsão já encerrada.

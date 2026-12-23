@@ -1,3 +1,17 @@
+## 01/12/2026 · 00h30 · O observador se apresenta como Amadeo Sarti
+
+### Evidências e testemunho
+
+- Na janela, Henrico viu o desenho e os horários no caderno, o bracelete e o filamento. O registro da abertura coincide com a capela. Série exata na [[Sessão — Segunda noite vampírica (30-11-2026)]]. Ottavia recebeu o caderno, ainda sem leitura integral. O bloqueio do fluxo cessou a dor e a voz segundo Sarti.
+- [[Observador do caderno|Amadeo]] contava 18 esperados, incluindo Ettore. Contou 17, faltava Afonso, que deveria comunicar se saísse. Quando informou a falta, recebeu ordem de entrar. Não concluir que cada um dos 17 seja necessariamente um dos 17 da escadaria. Localizar Afonso continua pendente.
+- A testemunha atribui a ordem ao [[Maestro (ossuário de Santos)]]. Diz ter recebido o bracelete em 1962 em antigo ossuário particular perto do porto de Santos. Sabe chegar, sem endereço. Confirmou a estátua em resposta a pergunta dirigida. O relato reforça a hipótese de Santos. Não atribuir a propriedade aos Orsini ou a autoria à Confraria sem outras evidências.
+- Henrico reconheceu configurações residuais muito semelhantes na influência remota e na capela e comunicou a conclusão a Ottavia. Preservar indício e incerteza. Sinete com três pregos citado por Amadeo em libertação anterior. Não equiparar automaticamente os exemplares.
+- Amadeo aceitou o risco de separação. O bracelete foi destruído e a ligação natural sobreviveu. Caderno e fragmentos com Ottavia. Restam vestígios no escritório e na extremidade remota. Ver [[Matriz de Conhecimento]] e [[Necromancia]]. A conversa no salão ainda não começou.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 # A barreira e o relato de Bento
 
 **Atualizado em 01/12/2026 às 00h21** · [[Salve — 01-12-2026 00h21, O observador do caderno]] · [[Sessão — Segunda noite vampírica (30-11-2026)]]

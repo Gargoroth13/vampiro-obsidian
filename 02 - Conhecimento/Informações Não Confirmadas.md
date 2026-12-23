@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Relato de Sarti
+
+Afonso ausente da contagem não implica que saiu. Motivo da vigilância, identidade do Maestro, papel da Confraria, custódia da aliança, contingente e endereço do ossuário dependem de verificação. O anjo decapitado foi sugerido na pergunta de Ottavia. Sarti diz saber o caminho. Coincidência de torções dá apoio à hipótese de autoria comum, sem identificação conclusiva.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12/2026 · 00h21 · Hipóteses da capela
 
 Separar em [[A barreira e o relato de Bento]] a observação da marca, depoimentos de 25/11, Toque do Espírito, falas de Zulmira, Bento e Ettore. Sem autoria provada, ligação automática com Sepulcro, identificação do ossuário, certeza de controle total pelo sino ou papel confirmado do observador.

@@ -1,3 +1,14 @@
+## 01/12/2026 · 00h30 · Separação de conhecimento · 00h21–00h30
+
+- **Henrico** viu trechos do caderno, fluxo recíproco, três ramificações e torção semelhante à da capela. Informou Ottavia dos principais horários, hipótese da contagem, bracelete e semelhança. Percebeu contato remoto e resíduo quando a Besta puxou de volta. Não explicou o desfecho. Não atribuir-lhe leitura integral do caderno.
+- **Ottavia** viu o bracelete após indicação, ouviu o relato, interrogou Sarti e identificou as duas ligações. Notou o avanço final, mas ouviu só a promessa de explicação posterior. Recebeu o caderno, sem leitura completa narrada.
+- **Amadeo** viu os dois interventores, ficou livre e escolheu conversar. Seu depoimento sobre Afonso, sinete, aliança, Maestro e Santos chegou à dupla pela conversa entre rua e janela e depois por telefone. Não presumir que conheça a pesquisa de Henrico.
+- **Consciência remota** percebeu oposição e contato. Pode haver vestígios investigáveis. Não presumir identificação, acesso ao diálogo, localização de Henrico por esse meio ou que a pulsação inicial transmitiu uma mensagem completa. Ninguém avisou os demais moradores em cena.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12 · Limites de conhecimento às 00h21
 
 - **Henrico** percebeu as emoções e o apetite, os materiais, o perfil aromático, torções, intervalo de renovação e desenho do anel. Conhece o depoimento privado de Bento, o que os NPCs disseram a ele e o relatório de Ettore. Não viu pessoalmente o observador em ação.

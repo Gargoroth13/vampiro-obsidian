@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Caderno, aliança e fragmentos
+
+Ottavia recebeu o caderno espectral de Amadeo, com desenho da fachada, cruzes, linhas, horários, números e descrições. Ele disse que as ordens não estão escritas. Registro lido parcialmente em [[Sessão — Segunda noite vampírica (30-11-2026)]]. Bracelete do pulso direito quebrado em três fragmentos recolhidos por ela no plano espiritual. Não converter em objetos materiais automaticamente. Segundo Amadeo, a aliança de Giuseppina está com o Maestro. Parapeito com resíduos, sem coleta. Telefone de Henrico usado na conversa, sem nova troca de posse.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12/2026 · 00h21 · Inventário e vestígios
 
 - Chave de Adelaide selada na suíte oeste. Celular com gravação parcial do galpão de volta a Henrico. Ottavia pediu cópia, sem envio. Dedicatória no volume I. Livro de 1438 emprestado separadamente.

@@ -152,3 +152,53 @@ Normais / Fome, na ordem. Preservar adjudicações e custos da cena.
 | Taça 00h20 | Sem teste | Fome 1, sem penalidade |
 
 **Continuidade de mesa** · Os dois Despertares de *Onde o Manto se Adelgaça* foram resolvidos com um dado cada. Manter o resultado jogado e aplicar a regra da ficha nos próximos usos elegíveis. A repetição de “Bom, já que raiva…” e a de Bento sobre o cativeiro são retomadas, sem duplicação. Horário corrigido do relato de Bento, 23h57 de 30/11. O próximo dia começa na intervenção das 00h00. Sem rolagem, XP, gasto ou qualquer ação suplementar no salve.
+
+---
+
+## 01/12 · 00h21–00h30 · O observador e a libertação de Amadeo
+
+### 00h21–00h24 · Janela do escritório
+
+Henrico olhou meio escondido pela abertura da cortina. Mantinha Sentidos Aguçados e Visão do Oblívio. Do outro lado da rua, um homem com terno cinza de três peças e chapéu de feltro contava em italiano, escrevia com lápis e consultava relógio de prata. Parecia acompanhar deslocamentos através das paredes. Henrico leu parte do caderno inclinado. À esquerda, desenho da fachada com cruzes nas janelas e linhas abaixo do terreno. À direita, os seguintes registros.
+
+| Hora | Anotação |
+|---|---|
+| 23h42 e 23h50 | 0 em ambas |
+| 23h54 | *Apertura parziale* |
+| 00h01 | *Aperta* |
+| 00h06 | 2 |
+| 00h12 | 11 |
+| 00h17 e 00h22 | 17 em ambas |
+
+Henrico ouviu “E adesso come diavolo faccio a spiegarglielo...?” e explicou a Ottavia a correlação com a abertura, a dispersão dos espíritos e a preocupação do homem. Ela relacionou os dois primeiros a Bento e Zulmira. Henrico indicou o bracelete no pulso direito e o filamento negro pelo muro. Ottavia examinou-o. O fio tensionou, o homem mostrou dor e respondeu “Sì, signore. Sì... Ho capito.” Ao vê-lo levantar, Henrico pediu ação rápida.
+
+### 00h24–00h26 · Contenção e voz interrompida
+
+Ottavia abriu a janela e traçou três arcos concêntricos com vitae no parapeito. “Terra, retine. Umbra, custodi. Mortue, permane.” As sombras convergiram e o espírito ficou restrito a um perímetro. Uma pulsação saiu do bracelete. O metal apertou o pulso e o homem caiu de joelhos. Henrico decidiu interferir. A contenção de Ottavia serviu de condutora até a intersecção dos vínculos. Ela avisou que o círculo exterior sustentava o perímetro. “Ah mas não mesmo”, disse Henrico. Rerrolou com Vontade, bloqueou o fluxo nos dois sentidos e o espírito deixou de ouvir a voz. Nenhuma nova ativação no restante da intervenção.
+
+O homem se apresentou como Amadeo Sarti. Falou em português e italiano. Esperava a abertura e devia contar quantos voltavam a circular. Faltava Afonso de uma lista de dezoito que incluía Ettore. Tinha instruções de avisar se Afonso deixasse a propriedade. Quando informou que só havia dezessete, recebeu ordem de entrar para procurá-lo. Perguntou se Henrico podia retirar o bracelete definitivamente. Henrico condicionou à resposta. Ele ofereceu caderno e informações e afirmou não conseguir mentir ao senhor sob o vínculo.
+
+### 00h26–00h28 · Depoimento e oposição
+
+- Henrico advertiu que tentavam restabelecer a conexão e pediu que Ottavia fizesse as perguntas. Amadeo indicou [[Maestro (ossuário de Santos)]], italiano alto e magro de aparência cinquentenária, cabelos brancos para trás, cicatriz no lábio superior e sotaque veneziano. Relatou antigo ossuário particular perto do porto de Santos. Confirmou o anjo decapitado quando Ottavia perguntou explicitamente. Não sabe o endereço, mas afirmou saber chegar e ofereceu-se para guiá-los.
+- Amadeo diz conhecer sete vivos e estima trinta mortos ou mais. Ouviu que Afonso viu algo que não devia. Subjugado desde 1962, presenciou o Maestro libertar uma mulher com palavras em latim e sinete de prata com três pregos em triângulo. Declarações atribuídas a ele, sem confirmação integral.
+- Três ramificações tentaram contornar a interrupção. Henrico conteve todas e percebeu na influência remota a torção e a bifurcação vistas no arco da capela. Relatou a Ottavia a semelhança, sua conclusão de autoria e a adaptação do adversário. Correspondência forte, identidade ainda a verificar.
+- Ottavia reforçou a contenção com vitae, alertou sobre a conexão com o Sangue e telefonou a Henrico. Ele permaneceu no escritório. Ela foi até o espírito, examinou brevemente o caderno e o bracelete. Explicou que o vínculo de submissão estava entrelaçado ao natural. Amadeo disse que sua Âncora era a aliança de Giuseppina, ainda com o Maestro. Consentiu expressamente em correr o risco de perder sua ligação. Henrico concordou em ajudar. Ottavia brincou com o tratamento “chefa”.
+
+### 00h29–00h30 · Libertação
+
+Pelo viva-voz, Ottavia pediu que Amadeo recordasse Giuseppina e o casamento de 17/09/1904. Vestido branco que ela própria costurou, flores bordadas e brincos emprestados pela mãe dele. O fio prateado apareceu. Uma força tentou recolher o negro, arrastando o prateado junto. Henrico manteve a separação. Ottavia libertou o prateado e pediu que soltasse. O crítico bestial fez a influência de Henrico avançar além do combinado. Houve contato momentâneo entre vontades antes da ruptura. Frio até o antebraço. Assinatura residual do Sangue de Henrico no parapeito e na outra ponta, com risco de investigação. Sem prova de identificação, rastreio contínuo ou ferimento.
+
+Ottavia confirmou ligação natural intacta e recolheu os três fragmentos espectrais. Henrico adiou a explicação, “Nada não Donna, tudo sob controle. Depois eu te explico”. Ela brincou com bordar a frase em almofada. Retirou a contenção. Amadeo atravessou o antigo limite, voltou por decisão própria, entregou o caderno e pediu para conhecer o rapaz. Ottavia o convidou a entrar e pediu por telefone que Henrico os encontre no salão menor. Última fala registrada em [[Salve — 01-12-2026 00h30, A libertação de Amadeo]]. **Henrico permanece no escritório.**
+
+### Dados de Henrico · normais / Fome
+
+| Ação | Dados como enviados | Resultado preservado |
+|---|---|---|
+| Observar | 10 10 9 7 1 / 7 3 | 7, crítico limpo |
+| Despertar experimental | 8 | Fome 1 mantida |
+| Interromper | 10 9 8 1 7 / 8 10 | 8, crítico bestial provisório. Escolha B, rerrolou 10 normal e 1 por 9 e 7. Final 7 limpos, Vontade 6 → 5 |
+| Manter contra três ramos | 8 2 7 7 6 / 6 8 | 6, sem custo novo |
+| Estabilizar contra retração | 3 10 2 5 1 6 / 10 | 5, crítico bestial mantido, escolha A. Libertação com vestígios |
+
+Nos três primeiros testes de sete dados, o primeiro dado depois da barra foi contado como normal e apenas o último como Fome, conforme resolução em mesa. Sem novo gasto, dano, Compulsão ou lançamento de XP na pausa.

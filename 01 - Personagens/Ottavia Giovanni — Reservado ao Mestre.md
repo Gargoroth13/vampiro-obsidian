@@ -1,3 +1,11 @@
+## 01/12/2026 · 00h30 · Limites após a intervenção
+
+Demonstrou contenção local com três arcos no parapeito e separação supervisionada no bracelete. Não podia agir diretamente sobre ambos à distância. A contenção não impediu sozinha o fluxo. Sabe que Henrico relaciona as assinaturas e percebeu seu avanço excessivo. Ele ainda não explicou a experiência final. Não presumir que ela já examinou os vestígios ou soube quais ficaram no outro extremo. Não atribuir a ela conclusões privadas do jogador.
+
+[[Salve — 01-12-2026 00h30, A libertação de Amadeo]]
+
+---
+
 ## 01/12 · Confidências e limites
 
 **Somente Henrico e Ottavia nessa conversa.** Henrico relatou ter manipulado e traído colegas na adolescência, tomado consciência aos 16 anos e sofrido depressão e autolesão no passado. Afirmou que a vontade de se ferir cessou e que lida melhor com a autocrítica. Explicou a autoexaltação como defesa. Acolhimento e promessa de companhia. Confidência de personagem, não inferir situação do jogador.
